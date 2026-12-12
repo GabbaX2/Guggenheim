@@ -1,0 +1,905 @@
+# Trascrizione del tabellone docenti (docenti.pdf), Orario Facile 10.
+# Formato: GIORNO fascia[-fascia] | classe | aula | materia      (fascia 1..9 = righe del tabellone)
+# Disponibilità: GIORNO fascia | DISP | sede
+@ Amadi | 1
+MAR 4 | 2G | P_A1 | Italiano
+MAR 5-6 | 1F | P_B7 | Italiano
+MER 5 | 1F | P_B7 | Italiano
+MER 7-8 | 2F | P_C2 | Italiano
+MER 9 | 2G | P_C4 | Italiano
+GIO 1-2 | 2F | P_C2 | Italiano
+GIO 3-4 | 2G | P_A1 | Italiano
+GIO 5 | 1F | P_B7 | Italiano
+@ Balbi | 1
+LUN 4-6 | 4H AF | P_A2 | Lab. AF
+LUN 8-9 | 2E | P_A1 | Disc. Graf. Pittoriche
+MAR 1-2 | 2B | C_A6 | Disc. Graf. Pittoriche
+MAR 3-4 | 2A | C_A6 | Disc. Graf. Pittoriche
+MER 7 | DISP | P
+MER 8-9 | 2E | P_A1 | Disc. Graf. Pittoriche
+GIO 1-2 | 2B | C_A6 | Disc. Graf. Pittoriche
+GIO 3 | DISP | C
+VEN 1-2 | 2A | C_A6 | Disc. Graf. Pittoriche
+VEN 3 | DISP | C
+@ Baldissera | 1
+LUN 1 | 4M GR | R_B05 | Filosofia
+LUN 2 | 5N GR | R_B11 | Filosofia
+LUN 3 | 5M GR | R_B12 | Filosofia
+LUN 4 | 4L AM | R_B04 | Filosofia
+LUN 5 | 5L AM | R_B13 | Filosofia
+MAR 1 | 3F AF / DE MO | P_F6 | Filosofia
+MER 4-5 | 3E AA | P_D1 | Filosofia
+MER 6 | 3F AF / DE MO | P_F6 | Filosofia
+GIO 2 | 5M GR | R_B12 | Filosofia
+GIO 3 | 3M GR | R_B03 | Filosofia
+GIO 4 | 5L AM | R_B13 | Filosofia
+GIO 5 | 4M GR | R_B05 | Filosofia
+GIO 7 | 3L AM | R_B02 | Filosofia
+VEN 4 | 3M GR | R_B03 | Filosofia
+VEN 5 | 4L AM | R_B04 | Filosofia
+VEN 6 | 3L AM | R_B02 | Filosofia
+VEN 7 | 5N GR | R_B11 | Filosofia
+@ Baldisseri | 1
+LUN 1-2 | 3C DE TS/VE | C_A5 | Storia dell'arte
+LUN 3 | 1A | C_C11 | Storia dell'arte
+MER 1-2 | 2B | C_C13 | Storia dell'arte
+MER 3 | 5D DE VE | C_SalaDZ | Storia dell'arte
+MER 4-5 | 3B AF | C_C14 | Storia dell'arte
+GIO 1-2 | 5D DE VE | C_C12 | Storia dell'arte
+GIO 3 | 3C DE TS/VE | C_C15 | Storia dell'arte
+GIO 5-6 | 1A | C_C12 | Storia dell'arte
+VEN 5 | 3B AF | C_C14 | Storia dell'arte
+VEN 6 | 2B | C_C13 | Storia dell'arte
+@ Barichello | 1
+LUN 1-2 | 2F | P_C2 | Inglese
+LUN 3 | 5E AA / DE MO | P_C5 | Inglese
+LUN 4 | 4F DE MO / SC | P_F7 | Inglese
+LUN 5 | 2G | P_A1 | Inglese
+MER 2 | 2G | P_A1 | Inglese
+MER 3 | 2F | P_C2 | Inglese
+MER 4-5 | 5E AA / DE MO | P_C5 | Inglese
+VEN 4 | 2G | P_A2 | Inglese
+VEN 6-7 | 4F DE MO / SC | P_F7 | Inglese
+@ Bifera | 1
+LUN 7-9 | 2C | C_C15 | Disc. Geometriche
+MAR 3 | DISP | C
+MAR 4-6 | 1B | C_C15 | Disc. Geometriche
+MER 2 | DISP | C
+MER 3-5 | 1A | C_C15 | Disc. Geometriche
+GIO 3 | DISP | C
+GIO 4-6 | 2B | C_C15 | Disc. Geometriche
+VEN 4-6 | 2A | C_C15 | Disc. Geometriche
+@ Bonanome | 1
+MER 1-3 | 3B AF | C_C14 | ItaStoria
+MER 4-5 | 5B AF | C_C12 | ItaStoria
+GIO 4-5 | 3B AF | C_A4 | ItaStoria
+GIO 6 | 5B AF | C_B8 | ItaStoria
+VEN 1-3 | 5B AF | C_C14 | ItaStoria
+VEN 4 | 3B AF | C_C14 | ItaStoria
+@ Bonavita | 1
+MER 1-2 | 4F DE MO / SC | P_F7 | Chimica
+@ Caraceni | 1
+LUN 7-9 | 5E AA / DE MO | P_C5 | ItaStoria
+MAR 1-2 | 3E AA | P_D1 | Italiano
+MAR 3-4 | 1E | P_B6 | Italiano
+MER 1 | 5E AA / DE MO | P_C5 | ItaStoria
+MER 2-3 | 3E AA | P_D1 | Italiano
+MER 4-5 | 2E | P_C1 | Italiano
+GIO 2 | 5E AA / DE MO | P_C5 | ItaStoria
+GIO 3-4 | 1E | P_B6 | Italiano
+VEN 5-6 | 2E | P_C1 | Italiano
+VEN 7 | 5E AA / DE MO | P_C4 | ItaStoria
+@ Ceron | 1
+LUN 4-6 | 3E AA | P_C5 | Prog. AA
+MAR 3-5 | 5E AA | P_C6 | Lab. AA
+MAR 7-9 | 4E AA | P_C6 | Lab. AA
+MER 1-3 | 4E AA | P_C6 | Lab. AA
+GIO 7-9 | 3E AA | P_C5 | Prog. AA
+VEN 1-3 | 5E AA | P_C6 | Lab. AA
+@ Coccato | 3
+LUN 1-3 | 3F DE MO | P_F7 | Prog. DE MO
+LUN 4-5 | 5E DE MO | P_E2 | Lab. DE MO
+MAR 3-5 | 3F DE MO | P_F7 | Prog. DE MO
+MER 3-5 | 4F DE MO | P_F7 | Prog. DE MO
+MER 7-9 | 5E DE MO | P_F7 | Prog. DE MO
+GIO 3-5 | 5E DE MO | P_F7 | Prog. DE MO
+GIO 7-9 | 4F DE MO | P_F7 | Prog. DE MO
+VEN 1-3 | 1F | P_A2 | Lab. Artistico
+@ Conti | 3
+LUN 3-4 | 2M | R_Pal | Scienze Motorie
+LUN 5-6 | 4M GR | R_Pal | Scienze Motorie
+LUN 8-9 | 1L | R_Pal | Scienze Motorie
+MAR 8-9 | 4L AM | R_Pal | Scienze Motorie
+MER 1-2 | 5N GR | R_Pal | Scienze Motorie
+MER 4-5 | 3M GR | R_Pal | Scienze Motorie
+GIO 5-6 | 2L | R_Pal | Scienze Motorie
+GIO 8-9 | 3L AM | R_Pal | Scienze Motorie
+VEN 5-6 | 5E AA / DE MO | Palestra p 1 | Scienze Motorie
+@ Cristina | 3
+LUN 1-2 | 1A | C_C12 | Italiano
+MAR 1-2 | 1A | C_C11 | Italiano
+MAR 3-4 | 5A AA | C_C10 | ItaStoria
+MER 1-2 | 3A AA | C_C09 | Italiano
+MER 3 | 5A AA | C_C09 | ItaStoria
+MER 5-6 | 3C DE TS/VE | C_A5 | Italiano
+GIO 1-2 | 3C DE TS/VE | C_C15 | Italiano
+GIO 3-4 | 5A AA | C_C11 | ItaStoria
+VEN 5-6 | 3A AA | C_C09 | Italiano
+VEN 7 | 5A AA | C_C11 | ItaStoria
+@ Daissè | 3
+LUN 1-2 | 2G | P_A1 | Disc. Graf. Pittoriche
+LUN 3 | DISP | P
+MAR 6 | DISP | P
+MAR 7-9 | 4F SC | P_E8 | Lab. SC
+MER 1-2 | 1F | P_A2 | Disc. Graf. Pittoriche
+MER 3-4 | 4F SC | P_E8 | Lab. SC
+MER 5 | DISP | P
+GIO 1-2 | 1F | P_A2 | Disc. Graf. Pittoriche
+GIO 3 | DISP | P
+VEN 1-2 | 2G | P_A1 | Disc. Graf. Pittoriche
+VEN 3 | DISP | P
+@ Danieli | 3
+LUN 7-9 | 1B | C_A6 | Lab. Artistico
+MAR 7-9 | 3A AA | C_A4 | Lab. AA
+GIO 7-9 | 3A AA | C_A4 | Lab. AA
+@ De Marchi | 3
+MAR 1-2 | 2E | Palestra p 1 | Scienze Motorie
+MAR 3-4 | 4F DE MO / SC | Palestra p 1 | Scienze Motorie
+GIO 5-6 | 2G | Palestra p 2 | Scienze Motorie
+GIO 8-9 | 4E AA | Palestra p 1 | Scienze Motorie
+VEN 1-2 | 4G DE TS | Palestra p 1 | Scienze Motorie
+VEN 4-5 | 3F AF / DE MO | Palestra p 2 | Scienze Motorie
+@ Di Venere | 3
+LUN 5 | DISP | R
+LUN 6 | DISP | R
+LUN 7-9 | 2M | R_A07 | Lab. Artistico
+GIO 1 | DISP | R
+GIO 2 | DISP | R
+GIO 3 | DISP | R
+GIO 4 | DISP | R
+GIO 5 | DISP | R
+VEN 1 | DISP | R
+VEN 2 | DISP | R
+VEN 3 | DISP | R
+VEN 4 | DISP | R
+VEN 5 | DISP | R
+@ Diliberto | 3
+MAR 1 | 3B AF | C_C15 | Filosofia
+MAR 3-4 | 3A AA | C_C09 | Filosofia
+MAR 5 | 3C DE TS/VE | C_A5 | Filosofia
+VEN 3-4 | 4A AA | C_C10 | Filosofia
+VEN 6 | 3B AF | C_C14 | Filosofia
+VEN 7 | 3C DE TS/VE | C_C10 | Filosofia
+@ Doja | 3
+LUN 5-6 | 3L AM | R_A11_I5 | Lab. AM
+LUN 7-8 | 5L AM | R_A12_I6 | Lab. AM
+MAR 1-2 | 5L AM | R_A12_I6 | Lab. AM
+MAR 3-4 | 3L AM | R_A11_I5 | Lab. AM
+MER 1-2 | 5L AM | R_A11_I5 | Lab. AM
+MER 3-4 | 4L AM | R_A11_I5 | Lab. AM
+GIO 5-6 | 5L AM | R_A11_I5 | Lab. AM
+GIO 8-9 | 4L AM | R_A11_I5 | Lab. AM
+VEN 4-5 | 3L AM | R_A11_I5 | Lab. AM
+VEN 6-7 | 4L AM | R_A11_I5 | Lab. AM
+@ Fabbro | 3
+LUN 1 | 2B | C_C15 | Religione
+LUN 3 | 3A AA | C_C09 | Religione
+LUN 4 | 5D DE VE | C_A7 | Religione
+LUN 5 | 5C DE TS | C_B8 | Religione
+MAR 1 | 5E AA / DE MO | P_C6 | Religione
+MER 1 | 2G | P_A1 | Religione
+MER 2 | 2F | P_C2 | Religione
+MER 3 | 2E | P_C1 | Religione
+GIO 1 | 4A AA | C_C10 | Religione
+GIO 2 | 2A | C_C13 | Religione
+GIO 3 | 1B | C_C09 | Religione
+GIO 4 | 3C DE TS/VE | C_A2 | Religione
+VEN 3 | 2C | C_C13 | Religione
+VEN 4 | 5B AF | C_A7 | Religione
+VEN 5 | 5A AA | C_C11 | Religione
+VEN 6 | 1A | C_B8 | Religione
+VEN 7 | 3B AF | C_C14 | Religione
+@ Fagarazzi | 5
+LUN 1 | 2C | C_A4 | Scienze Naturali
+LUN 2 | 2A | C_C13 | Scienze Naturali
+LUN 3 | 1B | C_C13 | Scienze Naturali
+LUN 4 | 1A | C_C11 | Scienze Naturali
+LUN 5 | 2B | C_C14 | Scienze Naturali
+MAR 6 | 2E | P_C1 | Scienze Naturali
+MER 7 | 2G | P_C4 | Scienze Naturali
+MER 9 | 2F | P_C2 | Scienze Naturali
+GIO 1 | 2A | C_C13 | Scienze Naturali
+GIO 3 | 2B | C_C12 | Scienze Naturali
+GIO 4 | 1A | C_C12 | Scienze Naturali
+GIO 5 | 2C | C_C14 | Scienze Naturali
+GIO 6 | 1B | C_C10 | Scienze Naturali
+VEN 1 | 2F | P_C2 | Scienze Naturali
+VEN 3 | 2G | P_A1 | Scienze Naturali
+VEN 4 | 2E | P_C1 | Scienze Naturali
+@ Favaro E. | 5
+LUN 8-9 | 1A | C_Pal | Scienze Motorie
+MER 4-5 | 1B | C_Pal | Scienze Motorie
+MER 8-9 | 2B | C_Pal | Scienze Motorie
+GIO 1-2 | 2C | C_Pal | Scienze Motorie
+GIO 3-4 | 2A | C_Pal | Scienze Motorie
+VEN 1-2 | 4H AF | Palestra p 2 | Scienze Motorie
+VEN 3-4 | 3E AA | Palestra p 1 | Scienze Motorie
+@ Favaro M. | 5
+LUN 3-5 | 3B AF | C_A1 | Lab. Plastica
+LUN 7-9 | 5B AF | C_SalaDZ | Prog. Plastica
+MAR 1 | DISP | C
+MAR 2 | DISP | C
+MAR 3 | DISP | C
+MER 7-9 | 2A | C_A6 | Lab. Artistico
+GIO 7-9 | 3B AF | C_A1 | Prog. Plastica
+VEN 4-6 | 1B | C_A1 | Disc. Plastiche
+@ Favero | 5
+LUN 1-2 | 3L AM | R_B02 | ItaStoria
+LUN 3 | 5L AM | R_B13 | ItaStoria
+LUN 4-5 | 5M GR | R_B12 | ItaStoria
+MAR 1-2 | 5M GR | R_B12 | ItaStoria
+MAR 3-4 | 5L AM | R_B13 | ItaStoria
+MAR 5 | 3L AM | R_B02 | ItaStoria
+MER 5-6 | 3L AM | R_B02 | ItaStoria
+MER 7 | 5L AM | R_B13 | ItaStoria
+MER 9 | 5M GR | R_B12 | ItaStoria
+GIO 1-2 | 5L AM | R_B13 | ItaStoria
+GIO 3 | 5M GR | R_B12 | ItaStoria
+VEN 1 | 3L AM | R_B02 | ItaStoria
+@ Fenucciu | 5
+LUN 7 | 5M GR | R_B12 | Religione
+LUN 9 | 5L AM | R_B13 | Religione
+MAR 5 | 2M | R_A01 | Religione
+MAR 6 | 5N GR | R_B11 | Religione
+MAR 7 | 4L AM | R_B04 | Religione
+MER 3 | 4G DE TS | P_D5 | Religione
+MER 4 | 3F AF / DE MO | P_F6 | Religione
+MER 5 | 1E | P_B6 | Religione
+MER 6 | 4E AA | P_C6 | Religione
+MER 7 | 1F | P_B7 | Religione
+GIO 3 | 3E AA | P_D1 | Religione
+GIO 4 | 4F DE MO / SC | P_D4 | Religione
+GIO 5 | 4H AF | P_D3 | Religione
+VEN 3 | 3L AM | R_B02 | Religione
+VEN 4 | 1L | R_A03 | Religione
+VEN 5 | 3M GR | R_B03 | Religione
+VEN 6 | 2L | R_A02 | Religione
+VEN 7 | 4M GR | R_B05 | Religione
+@ Ferrazzuto | 5
+LUN 7-9 | 2L | R_A05 | Disc. Plastiche
+MAR 1-3 | 2G | P_A1 | Lab. Artistico
+MAR 4 | DISP | P
+MER 7-9 | 2M | R_A05 | Disc. Plastiche
+GIO 1-3 | 3F AF | P_D6 | Lab. AF
+GIO 4 | DISP | P
+VEN 1-3 | 1L | R_A05 | Disc. Plastiche
+VEN 4 | DISP | R
+@ Fogliani | 5
+LUN 5-6 | 3A AA | C_C09 | Inglese
+LUN 7 | 1A | C_C09 | Inglese
+MAR 5-6 | 2A | C_C10 | Inglese
+MER 1-2 | 1A | C_C11 | Inglese
+MER 3-4 | 4A AA | C_C10 | Inglese
+GIO 2 | 4A AA | C_C10 | Inglese
+GIO 3-4 | 5C DE TS | C_C14 | Inglese
+GIO 5-6 | 5A AA | C_C11 | Inglese
+VEN 1 | 3A AA | C_C09 | Inglese
+VEN 2 | 5C DE TS | C_C11 | Inglese
+VEN 3 | 2A | C_C11 | Inglese
+VEN 4 | 5A AA | C_C11 | Inglese
+@ Gasparini | 5
+LUN 5-6 | 3M GR | R_A08-I4 | Prog. GR
+LUN 8-9 | 5N GR | R_A08-I4 | Prog. GR
+MAR 1-2 | 5N GR | R_A08-I4 | Prog. GR
+MAR 3-4 | 5M GR | R_A12_I6 | Lab. GR
+MER 1-2 | 5M GR | R_A12_I6 | Lab. GR
+MER 3-4 | 5N GR | R_A08-I4 | Prog. GR
+GIO 5-6 | 5M GR | R_A12_I6 | Lab. GR
+GIO 8-9 | 3M GR | R_A08-I4 | Prog. GR
+VEN 6-7 | 3M GR | R_A08-I4 | Prog. GR
+@ Genchi | 5
+LUN 1 | 5D DE VE | C_A7 | ItaStoria
+LUN 2 | 2B | C_C15 | Geostoria
+LUN 4 | 5C DE TS | C_B8 | ItaStoria
+LUN 5 | 2A | C_C12 | Geostoria
+MAR 1-2 | 5C DE TS | C_B8 | ItaStoria
+MAR 3-4 | 5D DE VE | C_A7 | ItaStoria
+MER 1-2 | 5D DE VE | C_A4 | ItaStoria
+MER 3-4 | 2A | C_C11 | Geostoria
+GIO 1-2 | 5C DE TS | C_C14 | ItaStoria
+VEN 3 | 5D DE VE | C_A5 | ItaStoria
+VEN 4-5 | 2B | C_C13 | Geostoria
+VEN 6 | 5C DE TS | C_A2 | ItaStoria
+@ Gioli | 5
+LUN 7-9 | 5D DE VE | C_A5 | Lab. VE
+MAR 1-3 | 3C DE VE | C_A5 | Prog. VE
+MER 7-9 | 5D DE VE | C_A5 | Prog. VE
+GIO 3-5 | 5D DE VE | C_A5 | Lab. VE
+GIO 7-9 | 3C DE VE | C_A5 | Prog. VE
+VEN 5-7 | 5D DE VE | C_A5 | Prog. VE
+@ Iorio | 7
+LUN 4 | 5L AM | R_B13 | Inglese
+LUN 5 | 1L | R_A03 | Inglese
+LUN 6 | 4L AM | R_B04 | Inglese
+MAR 1-2 | 2L | R_A02 | Inglese
+MAR 3 | DISP | R
+MER 3 | 5L AM | R_B13 | Inglese
+MER 4-5 | 1L | R_A03 | Inglese
+MER 7 | 2L | R_A02 | Inglese
+GIO 1-2 | 4L AM | R_B04 | Inglese
+GIO 3 | 5L AM | R_B13 | Inglese
+GIO 4-5 | 3L AM | R_B02 | Inglese
+VEN 5 | DISP | R
+VEN 6 | DISP | R
+VEN 7 | 3L AM | R_B02 | Inglese
+@ La Pegna | 7
+MAR 4 | 3C DE TS/VE | C_A5 | Storia
+MAR 5-6 | 2C | C_C14 | Geostoria
+MAR 8 | 3E AA | P_D1 | Storia
+MAR 9 | 3F AF / DE MO | P_F6 | Storia
+VEN 2 | 3E AA | P_D1 | Storia
+VEN 3 | 3F AF / DE MO | P_F6 | Storia
+VEN 5 | 3C DE TS/VE | C_C10 | Storia
+VEN 6 | 2C | C_C12 | Geostoria
+@ Lai | 7
+LUN 1-2 | 3A AA | C_C09 | Chimica
+LUN 3-4 | 4A AA | C_C10 | Chimica
+MAR 2-3 | 4G DE TS | P_D5 | Chimica
+MAR 4-5 | 3E AA | P_D1 | Chimica
+MER 1-2 | 4H AF | P_D3 | Chimica
+GIO 4-5 | 4E AA | P_C6 | Chimica
+GIO 8-9 | 3F AF / DE MO | P_F6 | Chimica
+VEN 1-2 | 3B AF | C_C12 | Chimica
+VEN 3-4 | 3C DE TS/VE | C_A6 | Chimica
+@ Loddo | 7
+LUN 2-3 | 5D DE VE | C_Pal | Scienze Motorie
+LUN 4-5 | 5B AF | C_Pal | Scienze Motorie
+MAR 2-3 | 3B AF | C_Pal | Scienze Motorie
+MAR 4-5 | 4A AA | C_Pal | Scienze Motorie
+MER 1-2 | 5A AA | C_Pal | Scienze Motorie
+GIO 5-6 | 5C DE TS | C_Pal | Scienze Motorie
+VEN 1-2 | 3C DE TS/VE | C_Pal | Scienze Motorie
+VEN 3-4 | 3A AA | C_Pal | Scienze Motorie
+@ Lopiano | 7
+LUN 3-5 | 5A AA | C_A4 | Lab. AA
+MAR 5-6 | 5A AA | C_A4 | Lab. AA
+MAR 7-9 | 4A AA | C_C24 STEM | Lab. AA
+MER 1 | DISP | C
+MER 2 | DISP | C
+MER 3 | DISP | C
+MER 4 | DISP | C
+GIO 7-9 | 4A AA | C_C24 STEM | Lab. AA
+VEN 1-3 | 5A AA | C_A4 | Lab. AA
+@ Lorenzetti | 7
+LUN 1-2 | 3M GR | R_A08-I4 | Lab. GR
+LUN 3-4 | 5N GR | R_A12_I6 | Lab. GR
+MAR 4-5 | 4M GR | R_A08-I4 | Lab. GR
+MAR 7-8 | 3M GR | R_A08-I4 | Lab. GR
+MER 8-9 | 5N GR | R_A08-I4 | Lab. GR
+GIO 4-5 | 3M GR | R_A08-I4 | Lab. GR
+GIO 7-8 | 4M GR | R_A12_I6 | Lab. GR
+VEN 1-2 | 4M GR | R_A08-I4 | Lab. GR
+VEN 3-4 | 5N GR | R_A08-I4 | Lab. GR
+@ Lorusso | 7
+LUN 1-3 | 3E AA | P_C6 | Lab. AA
+MAR 1-3 | 4E AA | P_C5 | Prog. AA
+MER 7-9 | 5E AA | P_C5 | Prog. AA
+GIO 3-5 | 5E AA | P_C5 | Prog. AA
+VEN 1-3 | 4E AA | P_C5 | Prog. AA
+VEN 5-7 | 3E AA | P_C6 | Lab. AA
+@ Lucatello | 7
+MER 7-9 | 1L | R_A07 | Lab. Artistico
+@ Madricardo | 7
+LUN 4 | 2A | C_C12 | MateInfo
+LUN 5-6 | 4A AA | C_C10 | MatFis
+MAR 5 | 1E | P_B6 | MateInfo
+MAR 6 | 5E AA / DE MO | P_C6 | MatFis
+MAR 7 | 3E AA | P_D1 | MatFis
+MAR 9 | 3E AA | P_D1 | MatFis
+MER 1 | 3E AA | P_D1 | MatFis
+MER 2-3 | 5E AA / DE MO | P_C5 | MatFis
+MER 4 | 1E | P_B6 | MateInfo
+GIO 3-4 | 4A AA | C_C10 | MatFis
+GIO 5-6 | 2A | C_C13 | MateInfo
+VEN 1 | 3E AA | P_D1 | MatFis
+VEN 3 | 1E | P_B6 | MateInfo
+VEN 4 | 5E AA / DE MO | P_C6 | MatFis
+@ Majcen | 7
+LUN 7-9 | 5C DE TS | C_A2 | Prog. TS
+MAR 6 | DISP | C
+MAR 7-9 | 3C DE TS | C_A2 | Prog. TS
+MER 6 | DISP | C
+MER 7-9 | 5C DE TS | C_A2 | Prog. TS
+GIO 6 | DISP | C
+GIO 7-9 | 3C DE TS | C_A2 | Prog. TS
+VEN 1 | DISP | C
+VEN 2 | DISP | C
+VEN 3 | DISP | C
+@ Majer | 9
+LUN 5-6 | 4E AA | P_C4 | Storia dell'arte
+LUN 7 | 2F | P_C2 | Storia dell'arte
+MAR 1-2 | 2F | P_C2 | Storia dell'arte
+MAR 3 | 3E AA | P_D1 | Storia dell'arte
+MAR 4 | 1F | P_B7 | Storia dell'arte
+MAR 5 | 4E AA | P_C5 | Storia dell'arte
+MER 1-2 | 5C DE TS | C_C15 | Storia dell'arte
+MER 3 | 1B | C_C12 | Storia dell'arte
+GIO 1-2 | 3E AA | P_D1 | Storia dell'arte
+GIO 3-4 | 1F | P_B7 | Storia dell'arte
+VEN 1 | 5C DE TS | C_C11 | Storia dell'arte
+VEN 2-3 | 1B | C_C15 | Storia dell'arte
+@ Mantia | 9
+GIO 3 | DISP | C
+GIO 4 | DISP | C
+GIO 5 | DISP | C
+@ Mantovani | 9
+LUN 7-9 | 1E | P_A2 | Lab. Artistico
+MAR 3-4 | 2M | R_A04 | Disc. Graf. Pittoriche
+MAR 5-6 | 2L | R_A04 | Disc. Graf. Pittoriche
+MER 8-9 | 2L | R_A04 | Disc. Graf. Pittoriche
+GIO 1-2 | 1L | R_A04 | Disc. Graf. Pittoriche
+GIO 3-4 | 2M | R_A04 | Disc. Graf. Pittoriche
+VEN 5-6 | 1L | R_A04 | Disc. Graf. Pittoriche
+@ Manzolli | 9
+LUN 6 | DISP | P
+LUN 7-9 | 2G | P_E3 | Disc. Plastiche
+MAR 6 | DISP | P
+MAR 7-9 | 4H AF | P_E5 | Lab. Plastica
+MER 6 | DISP | P
+MER 7-9 | 1E | P_E3 | Disc. Plastiche
+GIO 6 | DISP | P
+VEN 2 | DISP | P
+VEN 3 | DISP | P
+VEN 4-6 | 2F | P_A1 | Lab. Artistico
+@ Mao | 9
+LUN 1-2 | 1F | P_B7 | Scienze Naturali
+LUN 3-4 | 1E | P_B6 | Scienze Naturali
+MAR 1-2 | 4L AM | R_B04 | Scienze Naturali
+MER 1-2 | 2L | R_A02 | Scienze Naturali
+MER 3-4 | 3L AM | R_B02 | Scienze Naturali
+GIO 1-2 | 3M GR | R_B03 | Scienze Naturali
+GIO 3-4 | 1L | R_A03 | Scienze Naturali
+VEN 1-2 | 2M | R_A01 | Scienze Naturali
+VEN 3-4 | 4M GR | R_B05 | Scienze Naturali
+@ Mazzon | 9
+LUN 1-2 | 1E | P_B6 | Inglese
+LUN 4 | 4E AA | P_C4 | Inglese
+LUN 5 | 2E | P_C1 | Inglese
+MER 1-2 | 2E | P_C1 | Inglese
+MER 3 | 1E | P_B6 | Inglese
+MER 4 | 4E AA | P_C6 | Inglese
+MER 6 | 3E AA | P_D1 | Inglese
+GIO 4-5 | 3E AA | P_D1 | Inglese
+GIO 7 | 4E AA | P_C6 | Inglese
+@ Merolla A. | 9
+LUN 1 | 4H AF | P_D3 | Storia
+LUN 2-3 | 4E AA | P_C4 | ItaStoria
+LUN 4 | 4G DE TS | P_D5 | Storia
+LUN 5 | 4F DE MO / SC | P_F7 | ItaStoria
+MAR 1-2 | 3M GR | R_B03 | Storia
+MER 5 | 4E AA | P_C6 | ItaStoria
+MER 6 | 4F DE MO / SC | P_F7 | ItaStoria
+GIO 1-2 | 4F DE MO / SC | P_F7 | ItaStoria
+GIO 3 | 4E AA | P_C6 | ItaStoria
+GIO 4 | 4H AF | P_D3 | Storia
+GIO 5 | 4G DE TS | P_D5 | Storia
+VEN 4-5 | 4F DE MO / SC | P_F7 | ItaStoria
+VEN 6-7 | 4E AA | P_C5 | ItaStoria
+@ Merolla E. | 9
+LUN 1-2 | 1L | R_A03 | Itageostoria
+MAR 3 | 4H AF | P_D3 | Italiano
+MAR 5 | 4H AF | P_D3 | Italiano
+MAR 6 | 2G | P_A1 | Geostoria
+MAR 7-9 | 4G DE TS | P_D5 | Italiano
+MER 1-3 | 1L | R_A03 | Itageostoria
+GIO 5-6 | 1L | R_A03 | Itageostoria
+VEN 3-4 | 4H AF | P_D3 | Italiano
+VEN 5-6 | 2G | P_A2 | Geostoria
+VEN 7 | 4G DE TS | P_D5 | Italiano
+@ Montanari | 9
+LUN 1 | 5A AA | C_C11 | MatFis
+LUN 2 | 2C | C_A4 | MateInfo
+LUN 3-4 | 3C DE TS/VE | C_A5 | MatFis
+LUN 5 | 1A | C_C11 | MateInfo
+MAR 1-2 | 5A AA | C_C10 | MatFis
+MER 4 | 3C DE TS/VE | C_A5 | MatFis
+MER 5 | 5A AA | C_C09 | MatFis
+MER 6 | 3A AA | C_A4 | MatFis
+MER 8-9 | 1A | C_C09 | MateInfo
+GIO 4-5 | 3A AA | C_C09 | MatFis
+VEN 4-5 | 2C | C_C12 | MateInfo
+VEN 6 | 3C DE TS/VE | C_C10 | MatFis
+VEN 7 | 3A AA | C_C09 | MatFis
+@ Montenegro | 9
+LUN 1-2 | 5M GR | R_A12_I6 | Prog. GR
+LUN 3-5 | 2L | R_A07 | Lab. Artistico
+MAR 8-9 | 4M GR | R_A12_I6 | Prog. GR
+MER 5-6 | 4M GR | R_A08-I4 | Prog. GR
+MER 7-8 | 5M GR | R_A12_I6 | Prog. GR
+GIO 1-2 | 5N GR | R_A08-I4 | Lab. GR
+GIO 3-4 | 4M GR | R_A12_I6 | Prog. GR
+VEN 1-2 | 5M GR | R_A12_I6 | Prog. GR
+VEN 3-4 | 5M GR | R_A12_I6 | Lab. GR
+@ Muner | 11
+LUN 1-2 | 1B | C_C14 | Itageostoria
+LUN 4 | 2E | P_C1 | Geostoria
+LUN 5 | 1E | P_B6 | Geostoria
+LUN 7 | 2E | P_C1 | Geostoria
+MAR 1-2 | 1B | C_C13 | Itageostoria
+MAR 3-4 | 1A | C_C11 | Geostoria
+MAR 5 | 3A AA | C_C09 | Storia
+MER 7 | 1A | C_C09 | Geostoria
+MER 8-9 | 1B | C_C10 | Itageostoria
+GIO 1-2 | 1E | P_B6 | Geostoria
+GIO 3 | 2E | P_C1 | Geostoria
+VEN 1 | 1B | C_C15 | Itageostoria
+VEN 2 | 3A AA | C_C09 | Storia
+@ Murru | 11
+LUN 1 | 4E AA | P_C4 | Filosofia
+LUN 2 | 4H AF | P_D3 | Filosofia
+LUN 3 | 4G DE TS | P_D5 | Filosofia
+MAR 1 | 4G DE TS | P_D5 | Filosofia
+MAR 2 | 5E AA / DE MO | P_C6 | Filosofia
+MAR 4 | 4E AA | P_C5 | Filosofia
+MAR 5 | 4F DE MO / SC | P_D4 | Filosofia
+MER 1 | 5B AF | C_B8 | Filosofia
+MER 3 | 5C DE TS | C_A6 | Filosofia
+MER 4 | 5A AA | C_C09 | Filosofia
+MER 5 | 5D DE VE | C_SalaDZ | Filosofia
+GIO 1 | 5E AA / DE MO | P_C5 | Filosofia
+GIO 2 | 4H AF | P_D3 | Filosofia
+GIO 3 | 4F DE MO / SC | P_D4 | Filosofia
+VEN 4 | 5D DE VE | C_A5 | Filosofia
+VEN 5 | 5B AF | C_A7 | Filosofia
+VEN 6 | 5A AA | C_C11 | Filosofia
+VEN 7 | 5C DE TS | C_A2 | Filosofia
+@ Natile | 11
+LUN 1-2 | 5L AM | R_B13 | MatFis
+LUN 4 | 2B | C_C14 | MateInfo
+LUN 5 | 5D DE VE | C_A7 | MatFis
+LUN 6 | 3B AF | C_C11 | MatFis
+MAR 1-2 | 5D DE VE | C_SalaDZ | MatFis
+MAR 3 | 1B | C_C13 | MateInfo
+MAR 4-5 | 3B AF | C_C13 | MatFis
+MER 4 | 5D DE VE | C_SalaDZ | MatFis
+MER 5 | 2B | C_C13 | MateInfo
+MER 6 | 3B AF | C_C14 | MatFis
+MER 7 | 2B | C_C13 | MateInfo
+GIO 1-2 | 1B | C_C09 | MateInfo
+VEN 1-2 | 5L AM | R_B13 | MatFis
+@ Ongarato | 11
+LUN 1-2 | 4L AM | R_A11_I5 | Prog. AM
+LUN 3-4 | 3L AM | R_A11_I5 | Prog. AM
+MAR 5-6 | 5L AM | R_A12_I6 | Prog. AM
+MAR 8-9 | 3L AM | R_A11_I5 | Prog. AM
+MER 5-6 | 4L AM | R_A11_I5 | Prog. AM
+MER 8-9 | 5L AM | R_A11_I5 | Prog. AM
+GIO 1-2 | 3L AM | R_A11_I5 | Prog. AM
+GIO 3-4 | 4L AM | R_A11_I5 | Prog. AM
+VEN 6-7 | 5L AM | R_A12_I6 | Prog. AM
+@ Pagan | 11
+LUN 1 | 5N GR | R_B11 | ItaStoria
+LUN 2 | 4M GR | R_B05 | ItaStoria
+LUN 3 | 4L AM | R_B04 | ItaStoria
+MAR 3 | 4M GR | R_B05 | ItaStoria
+MAR 4-5 | 5N GR | R_B11 | ItaStoria
+MER 1-2 | 4L AM | R_B04 | ItaStoria
+MER 3-4 | 4M GR | R_B05 | ItaStoria
+MER 5 | 5N GR | R_B11 | ItaStoria
+GIO 1-2 | 4M GR | R_B05 | ItaStoria
+GIO 3-4 | 5N GR | R_B11 | ItaStoria
+GIO 5 | 4L AM | R_B04 | ItaStoria
+VEN 1-2 | 4L AM | R_B04 | ItaStoria
+@ Paglia | 11
+MAR 4-5 | 3M GR | R_B03 | Italiano
+MAR 6 | 2M | R_A01 | Geostoria
+MER 4-5 | 2L | R_A02 | Geostoria
+VEN 1-2 | 3M GR | R_B03 | Italiano
+VEN 3-4 | 2M | R_A01 | Geostoria
+VEN 5 | 2L | R_A02 | Geostoria
+@ Penso | 11
+LUN 3 | DISP | C
+LUN 4-5 | 2F | P_D6 | Disc. Graf. Pittoriche
+MAR 1-2 | 1E | P_D6 | Disc. Graf. Pittoriche
+MAR 3-5 | 3F AF | P_E5 | Prog. AF
+MER 1-3 | 3F AF | P_D6 | Lab. AF
+MER 4-5 | 2F | P_D6 | Disc. Graf. Pittoriche
+GIO 7-9 | 4H AF | P_D6 | Prog. AF
+VEN 1-2 | 1E | P_D6 | Disc. Graf. Pittoriche
+@ Penzo | 11
+LUN 1-2 | 4G DE TS | P_D5 | Inglese
+LUN 3 | 1F | P_B7 | Inglese
+MAR 1-2 | 4H AF | P_D3 | Inglese
+MAR 3 | DISP | P
+MER 1 | DISP | P
+MER 2 | DISP | P
+MER 3 | DISP | P
+GIO 4 | DISP | P
+GIO 5 | DISP | P
+GIO 6 | 1F | P_B7 | Inglese
+GIO 7 | 3F AF / DE MO | P_F6 | Inglese
+VEN 1-2 | 3F AF / DE MO | P_F6 | Inglese
+VEN 3 | 4G DE TS | P_D5 | Inglese
+VEN 5 | 4H AF | P_D3 | Inglese
+VEN 6 | 1F | P_B7 | Inglese
+@ Pistellato | 11
+LUN 1-2 | 5E AA / DE MO | P_C5 | Storia dell'arte
+LUN 3 | 2E | P_C1 | Storia dell'arte
+MAR 2 | 4F DE MO / SC | P_F7 | Storia dell'arte
+MAR 4-5 | 4G DE TS | P_D5 | Storia dell'arte
+MAR 6 | 1E | P_B6 | Storia dell'arte
+MAR 7-8 | 3F AF / DE MO | P_F6 | Storia dell'arte
+MER 1-2 | 1E | P_B6 | Storia dell'arte
+GIO 1-2 | 2E | P_C1 | Storia dell'arte
+GIO 4 | 4G DE TS | P_D5 | Storia dell'arte
+GIO 5 | 3F AF / DE MO | P_F6 | Storia dell'arte
+GIO 6 | 5E AA / DE MO | P_C5 | Storia dell'arte
+VEN 1-2 | 4F DE MO / SC | P_F7 | Storia dell'arte
+@ Piva | 11
+LUN 3 | 4H AF | P_D3 | MatFis
+LUN 4 | 3F AF / DE MO | P_F6 | MatFis
+LUN 5 | 1F | P_B7 | MateInfo
+LUN 6 | 4F DE MO / SC | P_F7 | MatFis
+MAR 1 | 4F DE MO / SC | P_F7 | MatFis
+MAR 2 | 3F AF / DE MO | P_F6 | MatFis
+MAR 3 | 2F | P_C2 | MateInfo
+MAR 4 | 4H AF | P_D3 | MatFis
+MER 3 | 4H AF | P_D3 | MatFis
+MER 4 | 1F | P_B7 | MateInfo
+MER 5 | 3F AF / DE MO | P_F6 | MatFis
+GIO 3 | 4H AF | P_D3 | MatFis
+GIO 4 | 3F AF / DE MO | P_F6 | MatFis
+GIO 5 | 4F DE MO / SC | P_D4 | MatFis
+GIO 6 | 2F | P_C2 | MateInfo
+VEN 2 | 2F | P_C2 | MateInfo
+VEN 3 | 4F DE MO / SC | P_F7 | MatFis
+VEN 4 | 1F | P_B7 | MateInfo
+@ Putelli | 13
+LUN 1-3 | 5B AF | C_B8 | Prog. AF
+MAR 5-6 | 1A | C_B8 | Disc. Graf. Pittoriche
+MAR 7-9 | 3B AF | C_B8 | Lab. AF
+MER 7-9 | 2C | C_B8 | Lab. Artistico
+GIO 1-4 | 5B AF | C_B8 | Lab. AF
+VEN 3 | DISP | C
+VEN 4-5 | 1A | C_B8 | Disc. Graf. Pittoriche
+@ Romano A. | 13
+LUN 4-5 | 5E AA | P_C6 | Lab. AA
+MAR 1 | DISP | P
+MAR 2 | DISP | P
+MAR 3-5 | 2E | P_A2 | Lab. Artistico
+MER 1 | DISP | P
+MER 2 | DISP | P
+@ Romano G. | 13
+LUN 8-9 | 2F | Palestra p 1 | Scienze Motorie
+MER 8-9 | 1F | Palestra p 1 | Scienze Motorie
+GIO 5-6 | 1E | Palestra p 1 | Scienze Motorie
+VEN 4-5 | 5L AM | R_Pal | Scienze Motorie
+VEN 6-7 | 5M GR | R_Pal | Scienze Motorie
+@ Romeo | 13
+LUN 7 | 1L | R_A03 | MateInfo
+LUN 8-9 | 5M GR | R_B12 | MatFis
+MAR 1-2 | 4M GR | R_B05 | MatFis
+MAR 3 | 3M GR | R_B03 | MatFis
+MAR 4-5 | 1L | R_A03 | MateInfo
+MER 1-2 | 3M GR | R_B03 | MatFis
+MER 3 | 5M GR | R_B12 | MatFis
+GIO 4 | 5M GR | R_B12 | MatFis
+GIO 5-6 | 2M | R_A01 | MateInfo
+GIO 7 | 3M GR | R_B03 | MatFis
+GIO 9 | 4M GR | R_B05 | MatFis
+VEN 5 | 4M GR | R_B05 | MatFis
+VEN 6 | 2M | R_A01 | MateInfo
+@ Salerno | 13
+LUN 1-2 | 2L | R_A02 | Storia dell'arte
+LUN 3-4 | 1L | R_A03 | Storia dell'arte
+LUN 5 | 4L AM | R_B04 | Storia dell'arte
+MAR 3-4 | 4L AM | R_B04 | Storia dell'arte
+MAR 5 | 5M GR | R_B12 | Storia dell'arte
+MAR 6 | 1L | R_A03 | Storia dell'arte
+MAR 7 | 3L AM | R_B02 | Storia dell'arte
+MER 1-2 | 3L AM | R_B02 | Storia dell'arte
+MER 3 | 2L | R_A02 | Storia dell'arte
+MER 4-5 | 5M GR | R_B12 | Storia dell'arte
+GIO 1 | 4H AF | P_D3 | Storia dell'arte
+VEN 6-7 | 4H AF | P_D3 | Storia dell'arte
+@ Scannicchio | 13
+LUN 3-4 | 4M GR | R_B05 | Inglese
+LUN 5 | 2M | R_A01 | Inglese
+LUN 7 | 5N GR | R_B11 | Inglese
+MAR 6 | 5M GR | R_B12 | Inglese
+MAR 7 | 4M GR | R_B05 | Inglese
+MAR 9 | 3M GR | R_B03 | Inglese
+MER 4-5 | 2M | R_A01 | Inglese
+MER 6 | 3M GR | R_B03 | Inglese
+MER 7 | 5N GR | R_B11 | Inglese
+GIO 1 | 5M GR | R_B12 | Inglese
+GIO 2 | DISP | R
+GIO 3 | DISP | R
+VEN 2 | DISP | R
+VEN 3 | 3M GR | R_B03 | Inglese
+VEN 5 | 5M GR | R_B12 | Inglese
+VEN 6 | 5N GR | R_B11 | Inglese
+@ Scarfi | 13
+LUN 1 | 4A AA | C_C10 | Storia dell'arte
+LUN 2 | 5A AA | C_C11 | Storia dell'arte
+LUN 3 | 2A | C_C12 | Storia dell'arte
+LUN 4 | 3A AA | C_C09 | Storia dell'arte
+LUN 5 | 2C | C_C15 | Storia dell'arte
+MAR 1-2 | 3A AA | C_C09 | Storia dell'arte
+MAR 3-4 | 2C | C_C14 | Storia dell'arte
+MER 1-2 | 2A | C_C12 | Storia dell'arte
+MER 5-6 | 4A AA | C_C10 | Storia dell'arte
+MER 7 | 5B AF | C_C12 | Storia dell'arte
+GIO 1-2 | 5A AA | C_C11 | Storia dell'arte
+VEN 6-7 | 5B AF | C_A7 | Storia dell'arte
+@ Semenzato | 13
+LUN 7-9 | 2B | C_A7 | Lab. Artistico
+MAR 1-2 | 2C | C_A7 | Disc. Graf. Pittoriche
+MAR 3 | DISP | C
+MER 1-2 | 1B | C_A7 | Disc. Graf. Pittoriche
+MER 4-5 | 2C | C_A7 | Disc. Graf. Pittoriche
+GIO 1-3 | 3B AF | C_A7 | Prog. AF
+GIO 4-5 | 1B | C_A7 | Disc. Graf. Pittoriche
+VEN 1-3 | 1A | C_A7 | Lab. Artistico
+@ Tallon | 13
+LUN 3 | 2F | P_C2 | Geostoria
+LUN 4 | 1F | P_B7 | Geostoria
+LUN 5-6 | 3F AF / DE MO | P_F6 | Italiano
+MAR 1-2 | 2M | R_A01 | Italiano
+MAR 3-4 | 2L | R_A02 | Italiano
+MER 1 | 2F | P_C2 | Geostoria
+MER 3 | 1F | P_B7 | Geostoria
+GIO 1-2 | 2M | R_A01 | Italiano
+GIO 3-4 | 2L | R_A02 | Italiano
+VEN 3 | 2F | P_C2 | Geostoria
+VEN 5 | 1F | P_B7 | Geostoria
+VEN 6-7 | 3F AF / DE MO | P_F6 | Italiano
+@ Tinelli | 13
+LUN 6 | DISP | C
+LUN 7-9 | 2A | C_A1 | Disc. Plastiche
+MAR 1 | DISP | C
+MAR 2 | DISP | C
+MAR 3-6 | 5B AF | C_A1 | Lab. Plastica
+MER 1-3 | 2C | C_A1 | Disc. Plastiche
+GIO 1-3 | 1A | C_A1 | Disc. Plastiche
+VEN 1-3 | 2B | C_A1 | Disc. Plastiche
+@ Tonetto | 15
+LUN 1-2 | 3B AF | C_A6 | Inglese
+LUN 3 | 2B | C_C14 | Inglese
+LUN 4-5 | 1B | C_C13 | Inglese
+MAR 5-6 | 2B | C_C12 | Inglese
+MER 7 | 1B | C_C10 | Inglese
+MER 8-9 | 5B AF | C_C12 | Inglese
+GIO 5 | 5B AF | C_B8 | Inglese
+GIO 6 | 2C | C_C14 | Inglese
+VEN 1-2 | 2C | C_C13 | Inglese
+VEN 3 | 3B AF | C_C12 | Inglese
+@ Tornincasa | 15
+LUN 1-3 | 3F AF | P_E5 | Prog. AF
+MAR 1-3 | 1F | P_E3 | Disc. Plastiche
+MER 3 | DISP | P
+MER 4-6 | 4H AF | P_E5 | Prog. Plastica
+GIO 1 | DISP | P
+GIO 2 | DISP | P
+GIO 3-5 | 2F | P_E3 | Disc. Plastiche
+VEN 1-3 | 2E | P_E3 | Disc. Plastiche
+@ Toscani | 15
+LUN 1 | 2A | C_C13 | Italiano
+LUN 2 | 4A AA | C_C10 | ItaStoria
+LUN 3-4 | 2C | C_C15 | Italiano
+MAR 1-2 | 2A | C_C12 | Italiano
+MAR 3-4 | 2B | C_C12 | Italiano
+MER 1-2 | 4A AA | C_C10 | ItaStoria
+MER 3-4 | 2B | C_C13 | Italiano
+MER 5 | 2A | C_C11 | Italiano
+GIO 3-4 | 2C | C_C13 | Italiano
+GIO 5 | 4A AA | C_C10 | ItaStoria
+VEN 1-2 | 4A AA | C_C10 | ItaStoria
+@ Trevisan | 15
+LUN 1-3 | 5C DE TS | C_A2 | Lab. TS
+LUN 4 | DISP | C
+MAR 4 | DISP | C
+MAR 5-6 | 5C DE TS | C_A2 | Lab. TS
+MER 4-6 | 4G DE TS | P_D5 | Lab. TS
+GIO 6 | DISP | P
+GIO 7-9 | 4G DE TS | P_D5 | Lab. TS
+VEN 3-5 | 5C DE TS | C_A2 | Lab. TS
+VEN 6 | DISP | C
+@ Tulini | 15
+LUN 1-3 | 4F DE MO | P_E2 | Lab. DE MO
+MAR 3-5 | 5E DE MO | P_E2 | Lab. DE MO
+MAR 7-9 | 4F DE MO | P_E2 | Lab. DE MO
+MER 1-3 | 3F DE MO | P_E2 | Lab. DE MO
+GIO 1-3 | 3F DE MO | P_E2 | Lab. DE MO
+VEN 1-3 | 5E DE MO | P_E2 | Lab. DE MO
+@ Valenti | 15
+LUN 1-2 | 2M | R_A01 | Storia dell'arte
+LUN 3-4 | 3M GR | R_B03 | Storia dell'arte
+LUN 5 | 5N GR | R_B11 | Storia dell'arte
+MAR 5 | 2G | P_A1 | Storia dell'arte
+MER 1-2 | 4M GR | R_B05 | Storia dell'arte
+MER 3 | 3M GR | R_B03 | Storia dell'arte
+MER 4-5 | 5L AM | R_B13 | Storia dell'arte
+GIO 1-2 | 2G | P_A1 | Storia dell'arte
+VEN 1-2 | 5N GR | R_B11 | Storia dell'arte
+VEN 3 | 5L AM | R_B13 | Storia dell'arte
+VEN 5 | 2M | R_A01 | Storia dell'arte
+VEN 6 | 4M GR | R_B05 | Storia dell'arte
+@ Versace | 15
+LUN 1-2 | 2E | P_C1 | MateInfo
+LUN 3-4 | 2G | P_A1 | MateInfo
+MAR 1-2 | 5B AF | C_C14 | MatFis
+MAR 3-4 | 5C DE TS | C_B8 | MatFis
+MER 2-3 | 5B AF | C_B8 | MatFis
+MER 4-5 | 5C DE TS | C_A6 | MatFis
+MER 7 | 2E | P_C1 | MateInfo
+MER 8 | 2G | P_C4 | MateInfo
+@ Vianello | 15
+LUN 3 | DISP | C
+LUN 4 | DISP | C
+LUN 5-6 | 3C DE TS/VE | C_A5 | Inglese
+MAR 3 | DISP | C
+MAR 4 | DISP | C
+MAR 5-6 | 5D DE VE | C_C11 | Inglese
+GIO 5 | 3C DE TS/VE | C_A2 | Inglese
+GIO 6 | 5D DE VE | C_A5 | Inglese
+GIO 7 | DISP | C
+GIO 8 | DISP | C
+@ Virgioli | 15
+LUN 1-2 | 4F SC | P_E8 | Prog. SC
+LUN 3 | 4F SC | P_E8 | Scenotecnica
+MAR 1-3 | 1L | R_B07 | Disc. Geometriche
+MAR 4 | DISP | R
+MER 1-3 | 2M | R_B07 | Disc. Geometriche
+MER 5 | 4F SC | P_E8 | Scenotecnica
+GIO 7-9 | 4F SC | P_E8 | Prog. SC
+VEN 1 | DISP | R
+VEN 2-4 | 2L | R_B07 | Disc. Geometriche
+@ Visaggio | 15
+LUN 7-9 | 1F | P_C4 | Disc. Geometriche
+MAR 4-6 | 2F | P_C4 | Disc. Geometriche
+MER 3-5 | 2G | P_C4 | Disc. Geometriche
+GIO 1 | DISP | P
+GIO 2 | DISP | P
+GIO 3 | DISP | P
+GIO 4-6 | 2E | P_C4 | Disc. Geometriche
+VEN 4-6 | 1E | P_C4 | Disc. Geometriche
+@ Zampieri | 17
+LUN 1 | DISP | P
+LUN 2 | DISP | P
+LUN 3 | DISP | P
+MAR 1-3 | 3C DE TS | C_A2 | Lab. TS
+MER 1-3 | 3C DE TS | C_A2 | Lab. TS
+GIO 1-3 | 4G DE TS | P_D5 | Prog. TS
+VEN 1 | DISP | P
+VEN 2 | DISP | P
+VEN 3 | DISP | P
+VEN 4-6 | 4G DE TS | P_D5 | Prog. TS
+@ Zanardi | 17
+MAR 7-9 | 3C DE VE | C_A5 | Lab. VE
+MER 1-3 | 3C DE VE | C_A5 | Lab. VE
+VEN 1-2 | 5D DE VE | C_A5 | Lab. VE
+@ Zanatta | 17
+LUN 5-6 | 4G DE TS | P_D5 | MatFis
+MAR 1-2 | 3L AM | R_B02 | MatFis
+MAR 3 | 5N GR | R_B11 | MatFis
+MAR 5 | 4L AM | R_B04 | MatFis
+MER 1-2 | 4G DE TS | P_D5 | MatFis
+GIO 1-2 | 2L | R_A02 | MateInfo
+GIO 3 | 3L AM | R_B02 | MatFis
+GIO 5-6 | 5N GR | R_B11 | MatFis
+GIO 7 | 4L AM | R_B04 | MatFis
+VEN 1 | 2L | R_A02 | MateInfo
+VEN 2 | 3L AM | R_B02 | MatFis
+VEN 3-4 | 4L AM | R_B04 | MatFis
+VEN 5 | 5N GR | R_B11 | MatFis
+@ Zaramella | 17
+LUN 7-9 | 5A AA | C_A4 | Prog. AA
+MAR 1-3 | 4A AA | C_A4 | Prog. AA
+MER 3-5 | 3A AA | C_A4 | Prog. AA
+MER 7-9 | 5A AA | C_A4 | Prog. AA
+GIO 1-3 | 3A AA | C_A4 | Prog. AA
+VEN 5-7 | 4A AA | C_A4 | Prog. AA
+@ Zavatta | 17
+GIO 1-2 | 4E AA | P_C6 | MatFis
+VEN 4-5 | 4E AA | P_C5 | MatFis

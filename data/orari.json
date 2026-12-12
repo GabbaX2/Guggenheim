@@ -1,0 +1,4412 @@
+{
+  "scuola": "Liceo Artistico Statale \"Michelangelo Guggenheim\" - Venezia",
+  "fasce_orarie": {
+    "lunedi_giovedi": [
+      "08:00-08:50",
+      "08:50-09:45",
+      "09:45-10:55",
+      "10:55-11:55",
+      "11:55-12:55",
+      "12:55-13:45",
+      "13:45-14:40",
+      "14:40-15:35",
+      "15:35-16:30"
+    ],
+    "venerdi": [
+      "08:00-08:50",
+      "08:50-09:55",
+      "09:55-10:50",
+      "10:50-12:00",
+      "12:00-13:00",
+      "13:00-13:55",
+      "13:55-14:50",
+      "14:50-15:45",
+      "15:45-16:40"
+    ]
+  },
+  "classi_rilevate": [
+    "1A",
+    "1B",
+    "1E",
+    "1F",
+    "1L",
+    "2A",
+    "2B",
+    "2C",
+    "2E",
+    "2F",
+    "2G",
+    "2L",
+    "2M",
+    "3A AA",
+    "3B AF",
+    "3C DE TS",
+    "3C DE VE",
+    "3E AA",
+    "3F AF",
+    "3F DE MO",
+    "3L AM",
+    "3M GR",
+    "4A AA",
+    "4E AA",
+    "4F DE MO",
+    "4F SC",
+    "4G DE TS",
+    "4H AF",
+    "4L AM",
+    "4M GR",
+    "5A AA",
+    "5B AF",
+    "5C DE TS",
+    "5D DE VE",
+    "5E AA",
+    "5E DE MO",
+    "5L AM",
+    "5M GR",
+    "5N GR"
+  ],
+  "orari": {
+    "1A": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Italiano",
+          "aula": "C_C12"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Storia dell'arte",
+          "aula": "C_C11"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Scienze Naturali",
+          "aula": "C_C11"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "MateInfo",
+          "aula": "C_C11"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "Inglese",
+          "aula": "C_C09"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Scienze Motorie",
+          "aula": "C_Pal"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Italiano",
+          "aula": "C_C11"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Geostoria",
+          "aula": "C_C11"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "C_B8"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Inglese",
+          "aula": "C_C11"
+        },
+        {
+          "orario": "09:45-12:55",
+          "materia": "Disc. Geometriche",
+          "aula": "C_C15"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "Geostoria",
+          "aula": "C_C9"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "MateInfo",
+          "aula": "C_C9"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Disc. Plastiche",
+          "aula": "C_A1"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Scienze Naturali",
+          "aula": "C_C12"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Storia dell'arte",
+          "aula": "C_C12"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-10:50",
+          "materia": "Lab. Artistico",
+          "aula": "C_A7"
+        },
+        {
+          "orario": "10:50-13:00",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "C_B8"
+        },
+        {
+          "orario": "13:00-13:55",
+          "materia": "Religione",
+          "aula": "C_B8"
+        }
+      ]
+    },
+    "1B": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Itageostoria",
+          "aula": "C_C14"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Scienze Naturali",
+          "aula": "C_C13"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Inglese",
+          "aula": "C_C13"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Lab. Artistico",
+          "aula": "C_A6"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Itageostoria",
+          "aula": "C_C13"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "MateInfo",
+          "aula": "C_C13"
+        },
+        {
+          "orario": "10:55-13:45",
+          "materia": "Disc. Geometriche",
+          "aula": "C_C15"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "C_A7"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Storia dell'arte",
+          "aula": "C_C12"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Scienze Motorie",
+          "aula": "C_Pal"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "Inglese",
+          "aula": "C_C10"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Itageostoria",
+          "aula": "C_C10"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "MateInfo",
+          "aula": "C_C9"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Religione",
+          "aula": "C_C9"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "C_A7"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "Scienze Naturali",
+          "aula": "C_C10"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Itageostoria",
+          "aula": "C_C15"
+        },
+        {
+          "orario": "08:50-10:50",
+          "materia": "Storia dell'arte",
+          "aula": "C_C15"
+        },
+        {
+          "orario": "10:50-13:55",
+          "materia": "Disc. Plastiche",
+          "aula": "C_A1"
+        }
+      ]
+    },
+    "1E": {
+      "Lunedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Inglese",
+          "aula": "P_B6"
+        },
+        {
+          "orario": "08:50-11:55",
+          "materia": "Scienze Naturali",
+          "aula": "P_B6"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Geostoria",
+          "aula": "P_B6"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Lab. Artistico",
+          "aula": "P_A2"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "P_D6"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Italiano",
+          "aula": "P_B6"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "MateInfo",
+          "aula": "P_B6"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "Storia dell'arte",
+          "aula": "P_B6"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "P_B6"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Inglese",
+          "aula": "P_B6"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "MateInfo",
+          "aula": "P_B6"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Religione",
+          "aula": "P_B6"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Disc. Plastiche",
+          "aula": "P_E3"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Geostoria",
+          "aula": "P_B6"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Italiano",
+          "aula": "P_B6"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Scienze Motorie",
+          "aula": "Palestra p 1"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "P_D6"
+        },
+        {
+          "orario": "09:55-10:50",
+          "materia": "MateInfo",
+          "aula": "P_B6"
+        },
+        {
+          "orario": "10:50-13:55",
+          "materia": "Disc. Geometriche",
+          "aula": "P_C4"
+        }
+      ]
+    },
+    "1F": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Scienze Naturali",
+          "aula": "P_B7"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Inglese",
+          "aula": "P_B7"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Geostoria",
+          "aula": "P_B7"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "MateInfo",
+          "aula": "P_B7"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Disc. Geometriche",
+          "aula": "P_C4"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Disc. Plastiche",
+          "aula": "P_E3"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Storia dell'arte",
+          "aula": "P_B7"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Italiano",
+          "aula": "P_B7"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "P_A2"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Geostoria",
+          "aula": "P_B7"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "MateInfo",
+          "aula": "P_B7"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Italiano",
+          "aula": "P_B7"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "Religione",
+          "aula": "P_B7"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Scienze Motorie",
+          "aula": "Palestra p 1"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "P_A2"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Storia dell'arte",
+          "aula": "P_B7"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Italiano",
+          "aula": "P_B7"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "Inglese",
+          "aula": "P_B7"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-10:50",
+          "materia": "Lab. Artistico",
+          "aula": "P_A2"
+        },
+        {
+          "orario": "10:50-12:00",
+          "materia": "MateInfo",
+          "aula": "P_B7"
+        },
+        {
+          "orario": "12:00-13:55",
+          "materia": "Inglese",
+          "aula": "P_B7"
+        }
+      ]
+    },
+    "1L": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Itageostoria",
+          "aula": "R_A03"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Storia dell'arte",
+          "aula": "R_A03"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Inglese",
+          "aula": "R_A03"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "MateInfo",
+          "aula": "R_A03"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Scienze Motorie",
+          "aula": "R_Pal"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Disc. Geometriche",
+          "aula": "R_B07"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "MateInfo",
+          "aula": "R_A03"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "Storia dell'arte",
+          "aula": "R_A03"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Itageostoria",
+          "aula": "R_A03"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Inglese",
+          "aula": "R_A03"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Lab. Artistico",
+          "aula": "R_A07"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "R_A04"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Scienze Naturali",
+          "aula": "R_A03"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Itageostoria",
+          "aula": "R_A03"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-10:50",
+          "materia": "Disc. Plastiche",
+          "aula": "R_A05"
+        },
+        {
+          "orario": "10:50-12:00",
+          "materia": "Religione",
+          "aula": "R_A03"
+        },
+        {
+          "orario": "12:00-13:55",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "R_A04"
+        }
+      ]
+    },
+    "2A": {
+      "Lunedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Italiano",
+          "aula": "C_C13"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "Scienze Naturali",
+          "aula": "C_C13"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Storia dell'arte",
+          "aula": "C_C12"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "MateInfo",
+          "aula": "C_C12"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Geostoria",
+          "aula": "C_C12"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Disc. Plastiche",
+          "aula": "C_A1"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Italiano",
+          "aula": "C_C12"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "C_A6"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Inglese",
+          "aula": "C_C10"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "C_C12"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Geostoria"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Italiano",
+          "aula": "C_C11"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Lab. Artistico",
+          "aula": "C_A6"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Scienze Naturali",
+          "aula": "C_C13"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "Religione",
+          "aula": "C_C13"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Scienze Motorie",
+          "aula": "C_Pal"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "MateInfo",
+          "aula": "C_C13"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "C_A6"
+        },
+        {
+          "orario": "09:55-10:50",
+          "materia": "Inglese",
+          "aula": "C_C11"
+        },
+        {
+          "orario": "10:50-13:55",
+          "materia": "Disc. Geometriche",
+          "aula": "C_C15"
+        }
+      ]
+    },
+    "2B": {
+      "Lunedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Religione",
+          "aula": "C_C15"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "Geostoria",
+          "aula": "C_C15"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Inglese",
+          "aula": "C_C14"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "MateInfo",
+          "aula": "C_C14"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Scienze Naturali",
+          "aula": "C_C14"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Lab. Artistico",
+          "aula": "C_A7"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "C_A6"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Italiano",
+          "aula": "C_C12"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Inglese",
+          "aula": "C_C12"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "C_C13"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Italiano",
+          "aula": "C_C13"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "MateInfo",
+          "aula": "C_C13"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "MateInfo",
+          "aula": "C_C13"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Scienze Motorie",
+          "aula": "C_Pal"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "C_A6"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Scienze Naturali",
+          "aula": "C_C12"
+        },
+        {
+          "orario": "10:55-13:45",
+          "materia": "Disc. Geometriche",
+          "aula": "C_C15"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-10:50",
+          "materia": "Disc. Plastiche",
+          "aula": "C_A1"
+        },
+        {
+          "orario": "10:50-13:00",
+          "materia": "Geostoria",
+          "aula": "C_C13"
+        },
+        {
+          "orario": "13:00-13:55",
+          "materia": "Storia dell'arte",
+          "aula": "C_C13"
+        }
+      ]
+    },
+    "2C": {
+      "Lunedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Scienze Naturali",
+          "aula": "C_A4"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "MateInfo",
+          "aula": "C_A4"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Italiano",
+          "aula": "C_C15"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Storia dell'arte",
+          "aula": "C_C15"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Disc. Geometriche",
+          "aula": "C_C15"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "C_A7"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Storia dell'arte",
+          "aula": "C_C14"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Geostoria",
+          "aula": "C_C14"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Disc. Plastiche",
+          "aula": "C_A1"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "C_A7"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Lab. Artistico",
+          "aula": "C_B8"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Scienze Motorie",
+          "aula": "C_Pal"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Italiano",
+          "aula": "C_C13"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Scienze Naturali",
+          "aula": "C_C14"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "Inglese",
+          "aula": "C_C14"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "Inglese",
+          "aula": "C_C13"
+        },
+        {
+          "orario": "09:55-10:50",
+          "materia": "Religione",
+          "aula": "C_C13"
+        },
+        {
+          "orario": "10:50-13:00",
+          "materia": "MateInfo",
+          "aula": "C_C12"
+        },
+        {
+          "orario": "13:00-13:55",
+          "materia": "Geostoria",
+          "aula": "C_C12"
+        }
+      ]
+    },
+    "2E": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "MateInfo",
+          "aula": "P_C1"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Storia dell'arte",
+          "aula": "P_C1"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Geostoria",
+          "aula": "P_C1"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Inglese",
+          "aula": "P_C1"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "Geostoria",
+          "aula": "P_C1"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "P_A1"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Scienze Motorie",
+          "aula": "Palestra p 1"
+        },
+        {
+          "orario": "09:45-12:55",
+          "materia": "Lab. Artistico",
+          "aula": "P_A2"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "Scienze Naturali",
+          "aula": "P_C1"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Inglese",
+          "aula": "P_C1"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Religione",
+          "aula": "P_C1"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Italiano",
+          "aula": "P_C1"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "MateInfo",
+          "aula": "P_C1"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "P_A1"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "P_C1"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Geostoria",
+          "aula": "P_C1"
+        },
+        {
+          "orario": "10:55-13:45",
+          "materia": "Disc. Geometriche",
+          "aula": "P_C4"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-10:50",
+          "materia": "Disc. Plastiche",
+          "aula": "P_E3"
+        },
+        {
+          "orario": "10:50-12:00",
+          "materia": "Scienze Naturali",
+          "aula": "P_C1"
+        },
+        {
+          "orario": "12:00-13:55",
+          "materia": "Italiano",
+          "aula": "P_C1"
+        }
+      ]
+    },
+    "2F": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Inglese",
+          "aula": "P_C2"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Geostoria",
+          "aula": "P_C2"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "P_D6"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "Storia dell'arte",
+          "aula": "P_C2"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Scienze Motorie",
+          "aula": "Palestra p 1"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "P_C2"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "MateInfo",
+          "aula": "P_C2"
+        },
+        {
+          "orario": "10:55-13:45",
+          "materia": "Disc. Geometriche",
+          "aula": "P_C4"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Geostoria",
+          "aula": "P_C2"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "Religione",
+          "aula": "P_C2"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Inglese",
+          "aula": "P_C2"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "P_D6"
+        },
+        {
+          "orario": "13:45-15:35",
+          "materia": "Italiano",
+          "aula": "P_C2"
+        },
+        {
+          "orario": "15:35-16:30",
+          "materia": "Scienze Naturali",
+          "aula": "P_C2"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Italiano",
+          "aula": "P_C2"
+        },
+        {
+          "orario": "09:45-12:55",
+          "materia": "Disc. Plastiche",
+          "aula": "P_E3"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "MateInfo",
+          "aula": "P_C2"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Scienze Naturali",
+          "aula": "P_C2"
+        },
+        {
+          "orario": "08:50-09:55",
+          "materia": "MateInfo",
+          "aula": "P_C2"
+        },
+        {
+          "orario": "09:55-10:50",
+          "materia": "Geostoria",
+          "aula": "P_C2"
+        },
+        {
+          "orario": "10:50-13:55",
+          "materia": "Lab. Artistico",
+          "aula": "P_A1"
+        }
+      ]
+    },
+    "2G": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "P_A1"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "MateInfo",
+          "aula": "P_A1"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Inglese",
+          "aula": "P_A1"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Disc. Plastiche",
+          "aula": "P_E3"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Lab. Artistico",
+          "aula": "P_A1"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Italiano",
+          "aula": "P_A1"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Storia dell'arte",
+          "aula": "P_A1"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "Geostoria",
+          "aula": "P_A1"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Religione",
+          "aula": "P_A1"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "Inglese",
+          "aula": "P_A1"
+        },
+        {
+          "orario": "09:45-12:55",
+          "materia": "Disc. Geometriche",
+          "aula": "P_C4"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "Scienze Naturali",
+          "aula": "P_C4"
+        },
+        {
+          "orario": "14:40-15:35",
+          "materia": "MateInfo",
+          "aula": "P_C4"
+        },
+        {
+          "orario": "15:35-16:30",
+          "materia": "Italiano",
+          "aula": "P_C4"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "P_A1"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Italiano",
+          "aula": "P_A1"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Scienze Motorie",
+          "aula": "Palestra p 2"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "P_A1"
+        },
+        {
+          "orario": "09:55-10:50",
+          "materia": "Scienze Naturali",
+          "aula": "P_A1"
+        },
+        {
+          "orario": "10:50-12:00",
+          "materia": "Inglese",
+          "aula": "P_A2"
+        },
+        {
+          "orario": "12:00-13:55",
+          "materia": "Geostoria",
+          "aula": "P_A2"
+        }
+      ]
+    },
+    "2L": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "09:45-12:55",
+          "materia": "Lab. Artistico",
+          "aula": "R_A07"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Disc. Plastiche",
+          "aula": "R_A05"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Inglese",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Italiano",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "R_A04"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Scienze Naturali",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Storia dell'arte",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Geostoria",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "Inglese",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "R_A04"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "MateInfo",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Italiano",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Scienze Motorie",
+          "aula": "R_Pal"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "MateInfo",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "08:50-12:00",
+          "materia": "Disc. Geometriche",
+          "aula": "R_B07"
+        },
+        {
+          "orario": "12:00-13:00",
+          "materia": "Geostoria",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "13:00-13:55",
+          "materia": "Religione",
+          "aula": "R_A02"
+        }
+      ]
+    },
+    "2M": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Scienze Motorie",
+          "aula": "R_Pal"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Inglese",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Lab. Artistico",
+          "aula": "R_A07"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Italiano",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "R_A04"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Religione",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "Geostoria",
+          "aula": "R_A02"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Disc. Geometriche",
+          "aula": "R_B07"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Inglese",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Disc. Plastiche",
+          "aula": "R_A05"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Italiano",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Disc. Graf. Pittoriche",
+          "aula": "R_A04"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "MateInfo",
+          "aula": "R_A02"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "Scienze Naturali",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "09:55-12:00",
+          "materia": "Geostoria",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "12:00-13:00",
+          "materia": "Storia dell'arte",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "13:00-13:55",
+          "materia": "MateInfo",
+          "aula": "R_A02"
+        }
+      ]
+    },
+    "3A AA": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Chimica",
+          "aula": "C_C9"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Religione",
+          "aula": "C_C9"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Storia dell'arte",
+          "aula": "C_C9"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Inglese",
+          "aula": "C_C9"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "C_C9"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Filosofia",
+          "aula": "C_C9"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Storia",
+          "aula": "C_C9"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Lab. AA",
+          "aula": "C_A4"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Italiano",
+          "aula": "C_C9"
+        },
+        {
+          "orario": "09:45-12:55",
+          "materia": "Prog. AA",
+          "aula": "C_A4"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "MatFis",
+          "aula": "C_A4"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Prog. AA",
+          "aula": "C_A4"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "MatFis",
+          "aula": "C_C9"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Lab. AA",
+          "aula": "C_A4"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Inglese",
+          "aula": "C_C9"
+        },
+        {
+          "orario": "08:50-09:55",
+          "materia": "Storia",
+          "aula": "C_C9"
+        },
+        {
+          "orario": "09:55-12:00",
+          "materia": "Scienze Motorie",
+          "aula": "C_Pal"
+        },
+        {
+          "orario": "12:00-13:55",
+          "materia": "Italiano",
+          "aula": "C_C9"
+        },
+        {
+          "orario": "13:55-14:50",
+          "materia": "MatFis",
+          "aula": "C_C9"
+        }
+      ]
+    },
+    "3B AF": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Inglese",
+          "aula": "C_A6"
+        },
+        {
+          "orario": "09:45-12:55",
+          "materia": "Lab. Plastica",
+          "aula": "C_A1"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "MatFis",
+          "aula": "C_C11"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Filosofia",
+          "aula": "C_C15"
+        },
+        {
+          "orario": "08:50-10:55",
+          "materia": "Scienze Motorie",
+          "aula": "C_Pal"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "MatFis",
+          "aula": "C_C13"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Lab. AF",
+          "aula": "C_B8"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "ItaStoria",
+          "aula": "C_C14"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Storia dell'arte",
+          "aula": "C_C14"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "MatFis",
+          "aula": "C_C14"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Prog. AF",
+          "aula": "C_A7"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "ItaStoria",
+          "aula": "C_A4"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "Chimica",
+          "aula": "C_C12"
+        },
+        {
+          "orario": "09:55-10:50",
+          "materia": "Inglese",
+          "aula": "C_C12"
+        },
+        {
+          "orario": "10:50-12:00",
+          "materia": "ItaStoria",
+          "aula": "C_C14"
+        },
+        {
+          "orario": "12:00-13:00",
+          "materia": "Storia dell'arte",
+          "aula": "C_C14"
+        },
+        {
+          "orario": "13:00-13:55",
+          "materia": "Filosofia",
+          "aula": "C_C14"
+        },
+        {
+          "orario": "13:55-14:50",
+          "materia": "Religione",
+          "aula": "C_C14"
+        }
+      ]
+    },
+    "3C DE TS": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "C_A5"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "MatFis",
+          "aula": "C_A5"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Inglese",
+          "aula": "C_A5"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Lab. TS",
+          "aula": "C_A2"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Storia",
+          "aula": "C_A5"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Filosofia",
+          "aula": "C_A5"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Prog. TS",
+          "aula": "C_A2"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Lab. TS",
+          "aula": "C_A2"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "MatFis",
+          "aula": "C_A5"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Italiano",
+          "aula": "C_A5"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Italiano",
+          "aula": "C_C15"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Storia dell'arte",
+          "aula": "C_C15"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Religione",
+          "aula": "C_A2"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Inglese",
+          "aula": "C_A2"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Prog. TS",
+          "aula": "C_A2"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "Scienze Motorie",
+          "aula": "C_Pal"
+        },
+        {
+          "orario": "09:55-12:00",
+          "materia": "Chimica",
+          "aula": "C_A6"
+        },
+        {
+          "orario": "12:00-13:00",
+          "materia": "Storia",
+          "aula": "C_C10"
+        },
+        {
+          "orario": "13:00-13:55",
+          "materia": "MatFis",
+          "aula": "C_C10"
+        },
+        {
+          "orario": "13:55-14:50",
+          "materia": "Filosofia",
+          "aula": "C_C10"
+        }
+      ]
+    },
+    "3C DE VE": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "C_A5"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "MatFis",
+          "aula": "C_A5"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Inglese",
+          "aula": "C_A5"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Prog. VE",
+          "aula": "C_A5"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Storia",
+          "aula": "C_A5"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Filosofia",
+          "aula": "C_A5"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Lab. VE",
+          "aula": "C_A5"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Lab. VE",
+          "aula": "C_A5"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "MatFis",
+          "aula": "C_A5"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Italiano",
+          "aula": "C_A5"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Italiano",
+          "aula": "C_C15"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Storia dell'arte",
+          "aula": "C_C15"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Religione",
+          "aula": "C_A2"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Inglese",
+          "aula": "C_A2"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Prog. VE",
+          "aula": "C_A5"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "Scienze Motorie",
+          "aula": "C_Pal"
+        },
+        {
+          "orario": "09:55-12:00",
+          "materia": "Chimica",
+          "aula": "C_A1"
+        },
+        {
+          "orario": "12:00-13:00",
+          "materia": "Storia",
+          "aula": "C_C10"
+        },
+        {
+          "orario": "13:00-13:55",
+          "materia": "MatFis",
+          "aula": "C_C10"
+        },
+        {
+          "orario": "13:55-14:50",
+          "materia": "Filosofia",
+          "aula": "C_C10"
+        }
+      ]
+    },
+    "3E AA": {
+      "Lunedì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Lab. AA",
+          "aula": "P_C6"
+        },
+        {
+          "orario": "10:55-13:45",
+          "materia": "Prog. AA",
+          "aula": "P_C5"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Italiano",
+          "aula": "P_D1"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Storia dell'arte",
+          "aula": "P_D1"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Chimica",
+          "aula": "P_D1"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "MatFis",
+          "aula": "P_D1"
+        },
+        {
+          "orario": "14:40-15:35",
+          "materia": "Storia",
+          "aula": "P_D1"
+        },
+        {
+          "orario": "15:35-16:30",
+          "materia": "MatFis",
+          "aula": "P_D1"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "MatFis",
+          "aula": "P_D1"
+        },
+        {
+          "orario": "08:50-10:55",
+          "materia": "Italiano",
+          "aula": "P_D1"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Filosofia",
+          "aula": "P_D1"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "Inglese",
+          "aula": "P_D1"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "P_D1"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Religione",
+          "aula": "P_D1"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Inglese",
+          "aula": "P_D1"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Prog. AA",
+          "aula": "P_C5"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "MatFis",
+          "aula": "P_D1"
+        },
+        {
+          "orario": "08:50-09:55",
+          "materia": "Storia",
+          "aula": "P_D1"
+        },
+        {
+          "orario": "09:55-12:00",
+          "materia": "Scienze Motorie",
+          "aula": "Palestra p 1"
+        },
+        {
+          "orario": "12:00-14:50",
+          "materia": "Lab. AA",
+          "aula": "P_C6"
+        }
+      ]
+    },
+    "3F AF": {
+      "Lunedì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Prog. AF",
+          "aula": "P_E5"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "MatFis",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Italiano",
+          "aula": "P_F6"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Filosofia",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "MatFis",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "09:45-12:55",
+          "materia": "Prog. AF",
+          "aula": "P_E2"
+        },
+        {
+          "orario": "13:45-15:35",
+          "materia": "Storia dell'arte",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "15:35-16:30",
+          "materia": "Storia",
+          "aula": "P_F6"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Lab. AF",
+          "aula": "P_D6"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Religione",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "MatFis",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "Filosofia",
+          "aula": "P_F6"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Lab. AF",
+          "aula": "P_D6"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "MatFis",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Storia dell'arte",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "Inglese",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Chimica",
+          "aula": "P_F6"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "Inglese",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "09:55-10:50",
+          "materia": "Storia",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "10:50-13:00",
+          "materia": "Scienze Motorie",
+          "aula": "Palestra p 2"
+        },
+        {
+          "orario": "13:00-14:50",
+          "materia": "Italiano",
+          "aula": "P_F6"
+        }
+      ]
+    },
+    "3F DE MO": {
+      "Lunedì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Prog. DE MO",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "MatFis",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Italiano",
+          "aula": "P_F6"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Filosofia",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "MatFis",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "09:45-12:55",
+          "materia": "Prog. DE MO",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "13:45-15:35",
+          "materia": "Storia dell'arte",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "15:35-16:30",
+          "materia": "Storia",
+          "aula": "P_F6"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Lab. DE MO",
+          "aula": "P_E2"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Religione",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "MatFis",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "Filosofia",
+          "aula": "P_F6"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Lab. DE MO",
+          "aula": "P_E2"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "MatFis",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Storia dell'arte",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "Inglese",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Chimica",
+          "aula": "P_F6"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "Inglese",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "09:55-10:50",
+          "materia": "Storia",
+          "aula": "P_F6"
+        },
+        {
+          "orario": "10:50-13:00",
+          "materia": "Scienze Motorie",
+          "aula": "Palestra p 2"
+        },
+        {
+          "orario": "13:00-14:50",
+          "materia": "Italiano",
+          "aula": "P_F6"
+        }
+      ]
+    },
+    "3L AM": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "ItaStoria",
+          "aula": "R_B02"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Lab. AM",
+          "aula": "R_A11_15"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "MatFis",
+          "aula": "R_B02"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Lab. AM",
+          "aula": "R_A11_15"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "ItaStoria",
+          "aula": "R_B02"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "Storia dell'arte",
+          "aula": "R_B02"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "R_B02"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Scienze Naturali",
+          "aula": "R_B02"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "ItaStoria",
+          "aula": "R_B02"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "09:45-10:55",
+          "materia": "MatFis",
+          "aula": "R_B02"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Inglese",
+          "aula": "R_B02"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "Filosofia",
+          "aula": "R_B02"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Scienze Motorie",
+          "aula": "R_Pal"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "ItaStoria",
+          "aula": "R_B02"
+        },
+        {
+          "orario": "08:50-09:55",
+          "materia": "MatFis",
+          "aula": "R_B02"
+        },
+        {
+          "orario": "09:55-10:50",
+          "materia": "Religione",
+          "aula": "R_B02"
+        },
+        {
+          "orario": "10:50-13:00",
+          "materia": "Lab. AM",
+          "aula": "R_A11_15"
+        },
+        {
+          "orario": "13:00-13:55",
+          "materia": "Filosofia",
+          "aula": "R_B02"
+        },
+        {
+          "orario": "13:55-14:50",
+          "materia": "Inglese",
+          "aula": "R_B02"
+        }
+      ]
+    },
+    "3M GR": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Lab. GR",
+          "aula": "R_A08_14"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Storia dell'arte",
+          "aula": "R_B03"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Prog. GR",
+          "aula": "R_A08_14"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia",
+          "aula": "R_B03"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "MatFis",
+          "aula": "R_B03"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Italiano",
+          "aula": "R_B03"
+        },
+        {
+          "orario": "13:45-15:35",
+          "materia": "Lab. GR",
+          "aula": "R_A08_14"
+        },
+        {
+          "orario": "15:35-16:30",
+          "materia": "Inglese",
+          "aula": "R_B03"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "MatFis",
+          "aula": "R_B03"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Storia dell'arte",
+          "aula": "R_B03"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Scienze Motorie",
+          "aula": "R_Pal"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "Inglese",
+          "aula": "R_B03"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Scienze Naturali",
+          "aula": "R_B03"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Filosofia",
+          "aula": "R_B03"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Lab. GR",
+          "aula": "R_A08_14"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "MatFis",
+          "aula": "R_B03"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Prog. GR",
+          "aula": "R_A08_14"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "Italiano",
+          "aula": "R_B03"
+        },
+        {
+          "orario": "09:55-10:50",
+          "materia": "Inglese",
+          "aula": "R_B03"
+        },
+        {
+          "orario": "10:50-12:00",
+          "materia": "Filosofia",
+          "aula": "R_B03"
+        },
+        {
+          "orario": "12:00-13:00",
+          "materia": "Religione",
+          "aula": "R_B03"
+        },
+        {
+          "orario": "13:00-14:50",
+          "materia": "Prog. GR",
+          "aula": "R_A08_14"
+        }
+      ]
+    },
+    "4A AA": {
+      "Lunedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Storia dell'arte",
+          "aula": "C_C10"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "ItaStoria",
+          "aula": "C_C10"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Chimica",
+          "aula": "C_C10"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "MatFis",
+          "aula": "C_C10"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Prog. AA",
+          "aula": "C_A4"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Scienze Motorie",
+          "aula": "C_Pal"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Lab. AA",
+          "aula": "C_C24 STEM"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "ItaStoria",
+          "aula": "C_C10"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Inglese",
+          "aula": "C_C10"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Storia dell'arte",
+          "aula": "C_C10"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Religione",
+          "aula": "C_C10"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "Inglese",
+          "aula": "C_C10"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "MatFis",
+          "aula": "C_C10"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "ItaStoria",
+          "aula": "C_C10"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Lab. AA",
+          "aula": "C_C24 STEM"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "ItaStoria",
+          "aula": "C_C10"
+        },
+        {
+          "orario": "09:55-12:00",
+          "materia": "Filosofia",
+          "aula": "C_C10"
+        },
+        {
+          "orario": "12:00-14:50",
+          "materia": "Prog. AA",
+          "aula": "C_A4"
+        }
+      ]
+    },
+    "4E AA": {
+      "Lunedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Filosofia",
+          "aula": "P_C4"
+        },
+        {
+          "orario": "08:50-10:55",
+          "materia": "ItaStoria",
+          "aula": "P_C4"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Inglese",
+          "aula": "P_C4"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Storia dell'arte",
+          "aula": "P_C4"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Prog. AA",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Filosofia",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Storia dell'arte",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Lab. AA",
+          "aula": "P_C6"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Lab. AA",
+          "aula": "P_C6"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Inglese",
+          "aula": "P_C6"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "ItaStoria",
+          "aula": "P_C6"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "Religione",
+          "aula": "P_C6"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "MatFis",
+          "aula": "P_C6"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "ItaStoria",
+          "aula": "P_C6"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Chimica",
+          "aula": "P_C6"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "Inglese",
+          "aula": "P_C6"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Scienze Motorie",
+          "aula": "Palestra p 1"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-10:50",
+          "materia": "Prog. AA",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "10:50-13:00",
+          "materia": "MatFis",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "13:00-14:50",
+          "materia": "ItaStoria",
+          "aula": "P_C5"
+        }
+      ]
+    },
+    "4F DE MO": {
+      "Lunedì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Lab. DE MO",
+          "aula": "P_E2"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Inglese",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "ItaStoria",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "MatFis",
+          "aula": "P_F7"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "MatFis",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Scienze Motorie",
+          "aula": "Palestra p 1"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Filosofia",
+          "aula": "P_D4"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Lab. DE MO",
+          "aula": "P_E2"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Chimica",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "09:45-12:55",
+          "materia": "Prog. DE MO",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "ItaStoria",
+          "aula": "P_F7"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "ItaStoria",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Filosofia",
+          "aula": "P_D4"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Religione",
+          "aula": "P_D4"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "MatFis",
+          "aula": "P_D4"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Prog. DE MO",
+          "aula": "P_F7"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "Storia dell'arte",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "09:55-10:50",
+          "materia": "MatFis",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "10:50-13:00",
+          "materia": "ItaStoria",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "13:00-14:50",
+          "materia": "Inglese",
+          "aula": "P_F7"
+        }
+      ]
+    },
+    "4F SC": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Prog. SC",
+          "aula": "P_E8"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Scenotecnica",
+          "aula": "P_E8"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Inglese",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "ItaStoria",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "MatFis",
+          "aula": "P_F7"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "MatFis",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Scienze Motorie",
+          "aula": "Palestra p 1"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Filosofia",
+          "aula": "P_D4"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Lab. SC",
+          "aula": "P_E8"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Chimica",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Lab. SC",
+          "aula": "P_E8"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Scenotecnica",
+          "aula": "P_E8"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "ItaStoria",
+          "aula": "P_F7"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "ItaStoria",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Filosofia",
+          "aula": "P_D4"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Religione",
+          "aula": "P_D4"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "MatFis",
+          "aula": "P_D4"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Prog. SC",
+          "aula": "P_E8"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "Storia dell'arte",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "09:55-10:50",
+          "materia": "MatFis",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "10:50-13:00",
+          "materia": "ItaStoria",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "13:00-14:50",
+          "materia": "Inglese",
+          "aula": "P_F7"
+        }
+      ]
+    },
+    "4G DE TS": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Inglese",
+          "aula": "P_D5"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Filosofia",
+          "aula": "P_D5"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Storia",
+          "aula": "P_D5"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "MatFis",
+          "aula": "P_D5"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Filosofia",
+          "aula": "P_D5"
+        },
+        {
+          "orario": "08:50-10:55",
+          "materia": "Chimica",
+          "aula": "P_D5"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Storia dell'arte",
+          "aula": "P_D5"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Italiano",
+          "aula": "P_D5"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "MatFis",
+          "aula": "P_D5"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Religione",
+          "aula": "P_D5"
+        },
+        {
+          "orario": "10:55-13:45",
+          "materia": "Lab. TS",
+          "aula": "P_D5"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Prog. TS",
+          "aula": "P_D5"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Storia dell'arte",
+          "aula": "P_D5"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Storia",
+          "aula": "P_D5"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Lab. TS",
+          "aula": "P_D5"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "Scienze Motorie",
+          "aula": "Palestra p 1"
+        },
+        {
+          "orario": "09:55-10:50",
+          "materia": "Inglese",
+          "aula": "P_D5"
+        },
+        {
+          "orario": "10:50-13:55",
+          "materia": "Prog. TS",
+          "aula": "P_D5"
+        },
+        {
+          "orario": "13:55-14:50",
+          "materia": "Italiano",
+          "aula": "P_D5"
+        }
+      ]
+    },
+    "4H AF": {
+      "Lunedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Storia",
+          "aula": "P_D3"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "Filosofia",
+          "aula": "P_D3"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "MatFis",
+          "aula": "P_D3"
+        },
+        {
+          "orario": "10:55-13:45",
+          "materia": "Lab. AF",
+          "aula": "P_A2"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Inglese",
+          "aula": "P_D3"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Italiano",
+          "aula": "P_D3"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "MatFis",
+          "aula": "P_D3"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Italiano",
+          "aula": "P_D3"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Lab. Plastica",
+          "aula": "P_E5"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Chimica",
+          "aula": "P_D3"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "MatFis",
+          "aula": "P_D3"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Storia dell'arte",
+          "aula": "P_D3"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "Filosofia",
+          "aula": "P_D3"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "MatFis",
+          "aula": "P_D3"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Storia",
+          "aula": "P_D3"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Religione",
+          "aula": "P_D3"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Prog. AF",
+          "aula": "P_D6"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "Scienze Motorie",
+          "aula": "Palestra p 2"
+        },
+        {
+          "orario": "09:55-12:00",
+          "materia": "Italiano",
+          "aula": "P_D3"
+        },
+        {
+          "orario": "12:00-13:00",
+          "materia": "Inglese",
+          "aula": "P_D3"
+        },
+        {
+          "orario": "13:00-14:50",
+          "materia": "Storia dell'arte",
+          "aula": "P_D3"
+        }
+      ]
+    },
+    "4L AM": {
+      "Lunedì": [
+        {
+          "orario": "09:45-10:55",
+          "materia": "ItaStoria",
+          "aula": "R_B04"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Filosofia",
+          "aula": "R_B04"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Storia dell'arte",
+          "aula": "R_B04"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "Inglese",
+          "aula": "R_B04"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Scienze Naturali",
+          "aula": "R_B04"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Storia dell'arte",
+          "aula": "R_B04"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "MatFis",
+          "aula": "R_B04"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "Religione",
+          "aula": "R_B04"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Scienze Motorie",
+          "aula": "R_Pal"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "ItaStoria",
+          "aula": "R_B04"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Lab. AM",
+          "aula": "R_A11_15"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Inglese",
+          "aula": "R_B04"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "ItaStoria",
+          "aula": "R_B04"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "MatFis",
+          "aula": "R_B04"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Lab. AM",
+          "aula": "R_A11_15"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "ItaStoria",
+          "aula": "R_B04"
+        },
+        {
+          "orario": "09:55-12:00",
+          "materia": "MatFis",
+          "aula": "R_B04"
+        },
+        {
+          "orario": "12:00-13:00",
+          "materia": "Filosofia",
+          "aula": "R_B04"
+        },
+        {
+          "orario": "13:00-14:50",
+          "materia": "Lab. AM",
+          "aula": "R_A11_15"
+        }
+      ]
+    },
+    "4M GR": {
+      "Lunedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Filosofia",
+          "aula": "R_B05"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "ItaStoria",
+          "aula": "R_B05"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Inglese",
+          "aula": "R_B05"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Scienze Motorie",
+          "aula": "R_Pal"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "MatFis",
+          "aula": "R_B05"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "ItaStoria",
+          "aula": "R_B05"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Lab. GR",
+          "aula": "R_A08_14"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "Inglese",
+          "aula": "R_B05"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Prog. GR",
+          "aula": "R_A12_16"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "R_B05"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "ItaStoria",
+          "aula": "R_B05"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Prog. GR",
+          "aula": "R_A08_14"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "ItaStoria",
+          "aula": "R_B05"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Prog. GR",
+          "aula": "R_A12_16"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Filosofia",
+          "aula": "R_B05"
+        },
+        {
+          "orario": "13:45-15:35",
+          "materia": "Lab. GR",
+          "aula": "R_A12_16"
+        },
+        {
+          "orario": "15:35-16:30",
+          "materia": "MatFis",
+          "aula": "R_B05"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "Lab. GR",
+          "aula": "R_A08_14"
+        },
+        {
+          "orario": "09:55-12:00",
+          "materia": "Scienze Naturali",
+          "aula": "R_B05"
+        },
+        {
+          "orario": "12:00-13:00",
+          "materia": "MatFis",
+          "aula": "R_B05"
+        },
+        {
+          "orario": "13:00-13:55",
+          "materia": "Storia dell'arte",
+          "aula": "R_B05"
+        },
+        {
+          "orario": "13:55-14:50",
+          "materia": "Religione",
+          "aula": "R_B05"
+        }
+      ]
+    },
+    "5A AA": {
+      "Lunedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "MatFis",
+          "aula": "C_C11"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "C_C10"
+        },
+        {
+          "orario": "09:45-12:55",
+          "materia": "Lab. AA",
+          "aula": "C_A4"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Prog. AA",
+          "aula": "C_A4"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "MatFis",
+          "aula": "C_C10"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "ItaStoria",
+          "aula": "C_C10"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Lab. AA",
+          "aula": "C_A4"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Scienze Motorie",
+          "aula": "C_Pal"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "ItaStoria",
+          "aula": "C_C9"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Filosofia",
+          "aula": "C_C9"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "MatFis",
+          "aula": "C_C9"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Prog. AA",
+          "aula": "C_A4"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "C_C11"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "ItaStoria",
+          "aula": "C_C11"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Inglese",
+          "aula": "C_C11"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-10:50",
+          "materia": "Lab. AA",
+          "aula": "C_A4"
+        },
+        {
+          "orario": "10:50-12:00",
+          "materia": "Inglese",
+          "aula": "C_C11"
+        },
+        {
+          "orario": "12:00-13:00",
+          "materia": "Religione",
+          "aula": "C_C11"
+        },
+        {
+          "orario": "13:00-13:55",
+          "materia": "Filosofia",
+          "aula": "C_C11"
+        },
+        {
+          "orario": "13:55-14:50",
+          "materia": "ItaStoria",
+          "aula": "C_C11"
+        }
+      ]
+    },
+    "5B AF": {
+      "Lunedì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Prog. AF",
+          "aula": "C_B8"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Scienze Motorie",
+          "aula": "C_Pal"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "MatFis",
+          "aula": "C_C14"
+        },
+        {
+          "orario": "09:45-13:45",
+          "materia": "Lab. Plastica",
+          "aula": "C_A1"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Filosofia",
+          "aula": "C_B8"
+        },
+        {
+          "orario": "08:50-10:55",
+          "materia": "MatFis",
+          "aula": "C_B8"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "ItaStoria",
+          "aula": "C_C12"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "Storia dell'arte",
+          "aula": "C_C12"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Inglese",
+          "aula": "C_C12"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-11:55",
+          "materia": "Lab. AF",
+          "aula": "C_B8"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Inglese",
+          "aula": "C_B8"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "ItaStoria",
+          "aula": "C_B8"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-10:50",
+          "materia": "ItaStoria",
+          "aula": "C_C14"
+        },
+        {
+          "orario": "10:50-12:00",
+          "materia": "Religione",
+          "aula": "C_A7"
+        },
+        {
+          "orario": "12:00-13:00",
+          "materia": "Filosofia",
+          "aula": "C_A7"
+        },
+        {
+          "orario": "13:00-14:50",
+          "materia": "Storia dell'arte",
+          "aula": "C_A7"
+        }
+      ]
+    },
+    "5C DE TS": {
+      "Lunedì": [
+        {
+          "orario": "08:00-10:55",
+          "materia": "Lab. TS",
+          "aula": "C_A2"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "ItaStoria",
+          "aula": "C_B8"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Religione",
+          "aula": "C_B8"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Prog. TS",
+          "aula": "C_A2"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "ItaStoria",
+          "aula": "C_B8"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "MatFis",
+          "aula": "C_B8"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Lab. TS",
+          "aula": "C_A2"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "C_C15"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Filosofia",
+          "aula": "C_A6"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "MatFis",
+          "aula": "C_A6"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Prog. TS",
+          "aula": "C_A2"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "ItaStoria",
+          "aula": "C_C14"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Inglese",
+          "aula": "C_C14"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Scienze Motorie",
+          "aula": "C_Pal"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Storia dell'arte",
+          "aula": "C_C11"
+        },
+        {
+          "orario": "08:50-09:55",
+          "materia": "Inglese",
+          "aula": "C_C11"
+        },
+        {
+          "orario": "09:55-13:00",
+          "materia": "Lab. TS",
+          "aula": "C_A2"
+        },
+        {
+          "orario": "13:00-13:55",
+          "materia": "ItaStoria",
+          "aula": "C_A2"
+        },
+        {
+          "orario": "13:55-14:50",
+          "materia": "Filosofia",
+          "aula": "C_A2"
+        }
+      ]
+    },
+    "5D DE VE": {
+      "Lunedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "ItaStoria",
+          "aula": "C_A7"
+        },
+        {
+          "orario": "08:50-10:55",
+          "materia": "Scienze Motorie",
+          "aula": "C_Pal"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Religione",
+          "aula": "C_A7"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "MatFis",
+          "aula": "C_A7"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Lab. VE",
+          "aula": "C_A5"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "MatFis",
+          "aula": "C_SalaDZ"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "ItaStoria",
+          "aula": "C_A7"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Inglese",
+          "aula": "C_C11"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "ItaStoria",
+          "aula": "C_A4"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Storia dell'arte",
+          "aula": "C_SalaDZ"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "MatFis",
+          "aula": "C_SalaDZ"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Filosofia",
+          "aula": "C_SalaDZ"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Prog. VE",
+          "aula": "C_A5"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "C_C12"
+        },
+        {
+          "orario": "09:45-12:55",
+          "materia": "Lab. VE",
+          "aula": "C_A5"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "Inglese",
+          "aula": "C_A5"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "Lab. VE",
+          "aula": "C_A5"
+        },
+        {
+          "orario": "09:55-10:50",
+          "materia": "ItaStoria",
+          "aula": "C_A5"
+        },
+        {
+          "orario": "10:50-12:00",
+          "materia": "Filosofia",
+          "aula": "C_A5"
+        },
+        {
+          "orario": "12:00-14:50",
+          "materia": "Prog. VE",
+          "aula": "C_A5"
+        }
+      ]
+    },
+    "5E AA": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Inglese",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Lab. AA",
+          "aula": "P_C6"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "ItaStoria",
+          "aula": "P_C5"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Religione",
+          "aula": "P_C6"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "Filosofia",
+          "aula": "P_C6"
+        },
+        {
+          "orario": "09:45-12:55",
+          "materia": "Lab. AA",
+          "aula": "P_C6"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "MatFis",
+          "aula": "P_C6"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "ItaStoria",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "08:50-10:55",
+          "materia": "MatFis",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Inglese",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Prog. AA",
+          "aula": "P_C5"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Filosofia",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "ItaStoria",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "09:45-12:55",
+          "materia": "Prog. AA",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "Storia dell'arte",
+          "aula": "P_C5"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-10:50",
+          "materia": "Lab. AA",
+          "aula": "P_C6"
+        },
+        {
+          "orario": "10:50-12:00",
+          "materia": "MatFis",
+          "aula": "P_C6"
+        },
+        {
+          "orario": "12:00-13:55",
+          "materia": "Scienze Motorie",
+          "aula": "Palestra p 1"
+        },
+        {
+          "orario": "13:55-14:50",
+          "materia": "ItaStoria",
+          "aula": "P_C4"
+        }
+      ]
+    },
+    "5E DE MO": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Storia dell'arte",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Inglese",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Lab. DE MO",
+          "aula": "P_E2"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "ItaStoria",
+          "aula": "P_C5"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Religione",
+          "aula": "P_C6"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "Filosofia",
+          "aula": "P_C6"
+        },
+        {
+          "orario": "09:45-12:55",
+          "materia": "Lab. DE MO",
+          "aula": "P_E2"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "MatFis",
+          "aula": "P_C6"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "ItaStoria",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "08:50-10:55",
+          "materia": "MatFis",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Inglese",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Prog. DE MO",
+          "aula": "P_F7"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Filosofia",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "ItaStoria",
+          "aula": "P_C5"
+        },
+        {
+          "orario": "09:45-12:55",
+          "materia": "Prog. DE MO",
+          "aula": "P_F7"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "Storia dell'arte",
+          "aula": "P_C5"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-10:50",
+          "materia": "Lab. DE MO",
+          "aula": "P_E2"
+        },
+        {
+          "orario": "10:50-12:00",
+          "materia": "MatFis",
+          "aula": "P_C6"
+        },
+        {
+          "orario": "12:00-13:55",
+          "materia": "Scienze Motorie",
+          "aula": "Palestra p 1"
+        },
+        {
+          "orario": "13:55-14:50",
+          "materia": "ItaStoria",
+          "aula": "P_C4"
+        }
+      ]
+    },
+    "5L AM": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "MatFis",
+          "aula": "R_B13"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "ItaStoria",
+          "aula": "R_B13"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Inglese",
+          "aula": "R_B13"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Filosofia",
+          "aula": "R_B13"
+        },
+        {
+          "orario": "13:45-15:35",
+          "materia": "Lab. AM",
+          "aula": "R_A02"
+        },
+        {
+          "orario": "15:35-16:30",
+          "materia": "Religione",
+          "aula": "R_B13"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Lab. AM",
+          "aula": "R_A11_15"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "ItaStoria",
+          "aula": "R_B13"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Lab. AM",
+          "aula": "R_A11_15"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Inglese",
+          "aula": "R_B13"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Storia dell'arte",
+          "aula": "R_B13"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "ItaStoria",
+          "aula": "R_B13"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "ItaStoria",
+          "aula": "R_B13"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Inglese",
+          "aula": "R_B13"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "Filosofia",
+          "aula": "R_B13"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Lab. AM",
+          "aula": "R_A11_15"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "MatFis",
+          "aula": "R_B13"
+        },
+        {
+          "orario": "09:55-10:50",
+          "materia": "Storia dell'arte",
+          "aula": "R_B13"
+        },
+        {
+          "orario": "10:50-13:00",
+          "materia": "Scienze Motorie",
+          "aula": "R_Pal"
+        }
+      ]
+    },
+    "5M GR": {
+      "Lunedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Prog. GR",
+          "aula": "R_A12_16"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "Filosofia",
+          "aula": "R_B12"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "ItaStoria",
+          "aula": "R_B12"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "Religione",
+          "aula": "R_B12"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "MatFis",
+          "aula": "R_B12"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "ItaStoria",
+          "aula": "R_B12"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Lab. GR",
+          "aula": "R_A12_16"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Storia dell'arte",
+          "aula": "R_B12"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "Inglese",
+          "aula": "R_B12"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Lab. GR",
+          "aula": "R_A12_16"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "MatFis",
+          "aula": "R_B12"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "Storia dell'arte",
+          "aula": "R_B12"
+        },
+        {
+          "orario": "13:45-15:35",
+          "materia": "Prog. GR",
+          "aula": "R_A12_16"
+        },
+        {
+          "orario": "15:35-16:30",
+          "materia": "ItaStoria",
+          "aula": "R_B12"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "Inglese",
+          "aula": "R_B12"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "Filosofia",
+          "aula": "R_B12"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "ItaStoria",
+          "aula": "R_B12"
+        },
+        {
+          "orario": "10:55-11:55",
+          "materia": "MatFis",
+          "aula": "R_B12"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Lab. GR",
+          "aula": "R_A12_16"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "Prog. GR",
+          "aula": "R_A12_16"
+        },
+        {
+          "orario": "09:55-12:00",
+          "materia": "Lab. GR",
+          "aula": "R_A12_16"
+        },
+        {
+          "orario": "12:00-13:00",
+          "materia": "Inglese",
+          "aula": "R_B12"
+        },
+        {
+          "orario": "13:00-14:50",
+          "materia": "Scienze Motorie",
+          "aula": "R_Pal"
+        }
+      ]
+    },
+    "5N GR": {
+      "Lunedì": [
+        {
+          "orario": "08:00-08:50",
+          "materia": "ItaStoria",
+          "aula": "R_B11"
+        },
+        {
+          "orario": "08:50-09:45",
+          "materia": "Filosofia",
+          "aula": "R_B11"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Lab. GR",
+          "aula": "R_A12_16"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "Storia dell'arte",
+          "aula": "R_B11"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "Inglese",
+          "aula": "R_B11"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Prog. GR",
+          "aula": "R_A08_14"
+        }
+      ],
+      "Martedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Prog. GR",
+          "aula": "R_A08_14"
+        },
+        {
+          "orario": "09:45-10:55",
+          "materia": "MatFis",
+          "aula": "R_B11"
+        },
+        {
+          "orario": "10:55-12:55",
+          "materia": "ItaStoria",
+          "aula": "R_B11"
+        },
+        {
+          "orario": "12:55-13:45",
+          "materia": "Religione",
+          "aula": "R_B11"
+        }
+      ],
+      "Mercoledì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Scienze Motorie",
+          "aula": "R_Pal"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Prog. GR",
+          "aula": "R_A08_14"
+        },
+        {
+          "orario": "11:55-12:55",
+          "materia": "ItaStoria",
+          "aula": "R_B11"
+        },
+        {
+          "orario": "13:45-14:40",
+          "materia": "Inglese",
+          "aula": "R_B11"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Lab. GR",
+          "aula": "R_A08_14"
+        }
+      ],
+      "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Lab. GR",
+          "aula": "R_A08_14"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "ItaStoria",
+          "aula": "R_B11"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "MatFis",
+          "aula": "R_B11"
+        }
+      ],
+      "Venerdì": [
+        {
+          "orario": "08:00-09:55",
+          "materia": "Storia dell'arte",
+          "aula": "R_B11"
+        },
+        {
+          "orario": "09:55-12:00",
+          "materia": "Lab. GR",
+          "aula": "R_A08_14"
+        },
+        {
+          "orario": "12:00-13:00",
+          "materia": "MatFis",
+          "aula": "R_B11"
+        },
+        {
+          "orario": "13:00-13:55",
+          "materia": "Inglese",
+          "aula": "R_B11"
+        },
+        {
+          "orario": "13:55-14:50",
+          "materia": "Filosofia",
+          "aula": "R_B11"
+        }
+      ]
+    }
+  }
+}

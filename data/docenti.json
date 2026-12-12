@@ -1,0 +1,7147 @@
+{
+  "scuola": "Liceo Artistico Statale \"Michelangelo Guggenheim\" - Venezia",
+  "fasce_orarie": {
+    "lunedi_giovedi": [
+      "08:00-08:50",
+      "08:50-09:45",
+      "09:45-10:55",
+      "10:55-11:55",
+      "11:55-12:55",
+      "12:55-13:45",
+      "13:45-14:40",
+      "14:40-15:35",
+      "15:35-16:30"
+    ],
+    "venerdi": [
+      "08:00-08:50",
+      "08:50-09:55",
+      "09:55-10:50",
+      "10:50-12:00",
+      "12:00-13:00",
+      "13:00-13:55",
+      "13:55-14:50",
+      "14:50-15:45",
+      "15:45-16:40"
+    ]
+  },
+  "docenti_rilevati": [
+    "Amadi",
+    "Balbi",
+    "Baldissera",
+    "Baldisseri",
+    "Barichello",
+    "Bifera",
+    "Bonanome",
+    "Bonavita",
+    "Caraceni",
+    "Ceron",
+    "Coccato",
+    "Conti",
+    "Cristina",
+    "Daissè",
+    "Danieli",
+    "De Marchi",
+    "Di Venere",
+    "Diliberto",
+    "Doja",
+    "Fabbro",
+    "Fagarazzi",
+    "Favaro E.",
+    "Favaro M.",
+    "Favero",
+    "Fenucciu",
+    "Ferrazzuto",
+    "Fogliani",
+    "Gasparini",
+    "Genchi",
+    "Gioli",
+    "Iorio",
+    "La Pegna",
+    "Lai",
+    "Loddo",
+    "Lopiano",
+    "Lorenzetti",
+    "Lorusso",
+    "Lucatello",
+    "Madricardo",
+    "Majcen",
+    "Majer",
+    "Mantia",
+    "Mantovani",
+    "Manzolli",
+    "Mao",
+    "Mazzon",
+    "Merolla A.",
+    "Merolla E.",
+    "Montanari",
+    "Montenegro",
+    "Muner",
+    "Murru",
+    "Natile",
+    "Ongarato",
+    "Pagan",
+    "Paglia",
+    "Penso",
+    "Penzo",
+    "Pistellato",
+    "Piva",
+    "Putelli",
+    "Romano A.",
+    "Romano G.",
+    "Romeo",
+    "Salerno",
+    "Scannicchio",
+    "Scarfi",
+    "Semenzato",
+    "Tallon",
+    "Tinelli",
+    "Tonetto",
+    "Tornincasa",
+    "Toscani",
+    "Trevisan",
+    "Tulini",
+    "Valenti",
+    "Versace",
+    "Vianello",
+    "Virgioli",
+    "Visaggio",
+    "Zampieri",
+    "Zanardi",
+    "Zanatta",
+    "Zaramella",
+    "Zavatta"
+  ],
+  "docenti": [
+    {
+      "id": "docenti-0-0",
+      "name": "Amadi",
+      "schedule": {
+        "Lunedì": [],
+        "Martedì": [
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_A1",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_B7",
+            "materia": "Italiano"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_B7",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "13:45-15:35",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_C2",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "15:35-16:30",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_C4",
+            "materia": "Italiano"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_C2",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_A1",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_B7",
+            "materia": "Italiano"
+          }
+        ],
+        "Venerdì": []
+      }
+    },
+    {
+      "id": "docenti-0-1",
+      "name": "Balbi",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "10:55-13:45",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_A2",
+            "materia": "Lab. AF"
+          },
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "P_A1",
+            "materia": "Disc. Graf. Pittoriche"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_A6",
+            "materia": "Disc. Graf. Pittoriche"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_A6",
+            "materia": "Disc. Graf. Pittoriche"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "13:45-14:40",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "P_A1",
+            "materia": "Disc. Graf. Pittoriche"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_A6",
+            "materia": "Disc. Graf. Pittoriche"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-09:55",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_A6",
+            "materia": "Disc. Graf. Pittoriche"
+          },
+          {
+            "orario": "09:55-10:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-0-2",
+      "name": "Baldissera",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_B05",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_B11",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_B12",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_B04",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_B13",
+            "materia": "Filosofia"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "3F AF / DE MO",
+            "aula": "P_F6",
+            "materia": "Filosofia"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "P_D1",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "3F AF / DE MO",
+            "aula": "P_F6",
+            "materia": "Filosofia"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:50-09:45",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_B12",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_B03",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_B13",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_B05",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_B02",
+            "materia": "Filosofia"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "10:50-12:00",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_B03",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "12:00-13:00",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_B04",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "13:00-13:55",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_B02",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "13:55-14:50",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_B11",
+            "materia": "Filosofia"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-0-3",
+      "name": "Baldisseri",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "3C DE TS/VE",
+            "aula": "C_A5",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "1A",
+            "aula": "C_C11",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Martedì": [],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_C13",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_SalaDZ",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "3B AF",
+            "aula": "C_C14",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_C12",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "3C DE TS/VE",
+            "aula": "C_C15",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "1A",
+            "aula": "C_C12",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "12:00-13:00",
+            "tipo": "lezione",
+            "classe": "3B AF",
+            "aula": "C_C14",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "13:00-13:55",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_C13",
+            "materia": "Storia dell'arte"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-0-4",
+      "name": "Barichello",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_C2",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "5E AA / DE MO",
+            "aula": "P_C5",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "4F DE MO / SC",
+            "aula": "P_F7",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_A1",
+            "materia": "Inglese"
+          }
+        ],
+        "Martedì": [],
+        "Mercoledì": [
+          {
+            "orario": "08:50-09:45",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_A1",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_C2",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "5E AA / DE MO",
+            "aula": "P_C5",
+            "materia": "Inglese"
+          }
+        ],
+        "Giovedì": [],
+        "Venerdì": [
+          {
+            "orario": "10:50-12:00",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_A2",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "13:00-14:50",
+            "tipo": "lezione",
+            "classe": "4F DE MO / SC",
+            "aula": "P_F7",
+            "materia": "Inglese"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-0-5",
+      "name": "Bifera",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "2C",
+            "aula": "C_C15",
+            "materia": "Disc. Geometriche"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "10:55-13:45",
+            "tipo": "lezione",
+            "classe": "1B",
+            "aula": "C_C15",
+            "materia": "Disc. Geometriche"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:50-09:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "09:45-12:55",
+            "tipo": "lezione",
+            "classe": "1A",
+            "aula": "C_C15",
+            "materia": "Disc. Geometriche"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "10:55-13:45",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_C15",
+            "materia": "Disc. Geometriche"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "10:50-13:55",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_C15",
+            "materia": "Disc. Geometriche"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-0-6",
+      "name": "Bonanome",
+      "schedule": {
+        "Lunedì": [],
+        "Martedì": [],
+        "Mercoledì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "3B AF",
+            "aula": "C_C14",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "5B AF",
+            "aula": "C_C12",
+            "materia": "ItaStoria"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "3B AF",
+            "aula": "C_A4",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "5B AF",
+            "aula": "C_B8",
+            "materia": "ItaStoria"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-10:50",
+            "tipo": "lezione",
+            "classe": "5B AF",
+            "aula": "C_C14",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "10:50-12:00",
+            "tipo": "lezione",
+            "classe": "3B AF",
+            "aula": "C_C14",
+            "materia": "ItaStoria"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-0-7",
+      "name": "Bonavita",
+      "schedule": {
+        "Lunedì": [],
+        "Martedì": [],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "4F DE MO / SC",
+            "aula": "P_F7",
+            "materia": "Chimica"
+          }
+        ],
+        "Giovedì": [],
+        "Venerdì": []
+      }
+    },
+    {
+      "id": "docenti-0-8",
+      "name": "Caraceni",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "5E AA / DE MO",
+            "aula": "P_C5",
+            "materia": "ItaStoria"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "P_D1",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "1E",
+            "aula": "P_B6",
+            "materia": "Italiano"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "5E AA / DE MO",
+            "aula": "P_C5",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "08:50-10:55",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "P_D1",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "P_C1",
+            "materia": "Italiano"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:50-09:45",
+            "tipo": "lezione",
+            "classe": "5E AA / DE MO",
+            "aula": "P_C5",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "1E",
+            "aula": "P_B6",
+            "materia": "Italiano"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "12:00-13:55",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "P_C1",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "13:55-14:50",
+            "tipo": "lezione",
+            "classe": "5E AA / DE MO",
+            "aula": "P_C4",
+            "materia": "ItaStoria"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-0-9",
+      "name": "Ceron",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "10:55-13:45",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "P_C5",
+            "materia": "Prog. AA"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "09:45-12:55",
+            "tipo": "lezione",
+            "classe": "5E AA",
+            "aula": "P_C6",
+            "materia": "Lab. AA"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "P_C6",
+            "materia": "Lab. AA"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "P_C6",
+            "materia": "Lab. AA"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "P_C5",
+            "materia": "Prog. AA"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-10:50",
+            "tipo": "lezione",
+            "classe": "5E AA",
+            "aula": "P_C6",
+            "materia": "Lab. AA"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-1-0",
+      "name": "Coccato",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "3F DE MO",
+            "aula": "P_F7",
+            "materia": "Prog. DE MO"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "5E DE MO",
+            "aula": "P_E2",
+            "materia": "Lab. DE MO"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "09:45-12:55",
+            "tipo": "lezione",
+            "classe": "3F DE MO",
+            "aula": "P_F7",
+            "materia": "Prog. DE MO"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "09:45-12:55",
+            "tipo": "lezione",
+            "classe": "4F DE MO",
+            "aula": "P_F7",
+            "materia": "Prog. DE MO"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "5E DE MO",
+            "aula": "P_F7",
+            "materia": "Prog. DE MO"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "09:45-12:55",
+            "tipo": "lezione",
+            "classe": "5E DE MO",
+            "aula": "P_F7",
+            "materia": "Prog. DE MO"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "4F DE MO",
+            "aula": "P_F7",
+            "materia": "Prog. DE MO"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-10:50",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_A2",
+            "materia": "Lab. Artistico"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-1-1",
+      "name": "Conti",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "2M",
+            "aula": "R_Pal",
+            "materia": "Scienze Motorie"
+          },
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_Pal",
+            "materia": "Scienze Motorie"
+          },
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "1L",
+            "aula": "R_Pal",
+            "materia": "Scienze Motorie"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_Pal",
+            "materia": "Scienze Motorie"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_Pal",
+            "materia": "Scienze Motorie"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_Pal",
+            "materia": "Scienze Motorie"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "2L",
+            "aula": "R_Pal",
+            "materia": "Scienze Motorie"
+          },
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_Pal",
+            "materia": "Scienze Motorie"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "12:00-13:55",
+            "tipo": "lezione",
+            "classe": "5E AA / DE MO",
+            "aula": "Palestra p 1",
+            "materia": "Scienze Motorie"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-1-2",
+      "name": "Cristina",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "1A",
+            "aula": "C_C12",
+            "materia": "Italiano"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "1A",
+            "aula": "C_C11",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_C10",
+            "materia": "ItaStoria"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "3A AA",
+            "aula": "C_C09",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_C09",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "3C DE TS/VE",
+            "aula": "C_A5",
+            "materia": "Italiano"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "3C DE TS/VE",
+            "aula": "C_C15",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_C11",
+            "materia": "ItaStoria"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "12:00-13:55",
+            "tipo": "lezione",
+            "classe": "3A AA",
+            "aula": "C_C09",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "13:55-14:50",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_C11",
+            "materia": "ItaStoria"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-1-3",
+      "name": "Daissè",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_A1",
+            "materia": "Disc. Graf. Pittoriche"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "12:55-13:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "4F SC",
+            "aula": "P_E8",
+            "materia": "Lab. SC"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_A2",
+            "materia": "Disc. Graf. Pittoriche"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "4F SC",
+            "aula": "P_E8",
+            "materia": "Lab. SC"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_A2",
+            "materia": "Disc. Graf. Pittoriche"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-09:55",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_A1",
+            "materia": "Disc. Graf. Pittoriche"
+          },
+          {
+            "orario": "09:55-10:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-1-4",
+      "name": "Danieli",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "1B",
+            "aula": "C_A6",
+            "materia": "Lab. Artistico"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "3A AA",
+            "aula": "C_A4",
+            "materia": "Lab. AA"
+          }
+        ],
+        "Mercoledì": [],
+        "Giovedì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "3A AA",
+            "aula": "C_A4",
+            "materia": "Lab. AA"
+          }
+        ],
+        "Venerdì": []
+      }
+    },
+    {
+      "id": "docenti-1-5",
+      "name": "De Marchi",
+      "schedule": {
+        "Lunedì": [],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "Palestra p 1",
+            "materia": "Scienze Motorie"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "4F DE MO / SC",
+            "aula": "Palestra p 1",
+            "materia": "Scienze Motorie"
+          }
+        ],
+        "Mercoledì": [],
+        "Giovedì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "Palestra p 2",
+            "materia": "Scienze Motorie"
+          },
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "Palestra p 1",
+            "materia": "Scienze Motorie"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-09:55",
+            "tipo": "lezione",
+            "classe": "4G DE TS",
+            "aula": "Palestra p 1",
+            "materia": "Scienze Motorie"
+          },
+          {
+            "orario": "10:50-13:00",
+            "tipo": "lezione",
+            "classe": "3F AF / DE MO",
+            "aula": "Palestra p 2",
+            "materia": "Scienze Motorie"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-1-6",
+      "name": "Di Venere",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "11:55-12:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "2M",
+            "aula": "R_A07",
+            "materia": "Lab. Artistico"
+          }
+        ],
+        "Martedì": [],
+        "Mercoledì": [],
+        "Giovedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          },
+          {
+            "orario": "08:50-09:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          },
+          {
+            "orario": "09:55-10:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          },
+          {
+            "orario": "10:50-12:00",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          },
+          {
+            "orario": "12:00-13:00",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-1-7",
+      "name": "Diliberto",
+      "schedule": {
+        "Lunedì": [],
+        "Martedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "3B AF",
+            "aula": "C_C15",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "3A AA",
+            "aula": "C_C09",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "3C DE TS/VE",
+            "aula": "C_A5",
+            "materia": "Filosofia"
+          }
+        ],
+        "Mercoledì": [],
+        "Giovedì": [],
+        "Venerdì": [
+          {
+            "orario": "09:55-12:00",
+            "tipo": "lezione",
+            "classe": "4A AA",
+            "aula": "C_C10",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "13:00-13:55",
+            "tipo": "lezione",
+            "classe": "3B AF",
+            "aula": "C_C14",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "13:55-14:50",
+            "tipo": "lezione",
+            "classe": "3C DE TS/VE",
+            "aula": "C_C10",
+            "materia": "Filosofia"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-1-8",
+      "name": "Doja",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_A11_I5",
+            "materia": "Lab. AM"
+          },
+          {
+            "orario": "13:45-15:35",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_A12_I6",
+            "materia": "Lab. AM"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_A12_I6",
+            "materia": "Lab. AM"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_A11_I5",
+            "materia": "Lab. AM"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_A11_I5",
+            "materia": "Lab. AM"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_A11_I5",
+            "materia": "Lab. AM"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_A11_I5",
+            "materia": "Lab. AM"
+          },
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_A11_I5",
+            "materia": "Lab. AM"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "10:50-13:00",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_A11_I5",
+            "materia": "Lab. AM"
+          },
+          {
+            "orario": "13:00-14:50",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_A11_I5",
+            "materia": "Lab. AM"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-1-9",
+      "name": "Fabbro",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_C15",
+            "materia": "Religione"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "3A AA",
+            "aula": "C_C09",
+            "materia": "Religione"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_A7",
+            "materia": "Religione"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "5C DE TS",
+            "aula": "C_B8",
+            "materia": "Religione"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "5E AA / DE MO",
+            "aula": "P_C6",
+            "materia": "Religione"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_A1",
+            "materia": "Religione"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_C2",
+            "materia": "Religione"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "P_C1",
+            "materia": "Religione"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "4A AA",
+            "aula": "C_C10",
+            "materia": "Religione"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_C13",
+            "materia": "Religione"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "1B",
+            "aula": "C_C09",
+            "materia": "Religione"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "3C DE TS/VE",
+            "aula": "C_A2",
+            "materia": "Religione"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "09:55-10:50",
+            "tipo": "lezione",
+            "classe": "2C",
+            "aula": "C_C13",
+            "materia": "Religione"
+          },
+          {
+            "orario": "10:50-12:00",
+            "tipo": "lezione",
+            "classe": "5B AF",
+            "aula": "C_A7",
+            "materia": "Religione"
+          },
+          {
+            "orario": "12:00-13:00",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_C11",
+            "materia": "Religione"
+          },
+          {
+            "orario": "13:00-13:55",
+            "tipo": "lezione",
+            "classe": "1A",
+            "aula": "C_B8",
+            "materia": "Religione"
+          },
+          {
+            "orario": "13:55-14:50",
+            "tipo": "lezione",
+            "classe": "3B AF",
+            "aula": "C_C14",
+            "materia": "Religione"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-2-0",
+      "name": "Fagarazzi",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "2C",
+            "aula": "C_A4",
+            "materia": "Scienze Naturali"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_C13",
+            "materia": "Scienze Naturali"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "1B",
+            "aula": "C_C13",
+            "materia": "Scienze Naturali"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "1A",
+            "aula": "C_C11",
+            "materia": "Scienze Naturali"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_C14",
+            "materia": "Scienze Naturali"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "P_C1",
+            "materia": "Scienze Naturali"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_C4",
+            "materia": "Scienze Naturali"
+          },
+          {
+            "orario": "15:35-16:30",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_C2",
+            "materia": "Scienze Naturali"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_C13",
+            "materia": "Scienze Naturali"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_C12",
+            "materia": "Scienze Naturali"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "1A",
+            "aula": "C_C12",
+            "materia": "Scienze Naturali"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "2C",
+            "aula": "C_C14",
+            "materia": "Scienze Naturali"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "1B",
+            "aula": "C_C10",
+            "materia": "Scienze Naturali"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_C2",
+            "materia": "Scienze Naturali"
+          },
+          {
+            "orario": "09:55-10:50",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_A1",
+            "materia": "Scienze Naturali"
+          },
+          {
+            "orario": "10:50-12:00",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "P_C1",
+            "materia": "Scienze Naturali"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-2-1",
+      "name": "Favaro E.",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "1A",
+            "aula": "C_Pal",
+            "materia": "Scienze Motorie"
+          }
+        ],
+        "Martedì": [],
+        "Mercoledì": [
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "1B",
+            "aula": "C_Pal",
+            "materia": "Scienze Motorie"
+          },
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_Pal",
+            "materia": "Scienze Motorie"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2C",
+            "aula": "C_Pal",
+            "materia": "Scienze Motorie"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_Pal",
+            "materia": "Scienze Motorie"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-09:55",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "Palestra p 2",
+            "materia": "Scienze Motorie"
+          },
+          {
+            "orario": "09:55-12:00",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "Palestra p 1",
+            "materia": "Scienze Motorie"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-2-2",
+      "name": "Favaro M.",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "09:45-12:55",
+            "tipo": "lezione",
+            "classe": "3B AF",
+            "aula": "C_A1",
+            "materia": "Lab. Plastica"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "5B AF",
+            "aula": "C_SalaDZ",
+            "materia": "Prog. Plastica"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_A6",
+            "materia": "Lab. Artistico"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "3B AF",
+            "aula": "C_A1",
+            "materia": "Prog. Plastica"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "10:50-13:55",
+            "tipo": "lezione",
+            "classe": "1B",
+            "aula": "C_A1",
+            "materia": "Disc. Plastiche"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-2-3",
+      "name": "Favero",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_B02",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_B13",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_B12",
+            "materia": "ItaStoria"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_B12",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_B13",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_B02",
+            "materia": "ItaStoria"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_B02",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_B13",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "15:35-16:30",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_B12",
+            "materia": "ItaStoria"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_B13",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_B12",
+            "materia": "ItaStoria"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_B02",
+            "materia": "ItaStoria"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-2-4",
+      "name": "Fenucciu",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_B12",
+            "materia": "Religione"
+          },
+          {
+            "orario": "15:35-16:30",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_B13",
+            "materia": "Religione"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "2M",
+            "aula": "R_A01",
+            "materia": "Religione"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_B11",
+            "materia": "Religione"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_B04",
+            "materia": "Religione"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "4G DE TS",
+            "aula": "P_D5",
+            "materia": "Religione"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "3F AF / DE MO",
+            "aula": "P_F6",
+            "materia": "Religione"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "1E",
+            "aula": "P_B6",
+            "materia": "Religione"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "P_C6",
+            "materia": "Religione"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_B7",
+            "materia": "Religione"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "P_D1",
+            "materia": "Religione"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "4F DE MO / SC",
+            "aula": "P_D4",
+            "materia": "Religione"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_D3",
+            "materia": "Religione"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "09:55-10:50",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_B02",
+            "materia": "Religione"
+          },
+          {
+            "orario": "10:50-12:00",
+            "tipo": "lezione",
+            "classe": "1L",
+            "aula": "R_A03",
+            "materia": "Religione"
+          },
+          {
+            "orario": "12:00-13:00",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_B03",
+            "materia": "Religione"
+          },
+          {
+            "orario": "13:00-13:55",
+            "tipo": "lezione",
+            "classe": "2L",
+            "aula": "R_A02",
+            "materia": "Religione"
+          },
+          {
+            "orario": "13:55-14:50",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_B05",
+            "materia": "Religione"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-2-5",
+      "name": "Ferrazzuto",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "2L",
+            "aula": "R_A05",
+            "materia": "Disc. Plastiche"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_A1",
+            "materia": "Lab. Artistico"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "2M",
+            "aula": "R_A05",
+            "materia": "Disc. Plastiche"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "3F AF",
+            "aula": "P_D6",
+            "materia": "Lab. AF"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-10:50",
+            "tipo": "lezione",
+            "classe": "1L",
+            "aula": "R_A05",
+            "materia": "Disc. Plastiche"
+          },
+          {
+            "orario": "10:50-12:00",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-2-6",
+      "name": "Fogliani",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "3A AA",
+            "aula": "C_C09",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "1A",
+            "aula": "C_C09",
+            "materia": "Inglese"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_C10",
+            "materia": "Inglese"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "1A",
+            "aula": "C_C11",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "4A AA",
+            "aula": "C_C10",
+            "materia": "Inglese"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:50-09:45",
+            "tipo": "lezione",
+            "classe": "4A AA",
+            "aula": "C_C10",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "5C DE TS",
+            "aula": "C_C14",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_C11",
+            "materia": "Inglese"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "3A AA",
+            "aula": "C_C09",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "08:50-09:55",
+            "tipo": "lezione",
+            "classe": "5C DE TS",
+            "aula": "C_C11",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "09:55-10:50",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_C11",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "10:50-12:00",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_C11",
+            "materia": "Inglese"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-2-7",
+      "name": "Gasparini",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_A08-I4",
+            "materia": "Prog. GR"
+          },
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_A08-I4",
+            "materia": "Prog. GR"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_A08-I4",
+            "materia": "Prog. GR"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_A12_I6",
+            "materia": "Lab. GR"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_A12_I6",
+            "materia": "Lab. GR"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_A08-I4",
+            "materia": "Prog. GR"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_A12_I6",
+            "materia": "Lab. GR"
+          },
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_A08-I4",
+            "materia": "Prog. GR"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "13:00-14:50",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_A08-I4",
+            "materia": "Prog. GR"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-2-8",
+      "name": "Genchi",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_A7",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_C15",
+            "materia": "Geostoria"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "5C DE TS",
+            "aula": "C_B8",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_C12",
+            "materia": "Geostoria"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5C DE TS",
+            "aula": "C_B8",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_A7",
+            "materia": "ItaStoria"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_A4",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_C11",
+            "materia": "Geostoria"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5C DE TS",
+            "aula": "C_C14",
+            "materia": "ItaStoria"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "09:55-10:50",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_A5",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "10:50-13:00",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_C13",
+            "materia": "Geostoria"
+          },
+          {
+            "orario": "13:00-13:55",
+            "tipo": "lezione",
+            "classe": "5C DE TS",
+            "aula": "C_A2",
+            "materia": "ItaStoria"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-2-9",
+      "name": "Gioli",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_A5",
+            "materia": "Lab. VE"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "3C DE VE",
+            "aula": "C_A5",
+            "materia": "Prog. VE"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_A5",
+            "materia": "Prog. VE"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "09:45-12:55",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_A5",
+            "materia": "Lab. VE"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "3C DE VE",
+            "aula": "C_A5",
+            "materia": "Prog. VE"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "12:00-14:50",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_A5",
+            "materia": "Prog. VE"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-3-0",
+      "name": "Iorio",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_B13",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "1L",
+            "aula": "R_A03",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_B04",
+            "materia": "Inglese"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2L",
+            "aula": "R_A02",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_B13",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "1L",
+            "aula": "R_A03",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "2L",
+            "aula": "R_A02",
+            "materia": "Inglese"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_B04",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_B13",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_B02",
+            "materia": "Inglese"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "12:00-13:00",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          },
+          {
+            "orario": "13:00-13:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          },
+          {
+            "orario": "13:55-14:50",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_B02",
+            "materia": "Inglese"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-3-1",
+      "name": "La Pegna",
+      "schedule": {
+        "Lunedì": [],
+        "Martedì": [
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "3C DE TS/VE",
+            "aula": "C_A5",
+            "materia": "Storia"
+          },
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "2C",
+            "aula": "C_C14",
+            "materia": "Geostoria"
+          },
+          {
+            "orario": "14:40-15:35",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "P_D1",
+            "materia": "Storia"
+          },
+          {
+            "orario": "15:35-16:30",
+            "tipo": "lezione",
+            "classe": "3F AF / DE MO",
+            "aula": "P_F6",
+            "materia": "Storia"
+          }
+        ],
+        "Mercoledì": [],
+        "Giovedì": [],
+        "Venerdì": [
+          {
+            "orario": "08:50-09:55",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "P_D1",
+            "materia": "Storia"
+          },
+          {
+            "orario": "09:55-10:50",
+            "tipo": "lezione",
+            "classe": "3F AF / DE MO",
+            "aula": "P_F6",
+            "materia": "Storia"
+          },
+          {
+            "orario": "12:00-13:00",
+            "tipo": "lezione",
+            "classe": "3C DE TS/VE",
+            "aula": "C_C10",
+            "materia": "Storia"
+          },
+          {
+            "orario": "13:00-13:55",
+            "tipo": "lezione",
+            "classe": "2C",
+            "aula": "C_C12",
+            "materia": "Geostoria"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-3-2",
+      "name": "Lai",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "3A AA",
+            "aula": "C_C09",
+            "materia": "Chimica"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "4A AA",
+            "aula": "C_C10",
+            "materia": "Chimica"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:50-10:55",
+            "tipo": "lezione",
+            "classe": "4G DE TS",
+            "aula": "P_D5",
+            "materia": "Chimica"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "P_D1",
+            "materia": "Chimica"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_D3",
+            "materia": "Chimica"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "P_C6",
+            "materia": "Chimica"
+          },
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "3F AF / DE MO",
+            "aula": "P_F6",
+            "materia": "Chimica"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-09:55",
+            "tipo": "lezione",
+            "classe": "3B AF",
+            "aula": "C_C12",
+            "materia": "Chimica"
+          },
+          {
+            "orario": "09:55-12:00",
+            "tipo": "lezione",
+            "classe": "3C DE TS/VE",
+            "aula": "C_A6",
+            "materia": "Chimica"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-3-3",
+      "name": "Loddo",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:50-10:55",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_Pal",
+            "materia": "Scienze Motorie"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "5B AF",
+            "aula": "C_Pal",
+            "materia": "Scienze Motorie"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:50-10:55",
+            "tipo": "lezione",
+            "classe": "3B AF",
+            "aula": "C_Pal",
+            "materia": "Scienze Motorie"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "4A AA",
+            "aula": "C_Pal",
+            "materia": "Scienze Motorie"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_Pal",
+            "materia": "Scienze Motorie"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "5C DE TS",
+            "aula": "C_Pal",
+            "materia": "Scienze Motorie"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-09:55",
+            "tipo": "lezione",
+            "classe": "3C DE TS/VE",
+            "aula": "C_Pal",
+            "materia": "Scienze Motorie"
+          },
+          {
+            "orario": "09:55-12:00",
+            "tipo": "lezione",
+            "classe": "3A AA",
+            "aula": "C_Pal",
+            "materia": "Scienze Motorie"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-3-4",
+      "name": "Lopiano",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "09:45-12:55",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_A4",
+            "materia": "Lab. AA"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_A4",
+            "materia": "Lab. AA"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "4A AA",
+            "aula": "C_C24 STEM",
+            "materia": "Lab. AA"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "4A AA",
+            "aula": "C_C24 STEM",
+            "materia": "Lab. AA"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-10:50",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_A4",
+            "materia": "Lab. AA"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-3-5",
+      "name": "Lorenzetti",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_A08-I4",
+            "materia": "Lab. GR"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_A12_I6",
+            "materia": "Lab. GR"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_A08-I4",
+            "materia": "Lab. GR"
+          },
+          {
+            "orario": "13:45-15:35",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_A08-I4",
+            "materia": "Lab. GR"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_A08-I4",
+            "materia": "Lab. GR"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_A08-I4",
+            "materia": "Lab. GR"
+          },
+          {
+            "orario": "13:45-15:35",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_A12_I6",
+            "materia": "Lab. GR"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-09:55",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_A08-I4",
+            "materia": "Lab. GR"
+          },
+          {
+            "orario": "09:55-12:00",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_A08-I4",
+            "materia": "Lab. GR"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-3-6",
+      "name": "Lorusso",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "P_C6",
+            "materia": "Lab. AA"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "P_C5",
+            "materia": "Prog. AA"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "5E AA",
+            "aula": "P_C5",
+            "materia": "Prog. AA"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "09:45-12:55",
+            "tipo": "lezione",
+            "classe": "5E AA",
+            "aula": "P_C5",
+            "materia": "Prog. AA"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-10:50",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "P_C5",
+            "materia": "Prog. AA"
+          },
+          {
+            "orario": "12:00-14:50",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "P_C6",
+            "materia": "Lab. AA"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-3-7",
+      "name": "Lucatello",
+      "schedule": {
+        "Lunedì": [],
+        "Martedì": [],
+        "Mercoledì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "1L",
+            "aula": "R_A07",
+            "materia": "Lab. Artistico"
+          }
+        ],
+        "Giovedì": [],
+        "Venerdì": []
+      }
+    },
+    {
+      "id": "docenti-3-8",
+      "name": "Madricardo",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_C12",
+            "materia": "MateInfo"
+          },
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "4A AA",
+            "aula": "C_C10",
+            "materia": "MatFis"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "1E",
+            "aula": "P_B6",
+            "materia": "MateInfo"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "5E AA / DE MO",
+            "aula": "P_C6",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "P_D1",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "15:35-16:30",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "P_D1",
+            "materia": "MatFis"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "P_D1",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "08:50-10:55",
+            "tipo": "lezione",
+            "classe": "5E AA / DE MO",
+            "aula": "P_C5",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "1E",
+            "aula": "P_B6",
+            "materia": "MateInfo"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "4A AA",
+            "aula": "C_C10",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_C13",
+            "materia": "MateInfo"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "P_D1",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "09:55-10:50",
+            "tipo": "lezione",
+            "classe": "1E",
+            "aula": "P_B6",
+            "materia": "MateInfo"
+          },
+          {
+            "orario": "10:50-12:00",
+            "tipo": "lezione",
+            "classe": "5E AA / DE MO",
+            "aula": "P_C6",
+            "materia": "MatFis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-3-9",
+      "name": "Majcen",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "5C DE TS",
+            "aula": "C_A2",
+            "materia": "Prog. TS"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "12:55-13:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "3C DE TS",
+            "aula": "C_A2",
+            "materia": "Prog. TS"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "12:55-13:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "5C DE TS",
+            "aula": "C_A2",
+            "materia": "Prog. TS"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "12:55-13:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "3C DE TS",
+            "aula": "C_A2",
+            "materia": "Prog. TS"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "08:50-09:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "09:55-10:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-4-0",
+      "name": "Majer",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "P_C4",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_C2",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_C2",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "P_D1",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_B7",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "P_C5",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5C DE TS",
+            "aula": "C_C15",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "1B",
+            "aula": "C_C12",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "P_D1",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_B7",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "5C DE TS",
+            "aula": "C_C11",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "08:50-10:50",
+            "tipo": "lezione",
+            "classe": "1B",
+            "aula": "C_C15",
+            "materia": "Storia dell'arte"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-4-1",
+      "name": "Mantia",
+      "schedule": {
+        "Lunedì": [],
+        "Martedì": [],
+        "Mercoledì": [],
+        "Giovedì": [
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          }
+        ],
+        "Venerdì": []
+      }
+    },
+    {
+      "id": "docenti-4-2",
+      "name": "Mantovani",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "1E",
+            "aula": "P_A2",
+            "materia": "Lab. Artistico"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "2M",
+            "aula": "R_A04",
+            "materia": "Disc. Graf. Pittoriche"
+          },
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "2L",
+            "aula": "R_A04",
+            "materia": "Disc. Graf. Pittoriche"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "2L",
+            "aula": "R_A04",
+            "materia": "Disc. Graf. Pittoriche"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "1L",
+            "aula": "R_A04",
+            "materia": "Disc. Graf. Pittoriche"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "2M",
+            "aula": "R_A04",
+            "materia": "Disc. Graf. Pittoriche"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "12:00-13:55",
+            "tipo": "lezione",
+            "classe": "1L",
+            "aula": "R_A04",
+            "materia": "Disc. Graf. Pittoriche"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-4-3",
+      "name": "Manzolli",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "12:55-13:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_E3",
+            "materia": "Disc. Plastiche"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "12:55-13:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_E5",
+            "materia": "Lab. Plastica"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "12:55-13:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "1E",
+            "aula": "P_E3",
+            "materia": "Disc. Plastiche"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "12:55-13:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:50-09:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "09:55-10:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "10:50-13:55",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_A1",
+            "materia": "Lab. Artistico"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-4-4",
+      "name": "Mao",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_B7",
+            "materia": "Scienze Naturali"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "1E",
+            "aula": "P_B6",
+            "materia": "Scienze Naturali"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_B04",
+            "materia": "Scienze Naturali"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2L",
+            "aula": "R_A02",
+            "materia": "Scienze Naturali"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_B02",
+            "materia": "Scienze Naturali"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_B03",
+            "materia": "Scienze Naturali"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "1L",
+            "aula": "R_A03",
+            "materia": "Scienze Naturali"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-09:55",
+            "tipo": "lezione",
+            "classe": "2M",
+            "aula": "R_A01",
+            "materia": "Scienze Naturali"
+          },
+          {
+            "orario": "09:55-12:00",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_B05",
+            "materia": "Scienze Naturali"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-4-5",
+      "name": "Mazzon",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "1E",
+            "aula": "P_B6",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "P_C4",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "P_C1",
+            "materia": "Inglese"
+          }
+        ],
+        "Martedì": [],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "P_C1",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "1E",
+            "aula": "P_B6",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "P_C6",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "P_D1",
+            "materia": "Inglese"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "3E AA",
+            "aula": "P_D1",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "P_C6",
+            "materia": "Inglese"
+          }
+        ],
+        "Venerdì": []
+      }
+    },
+    {
+      "id": "docenti-4-6",
+      "name": "Merolla A.",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_D3",
+            "materia": "Storia"
+          },
+          {
+            "orario": "08:50-10:55",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "P_C4",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "4G DE TS",
+            "aula": "P_D5",
+            "materia": "Storia"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "4F DE MO / SC",
+            "aula": "P_F7",
+            "materia": "ItaStoria"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_B03",
+            "materia": "Storia"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "P_C6",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "4F DE MO / SC",
+            "aula": "P_F7",
+            "materia": "ItaStoria"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "4F DE MO / SC",
+            "aula": "P_F7",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "P_C6",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_D3",
+            "materia": "Storia"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "4G DE TS",
+            "aula": "P_D5",
+            "materia": "Storia"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "10:50-13:00",
+            "tipo": "lezione",
+            "classe": "4F DE MO / SC",
+            "aula": "P_F7",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "13:00-14:50",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "P_C5",
+            "materia": "ItaStoria"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-4-7",
+      "name": "Merolla E.",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "1L",
+            "aula": "R_A03",
+            "materia": "Itageostoria"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_D3",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_D3",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_A1",
+            "materia": "Geostoria"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "4G DE TS",
+            "aula": "P_D5",
+            "materia": "Italiano"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "1L",
+            "aula": "R_A03",
+            "materia": "Itageostoria"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "1L",
+            "aula": "R_A03",
+            "materia": "Itageostoria"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "09:55-12:00",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_D3",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "12:00-13:55",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_A2",
+            "materia": "Geostoria"
+          },
+          {
+            "orario": "13:55-14:50",
+            "tipo": "lezione",
+            "classe": "4G DE TS",
+            "aula": "P_D5",
+            "materia": "Italiano"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-4-8",
+      "name": "Montanari",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_C11",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "lezione",
+            "classe": "2C",
+            "aula": "C_A4",
+            "materia": "MateInfo"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "3C DE TS/VE",
+            "aula": "C_A5",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "1A",
+            "aula": "C_C11",
+            "materia": "MateInfo"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_C10",
+            "materia": "MatFis"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "3C DE TS/VE",
+            "aula": "C_A5",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_C09",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "3A AA",
+            "aula": "C_A4",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "1A",
+            "aula": "C_C09",
+            "materia": "MateInfo"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "3A AA",
+            "aula": "C_C09",
+            "materia": "MatFis"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "10:50-13:00",
+            "tipo": "lezione",
+            "classe": "2C",
+            "aula": "C_C12",
+            "materia": "MateInfo"
+          },
+          {
+            "orario": "13:00-13:55",
+            "tipo": "lezione",
+            "classe": "3C DE TS/VE",
+            "aula": "C_C10",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "13:55-14:50",
+            "tipo": "lezione",
+            "classe": "3A AA",
+            "aula": "C_C09",
+            "materia": "MatFis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-4-9",
+      "name": "Montenegro",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_A12_I6",
+            "materia": "Prog. GR"
+          },
+          {
+            "orario": "09:45-12:55",
+            "tipo": "lezione",
+            "classe": "2L",
+            "aula": "R_A07",
+            "materia": "Lab. Artistico"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_A12_I6",
+            "materia": "Prog. GR"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_A08-I4",
+            "materia": "Prog. GR"
+          },
+          {
+            "orario": "13:45-15:35",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_A12_I6",
+            "materia": "Prog. GR"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_A08-I4",
+            "materia": "Lab. GR"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_A12_I6",
+            "materia": "Prog. GR"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-09:55",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_A12_I6",
+            "materia": "Prog. GR"
+          },
+          {
+            "orario": "09:55-12:00",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_A12_I6",
+            "materia": "Lab. GR"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-5-0",
+      "name": "Muner",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "1B",
+            "aula": "C_C14",
+            "materia": "Itageostoria"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "P_C1",
+            "materia": "Geostoria"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "1E",
+            "aula": "P_B6",
+            "materia": "Geostoria"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "P_C1",
+            "materia": "Geostoria"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "1B",
+            "aula": "C_C13",
+            "materia": "Itageostoria"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "1A",
+            "aula": "C_C11",
+            "materia": "Geostoria"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "3A AA",
+            "aula": "C_C09",
+            "materia": "Storia"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "1A",
+            "aula": "C_C09",
+            "materia": "Geostoria"
+          },
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "1B",
+            "aula": "C_C10",
+            "materia": "Itageostoria"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "1E",
+            "aula": "P_B6",
+            "materia": "Geostoria"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "P_C1",
+            "materia": "Geostoria"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "1B",
+            "aula": "C_C15",
+            "materia": "Itageostoria"
+          },
+          {
+            "orario": "08:50-09:55",
+            "tipo": "lezione",
+            "classe": "3A AA",
+            "aula": "C_C09",
+            "materia": "Storia"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-5-1",
+      "name": "Murru",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "P_C4",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_D3",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "4G DE TS",
+            "aula": "P_D5",
+            "materia": "Filosofia"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "4G DE TS",
+            "aula": "P_D5",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "lezione",
+            "classe": "5E AA / DE MO",
+            "aula": "P_C6",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "P_C5",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "4F DE MO / SC",
+            "aula": "P_D4",
+            "materia": "Filosofia"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "5B AF",
+            "aula": "C_B8",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "5C DE TS",
+            "aula": "C_A6",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_C09",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_SalaDZ",
+            "materia": "Filosofia"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "5E AA / DE MO",
+            "aula": "P_C5",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_D3",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "4F DE MO / SC",
+            "aula": "P_D4",
+            "materia": "Filosofia"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "10:50-12:00",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_A5",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "12:00-13:00",
+            "tipo": "lezione",
+            "classe": "5B AF",
+            "aula": "C_A7",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "13:00-13:55",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_C11",
+            "materia": "Filosofia"
+          },
+          {
+            "orario": "13:55-14:50",
+            "tipo": "lezione",
+            "classe": "5C DE TS",
+            "aula": "C_A2",
+            "materia": "Filosofia"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-5-2",
+      "name": "Natile",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_B13",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_C14",
+            "materia": "MateInfo"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_A7",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "3B AF",
+            "aula": "C_C11",
+            "materia": "MatFis"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_SalaDZ",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "1B",
+            "aula": "C_C13",
+            "materia": "MateInfo"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "3B AF",
+            "aula": "C_C13",
+            "materia": "MatFis"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_SalaDZ",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_C13",
+            "materia": "MateInfo"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "3B AF",
+            "aula": "C_C14",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_C13",
+            "materia": "MateInfo"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "1B",
+            "aula": "C_C09",
+            "materia": "MateInfo"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-09:55",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_B13",
+            "materia": "MatFis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-5-3",
+      "name": "Ongarato",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_A11_I5",
+            "materia": "Prog. AM"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_A11_I5",
+            "materia": "Prog. AM"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_A12_I6",
+            "materia": "Prog. AM"
+          },
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_A11_I5",
+            "materia": "Prog. AM"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_A11_I5",
+            "materia": "Prog. AM"
+          },
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_A11_I5",
+            "materia": "Prog. AM"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_A11_I5",
+            "materia": "Prog. AM"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_A11_I5",
+            "materia": "Prog. AM"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "13:00-14:50",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_A12_I6",
+            "materia": "Prog. AM"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-5-4",
+      "name": "Pagan",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_B11",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_B05",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_B04",
+            "materia": "ItaStoria"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_B05",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_B11",
+            "materia": "ItaStoria"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_B04",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_B05",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_B11",
+            "materia": "ItaStoria"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_B05",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_B11",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_B04",
+            "materia": "ItaStoria"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-09:55",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_B04",
+            "materia": "ItaStoria"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-5-5",
+      "name": "Paglia",
+      "schedule": {
+        "Lunedì": [],
+        "Martedì": [
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_B03",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "2M",
+            "aula": "R_A01",
+            "materia": "Geostoria"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "2L",
+            "aula": "R_A02",
+            "materia": "Geostoria"
+          }
+        ],
+        "Giovedì": [],
+        "Venerdì": [
+          {
+            "orario": "08:00-09:55",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_B03",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "09:55-12:00",
+            "tipo": "lezione",
+            "classe": "2M",
+            "aula": "R_A01",
+            "materia": "Geostoria"
+          },
+          {
+            "orario": "12:00-13:00",
+            "tipo": "lezione",
+            "classe": "2L",
+            "aula": "R_A02",
+            "materia": "Geostoria"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-5-6",
+      "name": "Penso",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_D6",
+            "materia": "Disc. Graf. Pittoriche"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "1E",
+            "aula": "P_D6",
+            "materia": "Disc. Graf. Pittoriche"
+          },
+          {
+            "orario": "09:45-12:55",
+            "tipo": "lezione",
+            "classe": "3F AF",
+            "aula": "P_E5",
+            "materia": "Prog. AF"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "3F AF",
+            "aula": "P_D6",
+            "materia": "Lab. AF"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_D6",
+            "materia": "Disc. Graf. Pittoriche"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_D6",
+            "materia": "Prog. AF"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-09:55",
+            "tipo": "lezione",
+            "classe": "1E",
+            "aula": "P_D6",
+            "materia": "Disc. Graf. Pittoriche"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-5-7",
+      "name": "Penzo",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "4G DE TS",
+            "aula": "P_D5",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_B7",
+            "materia": "Inglese"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_D3",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "10:55-11:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_B7",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "3F AF / DE MO",
+            "aula": "P_F6",
+            "materia": "Inglese"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-09:55",
+            "tipo": "lezione",
+            "classe": "3F AF / DE MO",
+            "aula": "P_F6",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "09:55-10:50",
+            "tipo": "lezione",
+            "classe": "4G DE TS",
+            "aula": "P_D5",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "12:00-13:00",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_D3",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "13:00-13:55",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_B7",
+            "materia": "Inglese"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-5-8",
+      "name": "Pistellato",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5E AA / DE MO",
+            "aula": "P_C5",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "P_C1",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:50-09:45",
+            "tipo": "lezione",
+            "classe": "4F DE MO / SC",
+            "aula": "P_F7",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "4G DE TS",
+            "aula": "P_D5",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "1E",
+            "aula": "P_B6",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "13:45-15:35",
+            "tipo": "lezione",
+            "classe": "3F AF / DE MO",
+            "aula": "P_F6",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "1E",
+            "aula": "P_B6",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "P_C1",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "4G DE TS",
+            "aula": "P_D5",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "3F AF / DE MO",
+            "aula": "P_F6",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "5E AA / DE MO",
+            "aula": "P_C5",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-09:55",
+            "tipo": "lezione",
+            "classe": "4F DE MO / SC",
+            "aula": "P_F7",
+            "materia": "Storia dell'arte"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-5-9",
+      "name": "Piva",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_D3",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "3F AF / DE MO",
+            "aula": "P_F6",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_B7",
+            "materia": "MateInfo"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "4F DE MO / SC",
+            "aula": "P_F7",
+            "materia": "MatFis"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "4F DE MO / SC",
+            "aula": "P_F7",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "lezione",
+            "classe": "3F AF / DE MO",
+            "aula": "P_F6",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_C2",
+            "materia": "MateInfo"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_D3",
+            "materia": "MatFis"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_D3",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_B7",
+            "materia": "MateInfo"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "3F AF / DE MO",
+            "aula": "P_F6",
+            "materia": "MatFis"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_D3",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "3F AF / DE MO",
+            "aula": "P_F6",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "4F DE MO / SC",
+            "aula": "P_D4",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_C2",
+            "materia": "MateInfo"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:50-09:55",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_C2",
+            "materia": "MateInfo"
+          },
+          {
+            "orario": "09:55-10:50",
+            "tipo": "lezione",
+            "classe": "4F DE MO / SC",
+            "aula": "P_F7",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "10:50-12:00",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_B7",
+            "materia": "MateInfo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-6-0",
+      "name": "Putelli",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "5B AF",
+            "aula": "C_B8",
+            "materia": "Prog. AF"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "1A",
+            "aula": "C_B8",
+            "materia": "Disc. Graf. Pittoriche"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "3B AF",
+            "aula": "C_B8",
+            "materia": "Lab. AF"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "2C",
+            "aula": "C_B8",
+            "materia": "Lab. Artistico"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-11:55",
+            "tipo": "lezione",
+            "classe": "5B AF",
+            "aula": "C_B8",
+            "materia": "Lab. AF"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "09:55-10:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "10:50-13:00",
+            "tipo": "lezione",
+            "classe": "1A",
+            "aula": "C_B8",
+            "materia": "Disc. Graf. Pittoriche"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-6-1",
+      "name": "Romano A.",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "5E AA",
+            "aula": "P_C6",
+            "materia": "Lab. AA"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "09:45-12:55",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "P_A2",
+            "materia": "Lab. Artistico"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          }
+        ],
+        "Giovedì": [],
+        "Venerdì": []
+      }
+    },
+    {
+      "id": "docenti-6-2",
+      "name": "Romano G.",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "Palestra p 1",
+            "materia": "Scienze Motorie"
+          }
+        ],
+        "Martedì": [],
+        "Mercoledì": [
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "Palestra p 1",
+            "materia": "Scienze Motorie"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "1E",
+            "aula": "Palestra p 1",
+            "materia": "Scienze Motorie"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "10:50-13:00",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_Pal",
+            "materia": "Scienze Motorie"
+          },
+          {
+            "orario": "13:00-14:50",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_Pal",
+            "materia": "Scienze Motorie"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-6-3",
+      "name": "Romeo",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "1L",
+            "aula": "R_A03",
+            "materia": "MateInfo"
+          },
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_B12",
+            "materia": "MatFis"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_B05",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_B03",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "1L",
+            "aula": "R_A03",
+            "materia": "MateInfo"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_B03",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_B12",
+            "materia": "MatFis"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_B12",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "2M",
+            "aula": "R_A01",
+            "materia": "MateInfo"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_B03",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "15:35-16:30",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_B05",
+            "materia": "MatFis"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "12:00-13:00",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_B05",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "13:00-13:55",
+            "tipo": "lezione",
+            "classe": "2M",
+            "aula": "R_A01",
+            "materia": "MateInfo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-6-4",
+      "name": "Salerno",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2L",
+            "aula": "R_A02",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "1L",
+            "aula": "R_A03",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_B04",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_B04",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_B12",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "1L",
+            "aula": "R_A03",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_B02",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_B02",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "2L",
+            "aula": "R_A02",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_B12",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_D3",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "13:00-14:50",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_D3",
+            "materia": "Storia dell'arte"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-6-5",
+      "name": "Scannicchio",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_B05",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "2M",
+            "aula": "R_A01",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_B11",
+            "materia": "Inglese"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_B12",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_B05",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "15:35-16:30",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_B03",
+            "materia": "Inglese"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "2M",
+            "aula": "R_A01",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_B03",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_B11",
+            "materia": "Inglese"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_B12",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:50-09:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          },
+          {
+            "orario": "09:55-10:50",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_B03",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "12:00-13:00",
+            "tipo": "lezione",
+            "classe": "5M GR",
+            "aula": "R_B12",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "13:00-13:55",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_B11",
+            "materia": "Inglese"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-6-6",
+      "name": "Scarfi",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "4A AA",
+            "aula": "C_C10",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_C11",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_C12",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "3A AA",
+            "aula": "C_C09",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "2C",
+            "aula": "C_C15",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "3A AA",
+            "aula": "C_C09",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "2C",
+            "aula": "C_C14",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_C12",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "4A AA",
+            "aula": "C_C10",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "5B AF",
+            "aula": "C_C12",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_C11",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "13:00-14:50",
+            "tipo": "lezione",
+            "classe": "5B AF",
+            "aula": "C_A7",
+            "materia": "Storia dell'arte"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-6-7",
+      "name": "Semenzato",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_A7",
+            "materia": "Lab. Artistico"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2C",
+            "aula": "C_A7",
+            "materia": "Disc. Graf. Pittoriche"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "1B",
+            "aula": "C_A7",
+            "materia": "Disc. Graf. Pittoriche"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "2C",
+            "aula": "C_A7",
+            "materia": "Disc. Graf. Pittoriche"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "3B AF",
+            "aula": "C_A7",
+            "materia": "Prog. AF"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "1B",
+            "aula": "C_A7",
+            "materia": "Disc. Graf. Pittoriche"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-10:50",
+            "tipo": "lezione",
+            "classe": "1A",
+            "aula": "C_A7",
+            "materia": "Lab. Artistico"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-6-8",
+      "name": "Tallon",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_C2",
+            "materia": "Geostoria"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_B7",
+            "materia": "Geostoria"
+          },
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "3F AF / DE MO",
+            "aula": "P_F6",
+            "materia": "Italiano"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2M",
+            "aula": "R_A01",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "2L",
+            "aula": "R_A02",
+            "materia": "Italiano"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_C2",
+            "materia": "Geostoria"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_B7",
+            "materia": "Geostoria"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2M",
+            "aula": "R_A01",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "2L",
+            "aula": "R_A02",
+            "materia": "Italiano"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "09:55-10:50",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_C2",
+            "materia": "Geostoria"
+          },
+          {
+            "orario": "12:00-13:00",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_B7",
+            "materia": "Geostoria"
+          },
+          {
+            "orario": "13:00-14:50",
+            "tipo": "lezione",
+            "classe": "3F AF / DE MO",
+            "aula": "P_F6",
+            "materia": "Italiano"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-6-9",
+      "name": "Tinelli",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "12:55-13:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_A1",
+            "materia": "Disc. Plastiche"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "09:45-13:45",
+            "tipo": "lezione",
+            "classe": "5B AF",
+            "aula": "C_A1",
+            "materia": "Lab. Plastica"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "2C",
+            "aula": "C_A1",
+            "materia": "Disc. Plastiche"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "1A",
+            "aula": "C_A1",
+            "materia": "Disc. Plastiche"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-10:50",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_A1",
+            "materia": "Disc. Plastiche"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-7-0",
+      "name": "Tonetto",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "3B AF",
+            "aula": "C_A6",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_C14",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "1B",
+            "aula": "C_C13",
+            "materia": "Inglese"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_C12",
+            "materia": "Inglese"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "1B",
+            "aula": "C_C10",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "5B AF",
+            "aula": "C_C12",
+            "materia": "Inglese"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "5B AF",
+            "aula": "C_B8",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "2C",
+            "aula": "C_C14",
+            "materia": "Inglese"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-09:55",
+            "tipo": "lezione",
+            "classe": "2C",
+            "aula": "C_C13",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "09:55-10:50",
+            "tipo": "lezione",
+            "classe": "3B AF",
+            "aula": "C_C12",
+            "materia": "Inglese"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-7-1",
+      "name": "Tornincasa",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "3F AF",
+            "aula": "P_E5",
+            "materia": "Prog. AF"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_E3",
+            "materia": "Disc. Plastiche"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "10:55-13:45",
+            "tipo": "lezione",
+            "classe": "4H AF",
+            "aula": "P_E5",
+            "materia": "Prog. Plastica"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "09:45-12:55",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_E3",
+            "materia": "Disc. Plastiche"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-10:50",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "P_E3",
+            "materia": "Disc. Plastiche"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-7-2",
+      "name": "Toscani",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_C13",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "lezione",
+            "classe": "4A AA",
+            "aula": "C_C10",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "2C",
+            "aula": "C_C15",
+            "materia": "Italiano"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_C12",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_C12",
+            "materia": "Italiano"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "4A AA",
+            "aula": "C_C10",
+            "materia": "ItaStoria"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "2B",
+            "aula": "C_C13",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "2A",
+            "aula": "C_C11",
+            "materia": "Italiano"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "2C",
+            "aula": "C_C13",
+            "materia": "Italiano"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "4A AA",
+            "aula": "C_C10",
+            "materia": "ItaStoria"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-09:55",
+            "tipo": "lezione",
+            "classe": "4A AA",
+            "aula": "C_C10",
+            "materia": "ItaStoria"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-7-3",
+      "name": "Trevisan",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "5C DE TS",
+            "aula": "C_A2",
+            "materia": "Lab. TS"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "10:55-11:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "5C DE TS",
+            "aula": "C_A2",
+            "materia": "Lab. TS"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "10:55-13:45",
+            "tipo": "lezione",
+            "classe": "4G DE TS",
+            "aula": "P_D5",
+            "materia": "Lab. TS"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "12:55-13:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "4G DE TS",
+            "aula": "P_D5",
+            "materia": "Lab. TS"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "09:55-13:00",
+            "tipo": "lezione",
+            "classe": "5C DE TS",
+            "aula": "C_A2",
+            "materia": "Lab. TS"
+          },
+          {
+            "orario": "13:00-13:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-7-4",
+      "name": "Tulini",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "4F DE MO",
+            "aula": "P_E2",
+            "materia": "Lab. DE MO"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "09:45-12:55",
+            "tipo": "lezione",
+            "classe": "5E DE MO",
+            "aula": "P_E2",
+            "materia": "Lab. DE MO"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "4F DE MO",
+            "aula": "P_E2",
+            "materia": "Lab. DE MO"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "3F DE MO",
+            "aula": "P_E2",
+            "materia": "Lab. DE MO"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "3F DE MO",
+            "aula": "P_E2",
+            "materia": "Lab. DE MO"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-10:50",
+            "tipo": "lezione",
+            "classe": "5E DE MO",
+            "aula": "P_E2",
+            "materia": "Lab. DE MO"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-7-5",
+      "name": "Valenti",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2M",
+            "aula": "R_A01",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_B03",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_B11",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_A1",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_B05",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "3M GR",
+            "aula": "R_B03",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_B13",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_A1",
+            "materia": "Storia dell'arte"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-09:55",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_B11",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "09:55-10:50",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_B13",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "12:00-13:00",
+            "tipo": "lezione",
+            "classe": "2M",
+            "aula": "R_A01",
+            "materia": "Storia dell'arte"
+          },
+          {
+            "orario": "13:00-13:55",
+            "tipo": "lezione",
+            "classe": "4M GR",
+            "aula": "R_B05",
+            "materia": "Storia dell'arte"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-7-6",
+      "name": "Versace",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "P_C1",
+            "materia": "MateInfo"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_A1",
+            "materia": "MateInfo"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "5B AF",
+            "aula": "C_C14",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "5C DE TS",
+            "aula": "C_B8",
+            "materia": "MatFis"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:50-10:55",
+            "tipo": "lezione",
+            "classe": "5B AF",
+            "aula": "C_B8",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "10:55-12:55",
+            "tipo": "lezione",
+            "classe": "5C DE TS",
+            "aula": "C_A6",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "P_C1",
+            "materia": "MateInfo"
+          },
+          {
+            "orario": "14:40-15:35",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_C4",
+            "materia": "MateInfo"
+          }
+        ],
+        "Giovedì": [],
+        "Venerdì": []
+      }
+    },
+    {
+      "id": "docenti-7-7",
+      "name": "Vianello",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "3C DE TS/VE",
+            "aula": "C_A5",
+            "materia": "Inglese"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_C11",
+            "materia": "Inglese"
+          }
+        ],
+        "Mercoledì": [],
+        "Giovedì": [
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "3C DE TS/VE",
+            "aula": "C_A2",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "12:55-13:45",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_A5",
+            "materia": "Inglese"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          },
+          {
+            "orario": "14:40-15:35",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Carmini",
+            "aula": "Disp. C"
+          }
+        ],
+        "Venerdì": []
+      }
+    },
+    {
+      "id": "docenti-7-8",
+      "name": "Virgioli",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "4F SC",
+            "aula": "P_E8",
+            "materia": "Prog. SC"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "4F SC",
+            "aula": "P_E8",
+            "materia": "Scenotecnica"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "1L",
+            "aula": "R_B07",
+            "materia": "Disc. Geometriche"
+          },
+          {
+            "orario": "10:55-11:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "2M",
+            "aula": "R_B07",
+            "materia": "Disc. Geometriche"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "4F SC",
+            "aula": "P_E8",
+            "materia": "Scenotecnica"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "4F SC",
+            "aula": "P_E8",
+            "materia": "Prog. SC"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Rielta",
+            "aula": "Disp. R"
+          },
+          {
+            "orario": "08:50-12:00",
+            "tipo": "lezione",
+            "classe": "2L",
+            "aula": "R_B07",
+            "materia": "Disc. Geometriche"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-7-9",
+      "name": "Visaggio",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "1F",
+            "aula": "P_C4",
+            "materia": "Disc. Geometriche"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "10:55-13:45",
+            "tipo": "lezione",
+            "classe": "2F",
+            "aula": "P_C4",
+            "materia": "Disc. Geometriche"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "09:45-12:55",
+            "tipo": "lezione",
+            "classe": "2G",
+            "aula": "P_C4",
+            "materia": "Disc. Geometriche"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "10:55-13:45",
+            "tipo": "lezione",
+            "classe": "2E",
+            "aula": "P_C4",
+            "materia": "Disc. Geometriche"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "10:50-13:55",
+            "tipo": "lezione",
+            "classe": "1E",
+            "aula": "P_C4",
+            "materia": "Disc. Geometriche"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-8-0",
+      "name": "Zampieri",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "08:50-09:45",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "3C DE TS",
+            "aula": "C_A2",
+            "materia": "Lab. TS"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "3C DE TS",
+            "aula": "C_A2",
+            "materia": "Lab. TS"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "4G DE TS",
+            "aula": "P_D5",
+            "materia": "Prog. TS"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "08:50-09:55",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "09:55-10:50",
+            "tipo": "disponibilita",
+            "materia": "Disponibilità",
+            "sede": "Popolo",
+            "aula": "Disp. P"
+          },
+          {
+            "orario": "10:50-13:55",
+            "tipo": "lezione",
+            "classe": "4G DE TS",
+            "aula": "P_D5",
+            "materia": "Prog. TS"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-8-1",
+      "name": "Zanardi",
+      "schedule": {
+        "Lunedì": [],
+        "Martedì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "3C DE VE",
+            "aula": "C_A5",
+            "materia": "Lab. VE"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "3C DE VE",
+            "aula": "C_A5",
+            "materia": "Lab. VE"
+          }
+        ],
+        "Giovedì": [],
+        "Venerdì": [
+          {
+            "orario": "08:00-09:55",
+            "tipo": "lezione",
+            "classe": "5D DE VE",
+            "aula": "C_A5",
+            "materia": "Lab. VE"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-8-2",
+      "name": "Zanatta",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "4G DE TS",
+            "aula": "P_D5",
+            "materia": "MatFis"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_B02",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_B11",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "11:55-12:55",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_B04",
+            "materia": "MatFis"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "4G DE TS",
+            "aula": "P_D5",
+            "materia": "MatFis"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "2L",
+            "aula": "R_A02",
+            "materia": "MateInfo"
+          },
+          {
+            "orario": "09:45-10:55",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_B02",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_B11",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "13:45-14:40",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_B04",
+            "materia": "MatFis"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "08:00-08:50",
+            "tipo": "lezione",
+            "classe": "2L",
+            "aula": "R_A02",
+            "materia": "MateInfo"
+          },
+          {
+            "orario": "08:50-09:55",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_B02",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "09:55-12:00",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_B04",
+            "materia": "MatFis"
+          },
+          {
+            "orario": "12:00-13:00",
+            "tipo": "lezione",
+            "classe": "5N GR",
+            "aula": "R_B11",
+            "materia": "MatFis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-8-3",
+      "name": "Zaramella",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_A4",
+            "materia": "Prog. AA"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "4A AA",
+            "aula": "C_A4",
+            "materia": "Prog. AA"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "09:45-12:55",
+            "tipo": "lezione",
+            "classe": "3A AA",
+            "aula": "C_A4",
+            "materia": "Prog. AA"
+          },
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "5A AA",
+            "aula": "C_A4",
+            "materia": "Prog. AA"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-10:55",
+            "tipo": "lezione",
+            "classe": "3A AA",
+            "aula": "C_A4",
+            "materia": "Prog. AA"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "12:00-14:50",
+            "tipo": "lezione",
+            "classe": "4A AA",
+            "aula": "C_A4",
+            "materia": "Prog. AA"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-8-4",
+      "name": "Zavatta",
+      "schedule": {
+        "Lunedì": [],
+        "Martedì": [],
+        "Mercoledì": [],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "P_C6",
+            "materia": "MatFis"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "10:50-13:00",
+            "tipo": "lezione",
+            "classe": "4E AA",
+            "aula": "P_C5",
+            "materia": "MatFis"
+          }
+        ]
+      }
+    }
+  ]
+}
