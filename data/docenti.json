@@ -78,7 +78,6 @@
     "Muner",
     "Murru",
     "Natile",
-    "Ongarato",
     "Pagan",
     "Paglia",
     "Penso",
@@ -93,6 +92,7 @@
     "Scannicchio",
     "Scarfi",
     "Semenzato",
+    "Spinelli (suppl. Ongarato)",
     "Tallon",
     "Tinelli",
     "Tonetto",
@@ -4519,85 +4519,6 @@
     },
     {
       "id": "docenti-5-3",
-      "name": "Ongarato",
-      "schedule": {
-        "Lunedì": [
-          {
-            "orario": "08:00-09:45",
-            "tipo": "lezione",
-            "classe": "4L AM",
-            "aula": "R_A11_I5",
-            "materia": "Prog. AM"
-          },
-          {
-            "orario": "09:45-11:55",
-            "tipo": "lezione",
-            "classe": "3L AM",
-            "aula": "R_A11_I5",
-            "materia": "Prog. AM"
-          }
-        ],
-        "Martedì": [
-          {
-            "orario": "11:55-13:45",
-            "tipo": "lezione",
-            "classe": "5L AM",
-            "aula": "R_A12_I6",
-            "materia": "Prog. AM"
-          },
-          {
-            "orario": "14:40-16:30",
-            "tipo": "lezione",
-            "classe": "3L AM",
-            "aula": "R_A11_I5",
-            "materia": "Prog. AM"
-          }
-        ],
-        "Mercoledì": [
-          {
-            "orario": "11:55-13:45",
-            "tipo": "lezione",
-            "classe": "4L AM",
-            "aula": "R_A11_I5",
-            "materia": "Prog. AM"
-          },
-          {
-            "orario": "14:40-16:30",
-            "tipo": "lezione",
-            "classe": "5L AM",
-            "aula": "R_A11_I5",
-            "materia": "Prog. AM"
-          }
-        ],
-        "Giovedì": [
-          {
-            "orario": "08:00-09:45",
-            "tipo": "lezione",
-            "classe": "3L AM",
-            "aula": "R_A11_I5",
-            "materia": "Prog. AM"
-          },
-          {
-            "orario": "09:45-11:55",
-            "tipo": "lezione",
-            "classe": "4L AM",
-            "aula": "R_A11_I5",
-            "materia": "Prog. AM"
-          }
-        ],
-        "Venerdì": [
-          {
-            "orario": "13:00-14:50",
-            "tipo": "lezione",
-            "classe": "5L AM",
-            "aula": "R_A12_I6",
-            "materia": "Prog. AM"
-          }
-        ]
-      }
-    },
-    {
-      "id": "docenti-5-4",
       "name": "Pagan",
       "schedule": {
         "Lunedì": [
@@ -4697,7 +4618,7 @@
       }
     },
     {
-      "id": "docenti-5-5",
+      "id": "docenti-5-4",
       "name": "Paglia",
       "schedule": {
         "Lunedì": [],
@@ -4753,7 +4674,7 @@
       }
     },
     {
-      "id": "docenti-5-6",
+      "id": "docenti-5-5",
       "name": "Penso",
       "schedule": {
         "Lunedì": [
@@ -4825,7 +4746,7 @@
       }
     },
     {
-      "id": "docenti-5-7",
+      "id": "docenti-5-6",
       "name": "Penzo",
       "schedule": {
         "Lunedì": [
@@ -4946,7 +4867,7 @@
       }
     },
     {
-      "id": "docenti-5-8",
+      "id": "docenti-5-7",
       "name": "Pistellato",
       "schedule": {
         "Lunedì": [
@@ -5046,7 +4967,7 @@
       }
     },
     {
-      "id": "docenti-5-9",
+      "id": "docenti-5-8",
       "name": "Piva",
       "schedule": {
         "Lunedì": [
@@ -5188,7 +5109,7 @@
       }
     },
     {
-      "id": "docenti-6-0",
+      "id": "docenti-5-9",
       "name": "Putelli",
       "schedule": {
         "Lunedì": [
@@ -5253,7 +5174,7 @@
       }
     },
     {
-      "id": "docenti-6-1",
+      "id": "docenti-6-0",
       "name": "Romano A.",
       "schedule": {
         "Lunedì": [
@@ -5309,7 +5230,7 @@
       }
     },
     {
-      "id": "docenti-6-2",
+      "id": "docenti-6-1",
       "name": "Romano G.",
       "schedule": {
         "Lunedì": [
@@ -5359,7 +5280,7 @@
       }
     },
     {
-      "id": "docenti-6-3",
+      "id": "docenti-6-2",
       "name": "Romeo",
       "schedule": {
         "Lunedì": [
@@ -5466,7 +5387,7 @@
       }
     },
     {
-      "id": "docenti-6-4",
+      "id": "docenti-6-3",
       "name": "Salerno",
       "schedule": {
         "Lunedì": [
@@ -5566,7 +5487,7 @@
       }
     },
     {
-      "id": "docenti-6-5",
+      "id": "docenti-6-4",
       "name": "Scannicchio",
       "schedule": {
         "Lunedì": [
@@ -5694,7 +5615,7 @@
       }
     },
     {
-      "id": "docenti-6-6",
+      "id": "docenti-6-5",
       "name": "Scarfi",
       "schedule": {
         "Lunedì": [
@@ -5794,7 +5715,7 @@
       }
     },
     {
-      "id": "docenti-6-7",
+      "id": "docenti-6-6",
       "name": "Semenzato",
       "schedule": {
         "Lunedì": [
@@ -5861,6 +5782,85 @@
             "classe": "1A",
             "aula": "C_A7",
             "materia": "Lab. Artistico"
+          }
+        ]
+      }
+    },
+    {
+      "id": "docenti-6-7",
+      "name": "Spinelli (suppl. Ongarato)",
+      "schedule": {
+        "Lunedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_A11_I5",
+            "materia": "Prog. AM"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_A11_I5",
+            "materia": "Prog. AM"
+          }
+        ],
+        "Martedì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_A12_I6",
+            "materia": "Prog. AM"
+          },
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_A11_I5",
+            "materia": "Prog. AM"
+          }
+        ],
+        "Mercoledì": [
+          {
+            "orario": "11:55-13:45",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_A11_I5",
+            "materia": "Prog. AM"
+          },
+          {
+            "orario": "14:40-16:30",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_A11_I5",
+            "materia": "Prog. AM"
+          }
+        ],
+        "Giovedì": [
+          {
+            "orario": "08:00-09:45",
+            "tipo": "lezione",
+            "classe": "3L AM",
+            "aula": "R_A11_I5",
+            "materia": "Prog. AM"
+          },
+          {
+            "orario": "09:45-11:55",
+            "tipo": "lezione",
+            "classe": "4L AM",
+            "aula": "R_A11_I5",
+            "materia": "Prog. AM"
+          }
+        ],
+        "Venerdì": [
+          {
+            "orario": "13:00-14:50",
+            "tipo": "lezione",
+            "classe": "5L AM",
+            "aula": "R_A12_I6",
+            "materia": "Prog. AM"
           }
         ]
       }

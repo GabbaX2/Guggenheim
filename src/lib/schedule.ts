@@ -98,7 +98,7 @@ const INDIRIZZO_LABELS: Record<string, string> = {
   SC: 'Scenografia',
   'DE TS': 'Design del Tessuto',
   'DE VE': 'Design del Vetro',
-  'DE MO': 'Design della Moda',
+  'DE MO': 'Design dei Metalli e Oreficeria',
 }
 
 const SUBJECT_LABELS: Record<string, string> = {
@@ -112,7 +112,7 @@ const SUBJECT_LABELS: Record<string, string> = {
   'Lab. AF': 'Laboratorio di Arti Figurative',
   'Lab. AM': 'Laboratorio Audiovisivo e Multimediale',
   'Lab. Artistico': 'Laboratorio Artistico',
-  'Lab. DE MO': 'Laboratorio di Design della Moda',
+  'Lab. DE MO': 'Laboratorio di Design dei Metalli e Oreficeria',
   'Lab. GR': 'Laboratorio di Grafica',
   'Lab. Plastica': 'Laboratorio di Plastica e Scultura',
   'Lab. SC': 'Laboratorio di Scenografia',
@@ -123,7 +123,7 @@ const SUBJECT_LABELS: Record<string, string> = {
   'Prog. AA': 'Progettazione Architettura e Ambiente',
   'Prog. AF': 'Progettazione Arti Figurative',
   'Prog. AM': 'Progettazione Audiovisivo e Multimediale',
-  'Prog. DE MO': 'Progettazione Design della Moda',
+  'Prog. DE MO': 'Progettazione Design dei Metalli e Oreficeria',
   'Prog. GR': 'Progettazione Grafica',
   'Prog. Plastica': 'Progettazione Plastica e Scultura',
   'Prog. SC': 'Progettazione Scenografia',

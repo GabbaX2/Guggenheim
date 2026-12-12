@@ -2268,6 +2268,11 @@
           "aula": "R_B02"
         },
         {
+          "orario": "09:45-11:55",
+          "materia": "Prog. AM",
+          "aula": "R_A11_I5"
+        },
+        {
           "orario": "11:55-13:45",
           "materia": "Lab. AM",
           "aula": "R_A11_15"
@@ -2293,6 +2298,11 @@
           "orario": "13:45-14:40",
           "materia": "Storia dell'arte",
           "aula": "R_B02"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Prog. AM",
+          "aula": "R_A11_I5"
         }
       ],
       "Mercoledì": [
@@ -2313,6 +2323,11 @@
         }
       ],
       "Giovedì": [
+        {
+          "orario": "08:00-09:45",
+          "materia": "Prog. AM",
+          "aula": "R_A11_I5"
+        },
         {
           "orario": "09:45-10:55",
           "materia": "MatFis",
@@ -3174,6 +3189,11 @@
     "4L AM": {
       "Lunedì": [
         {
+          "orario": "08:00-09:45",
+          "materia": "Prog. AM",
+          "aula": "R_A11_I5"
+        },
+        {
           "orario": "09:45-10:55",
           "materia": "ItaStoria",
           "aula": "R_B04"
@@ -3231,6 +3251,11 @@
           "orario": "09:45-11:55",
           "materia": "Lab. AM",
           "aula": "R_A11_15"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Prog. AM",
+          "aula": "R_A11_I5"
         }
       ],
       "Giovedì": [
@@ -3238,6 +3263,11 @@
           "orario": "08:00-09:45",
           "materia": "Inglese",
           "aula": "R_B04"
+        },
+        {
+          "orario": "09:45-11:55",
+          "materia": "Prog. AM",
+          "aula": "R_A11_I5"
         },
         {
           "orario": "11:55-12:55",
@@ -3523,6 +3553,11 @@
           "orario": "10:55-12:55",
           "materia": "Scienze Motorie",
           "aula": "C_Pal"
+        },
+        {
+          "orario": "13:45-16:30",
+          "materia": "Prog. Plastica",
+          "aula": "C_SalaDZ"
         }
       ],
       "Martedì": [
@@ -4090,6 +4125,11 @@
           "orario": "09:45-11:55",
           "materia": "ItaStoria",
           "aula": "R_B13"
+        },
+        {
+          "orario": "11:55-13:45",
+          "materia": "Prog. AM",
+          "aula": "R_A12_I6"
         }
       ],
       "Mercoledì": [
@@ -4112,6 +4152,11 @@
           "orario": "13:45-14:40",
           "materia": "ItaStoria",
           "aula": "R_B13"
+        },
+        {
+          "orario": "14:40-16:30",
+          "materia": "Prog. AM",
+          "aula": "R_A11_I5"
         }
       ],
       "Giovedì": [
@@ -4151,6 +4196,11 @@
           "orario": "10:50-13:00",
           "materia": "Scienze Motorie",
           "aula": "R_Pal"
+        },
+        {
+          "orario": "13:00-14:50",
+          "materia": "Prog. AM",
+          "aula": "R_A12_I6"
         }
       ]
     },
