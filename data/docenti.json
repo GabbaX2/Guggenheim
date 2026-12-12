@@ -62,7 +62,6 @@
     "Lopiano",
     "Lorenzetti",
     "Lorusso",
-    "Lucatello",
     "Madricardo",
     "Majcen",
     "Majer",
@@ -101,6 +100,7 @@
     "Trevisan",
     "Tulini",
     "Valenti",
+    "Valenzano (suppl. Lucatello)",
     "Versace",
     "Vianello",
     "Virgioli",
@@ -3125,25 +3125,6 @@
     },
     {
       "id": "docenti-3-7",
-      "name": "Lucatello",
-      "schedule": {
-        "Lunedì": [],
-        "Martedì": [],
-        "Mercoledì": [
-          {
-            "orario": "13:45-16:30",
-            "tipo": "lezione",
-            "classe": "1L",
-            "aula": "R_A07",
-            "materia": "Lab. Artistico"
-          }
-        ],
-        "Giovedì": [],
-        "Venerdì": []
-      }
-    },
-    {
-      "id": "docenti-3-8",
       "name": "Madricardo",
       "schedule": {
         "Lunedì": [
@@ -3257,7 +3238,7 @@
       }
     },
     {
-      "id": "docenti-3-9",
+      "id": "docenti-3-8",
       "name": "Majcen",
       "schedule": {
         "Lunedì": [
@@ -3343,7 +3324,7 @@
       }
     },
     {
-      "id": "docenti-4-0",
+      "id": "docenti-3-9",
       "name": "Majer",
       "schedule": {
         "Lunedì": [
@@ -3443,7 +3424,7 @@
       }
     },
     {
-      "id": "docenti-4-1",
+      "id": "docenti-4-0",
       "name": "Mantia",
       "schedule": {
         "Lunedì": [],
@@ -3476,7 +3457,7 @@
       }
     },
     {
-      "id": "docenti-4-2",
+      "id": "docenti-4-1",
       "name": "Mantovani",
       "schedule": {
         "Lunedì": [
@@ -3541,7 +3522,7 @@
       }
     },
     {
-      "id": "docenti-4-3",
+      "id": "docenti-4-2",
       "name": "Manzolli",
       "schedule": {
         "Lunedì": [
@@ -3627,7 +3608,7 @@
       }
     },
     {
-      "id": "docenti-4-4",
+      "id": "docenti-4-3",
       "name": "Mao",
       "schedule": {
         "Lunedì": [
@@ -3706,7 +3687,7 @@
       }
     },
     {
-      "id": "docenti-4-5",
+      "id": "docenti-4-4",
       "name": "Mazzon",
       "schedule": {
         "Lunedì": [
@@ -3783,7 +3764,7 @@
       }
     },
     {
-      "id": "docenti-4-6",
+      "id": "docenti-4-5",
       "name": "Merolla A.",
       "schedule": {
         "Lunedì": [
@@ -3890,7 +3871,7 @@
       }
     },
     {
-      "id": "docenti-4-7",
+      "id": "docenti-4-6",
       "name": "Merolla E.",
       "schedule": {
         "Lunedì": [
@@ -3976,7 +3957,7 @@
       }
     },
     {
-      "id": "docenti-4-8",
+      "id": "docenti-4-7",
       "name": "Montanari",
       "schedule": {
         "Lunedì": [
@@ -4083,7 +4064,7 @@
       }
     },
     {
-      "id": "docenti-4-9",
+      "id": "docenti-4-8",
       "name": "Montenegro",
       "schedule": {
         "Lunedì": [
@@ -4162,7 +4143,7 @@
       }
     },
     {
-      "id": "docenti-5-0",
+      "id": "docenti-4-9",
       "name": "Muner",
       "schedule": {
         "Lunedì": [
@@ -4269,7 +4250,7 @@
       }
     },
     {
-      "id": "docenti-5-1",
+      "id": "docenti-5-0",
       "name": "Murru",
       "schedule": {
         "Lunedì": [
@@ -4411,7 +4392,7 @@
       }
     },
     {
-      "id": "docenti-5-2",
+      "id": "docenti-5-1",
       "name": "Natile",
       "schedule": {
         "Lunedì": [
@@ -4518,7 +4499,7 @@
       }
     },
     {
-      "id": "docenti-5-3",
+      "id": "docenti-5-2",
       "name": "Pagan",
       "schedule": {
         "Lunedì": [
@@ -4618,7 +4599,7 @@
       }
     },
     {
-      "id": "docenti-5-4",
+      "id": "docenti-5-3",
       "name": "Paglia",
       "schedule": {
         "Lunedì": [],
@@ -4674,7 +4655,7 @@
       }
     },
     {
-      "id": "docenti-5-5",
+      "id": "docenti-5-4",
       "name": "Penso",
       "schedule": {
         "Lunedì": [
@@ -4746,7 +4727,7 @@
       }
     },
     {
-      "id": "docenti-5-6",
+      "id": "docenti-5-5",
       "name": "Penzo",
       "schedule": {
         "Lunedì": [
@@ -4867,7 +4848,7 @@
       }
     },
     {
-      "id": "docenti-5-7",
+      "id": "docenti-5-6",
       "name": "Pistellato",
       "schedule": {
         "Lunedì": [
@@ -4967,7 +4948,7 @@
       }
     },
     {
-      "id": "docenti-5-8",
+      "id": "docenti-5-7",
       "name": "Piva",
       "schedule": {
         "Lunedì": [
@@ -5109,7 +5090,7 @@
       }
     },
     {
-      "id": "docenti-5-9",
+      "id": "docenti-5-8",
       "name": "Putelli",
       "schedule": {
         "Lunedì": [
@@ -5174,7 +5155,7 @@
       }
     },
     {
-      "id": "docenti-6-0",
+      "id": "docenti-5-9",
       "name": "Romano A.",
       "schedule": {
         "Lunedì": [
@@ -5230,7 +5211,7 @@
       }
     },
     {
-      "id": "docenti-6-1",
+      "id": "docenti-6-0",
       "name": "Romano G.",
       "schedule": {
         "Lunedì": [
@@ -5280,7 +5261,7 @@
       }
     },
     {
-      "id": "docenti-6-2",
+      "id": "docenti-6-1",
       "name": "Romeo",
       "schedule": {
         "Lunedì": [
@@ -5387,7 +5368,7 @@
       }
     },
     {
-      "id": "docenti-6-3",
+      "id": "docenti-6-2",
       "name": "Salerno",
       "schedule": {
         "Lunedì": [
@@ -5487,7 +5468,7 @@
       }
     },
     {
-      "id": "docenti-6-4",
+      "id": "docenti-6-3",
       "name": "Scannicchio",
       "schedule": {
         "Lunedì": [
@@ -5615,7 +5596,7 @@
       }
     },
     {
-      "id": "docenti-6-5",
+      "id": "docenti-6-4",
       "name": "Scarfi",
       "schedule": {
         "Lunedì": [
@@ -5715,7 +5696,7 @@
       }
     },
     {
-      "id": "docenti-6-6",
+      "id": "docenti-6-5",
       "name": "Semenzato",
       "schedule": {
         "Lunedì": [
@@ -5787,7 +5768,7 @@
       }
     },
     {
-      "id": "docenti-6-7",
+      "id": "docenti-6-6",
       "name": "Spinelli (suppl. Ongarato)",
       "schedule": {
         "Lunedì": [
@@ -5866,7 +5847,7 @@
       }
     },
     {
-      "id": "docenti-6-8",
+      "id": "docenti-6-7",
       "name": "Tallon",
       "schedule": {
         "Lunedì": [
@@ -5966,7 +5947,7 @@
       }
     },
     {
-      "id": "docenti-6-9",
+      "id": "docenti-6-8",
       "name": "Tinelli",
       "schedule": {
         "Lunedì": [
@@ -6038,7 +6019,7 @@
       }
     },
     {
-      "id": "docenti-7-0",
+      "id": "docenti-6-9",
       "name": "Tonetto",
       "schedule": {
         "Lunedì": [
@@ -6124,7 +6105,7 @@
       }
     },
     {
-      "id": "docenti-7-1",
+      "id": "docenti-7-0",
       "name": "Tornincasa",
       "schedule": {
         "Lunedì": [
@@ -6196,7 +6177,7 @@
       }
     },
     {
-      "id": "docenti-7-2",
+      "id": "docenti-7-1",
       "name": "Toscani",
       "schedule": {
         "Lunedì": [
@@ -6289,7 +6270,7 @@
       }
     },
     {
-      "id": "docenti-7-3",
+      "id": "docenti-7-2",
       "name": "Trevisan",
       "schedule": {
         "Lunedì": [
@@ -6368,7 +6349,7 @@
       }
     },
     {
-      "id": "docenti-7-4",
+      "id": "docenti-7-3",
       "name": "Tulini",
       "schedule": {
         "Lunedì": [
@@ -6426,7 +6407,7 @@
       }
     },
     {
-      "id": "docenti-7-5",
+      "id": "docenti-7-4",
       "name": "Valenti",
       "schedule": {
         "Lunedì": [
@@ -6523,6 +6504,25 @@
             "materia": "Storia dell'arte"
           }
         ]
+      }
+    },
+    {
+      "id": "docenti-7-5",
+      "name": "Valenzano (suppl. Lucatello)",
+      "schedule": {
+        "Lunedì": [],
+        "Martedì": [],
+        "Mercoledì": [
+          {
+            "orario": "13:45-16:30",
+            "tipo": "lezione",
+            "classe": "1L",
+            "aula": "R_A07",
+            "materia": "Lab. Artistico"
+          }
+        ],
+        "Giovedì": [],
+        "Venerdì": []
       }
     },
     {
