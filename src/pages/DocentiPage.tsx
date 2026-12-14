@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { ArrowLeft, ArrowUpRight, BookOpen, Search, X } from 'lucide-react'
+import { ArrowLeft, ArrowUpRight, BookOpen, Search, Star, X } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Card, CardHeader, CardTitle } from '@/components/ui/card'
@@ -12,6 +12,7 @@ import {
   SelectValue,
 } from '@/components/ui/select'
 import { NoticeBanner } from '@/components/NoticeBanner'
+import { useFavorites } from '@/lib/favorites'
 import { buildHash } from '@/lib/router'
 import { DOCENTI } from '@/lib/schedule'
 import { cn } from '@/lib/utils'
@@ -20,6 +21,8 @@ export function DocentiPage() {
   const [query, setQuery] = useState('')
   const [letter, setLetter] = useState<string>('ALL')
   const [subject, setSubject] = useState<string>('ALL')
+  const [onlyFavorites, setOnlyFavorites] = useState(false)
+  const { favoriteDocenti, isDocenteFavorite, toggleDocenteFavorite } = useFavorites()
 
   const letters = useMemo(() => {
     const set = new Set<string>()
@@ -50,16 +53,19 @@ export function DocentiPage() {
         d.classes.some((c) => c.toLowerCase().includes(q))
       const matchesLetter = letter === 'ALL' || d.name.trim().toUpperCase().startsWith(letter)
       const matchesSubject = subject === 'ALL' || d.subjects.includes(subject)
-      return matchesQuery && matchesLetter && matchesSubject
+      const matchesFav = !onlyFavorites || isDocenteFavorite(d.id)
+      return matchesQuery && matchesLetter && matchesSubject && matchesFav
     })
-  }, [query, letter, subject])
+  }, [query, letter, subject, onlyFavorites, isDocenteFavorite])
 
-  const hasActiveFilters = query.trim().length > 0 || letter !== 'ALL' || subject !== 'ALL'
+  const hasActiveFilters =
+    query.trim().length > 0 || letter !== 'ALL' || subject !== 'ALL' || onlyFavorites
 
   const resetFilters = () => {
     setQuery('')
     setLetter('ALL')
     setSubject('ALL')
+    setOnlyFavorites(false)
   }
 
   return (
@@ -163,6 +169,21 @@ export function DocentiPage() {
 
         {/* Alphabet bar */}
         <div className="flex flex-wrap gap-1">
+          {favoriteDocenti.length > 0 && (
+            <button
+              type="button"
+              onClick={() => setOnlyFavorites((prev) => !prev)}
+              className={cn(
+                'inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 text-xs font-semibold transition-colors cursor-pointer',
+                onlyFavorites
+                  ? 'border-amber-500 bg-amber-500 text-amber-950'
+                  : 'border-amber-500/40 bg-amber-50/60 text-amber-900 hover:bg-amber-100/80 dark:bg-amber-950/30 dark:text-amber-200'
+              )}
+            >
+              <Star className={cn('size-3', onlyFavorites && 'fill-current')} />
+              Preferiti ({favoriteDocenti.length})
+            </button>
+          )}
           <button
             type="button"
             onClick={() => setLetter('ALL')}
@@ -210,33 +231,65 @@ export function DocentiPage() {
         </div>
       ) : (
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
-          {filtered.map((docente) => (
-            <a
-              key={docente.id}
-              href={buildHash({ page: 'profilo', id: docente.id })}
-              className="group block rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-            >
-              <Card className="h-full border-t-4 border-t-slate-brand/70 transition-all duration-150 group-hover:-translate-y-0.5 group-hover:border-t-primary group-hover:shadow-md">
-                <CardHeader className="p-4">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="text-[10px] font-bold uppercase tracking-[0.12em] text-muted-foreground">
-                      {docente.sites.length > 0 ? docente.sites.join(' · ') : 'Docente'}
-                    </span>
-                    <ArrowUpRight className="size-3.5 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-primary" />
-                  </div>
-                  <CardTitle className="mt-1.5 text-lg font-bold text-foreground">
-                    {docente.name}
-                  </CardTitle>
-                  <p className="truncate text-xs text-muted-foreground">
-                    {docente.subjects.length > 0
-                      ? docente.subjects.slice(0, 2).join(', ')
-                      : 'Disponibilità'}
-                    {docente.classes.length > 0 ? ` · ${docente.classes.length} classi` : ''}
-                  </p>
-                </CardHeader>
-              </Card>
-            </a>
-          ))}
+          {filtered.map((docente) => {
+            const isFav = isDocenteFavorite(docente.id)
+            return (
+              <a
+                key={docente.id}
+                href={buildHash({ page: 'profilo', id: docente.id })}
+                className="group block rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              >
+                <Card
+                  className={cn(
+                    'h-full border-t-4 transition-all duration-150 group-hover:-translate-y-0.5 group-hover:border-t-primary group-hover:shadow-md',
+                    isFav ? 'border-t-amber-500' : 'border-t-slate-brand/70'
+                  )}
+                >
+                  <CardHeader className="p-4">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-[10px] font-bold uppercase tracking-[0.12em] text-muted-foreground">
+                        {docente.sites.length > 0 ? docente.sites.join(' · ') : 'Docente'}
+                      </span>
+                      <div className="flex items-center gap-1">
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.preventDefault()
+                            e.stopPropagation()
+                            toggleDocenteFavorite(docente.id)
+                          }}
+                          aria-label={
+                            isFav
+                              ? `Rimuovi ${docente.name} dai preferiti`
+                              : `Aggiungi ${docente.name} ai preferiti`
+                          }
+                          title={isFav ? 'Rimuovi dai preferiti' : 'Aggiungi ai preferiti'}
+                          className={cn(
+                            'rounded-md p-1 transition-colors cursor-pointer',
+                            isFav
+                              ? 'text-amber-500 hover:bg-amber-500/10'
+                              : 'text-muted-foreground/60 hover:bg-muted hover:text-amber-500'
+                          )}
+                        >
+                          <Star className={cn('size-3.5', isFav && 'fill-current')} />
+                        </button>
+                        <ArrowUpRight className="size-3.5 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-primary" />
+                      </div>
+                    </div>
+                    <CardTitle className="mt-1.5 text-lg font-bold text-foreground">
+                      {docente.name}
+                    </CardTitle>
+                    <p className="truncate text-xs text-muted-foreground">
+                      {docente.subjects.length > 0
+                        ? docente.subjects.slice(0, 2).join(', ')
+                        : 'Disponibilità'}
+                      {docente.classes.length > 0 ? ` · ${docente.classes.length} classi` : ''}
+                    </p>
+                  </CardHeader>
+                </Card>
+              </a>
+            )
+          })}
         </div>
       )}
     </div>

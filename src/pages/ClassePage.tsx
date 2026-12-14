@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { ArrowLeft, Layers } from 'lucide-react'
+import { ArrowLeft, Layers, Star } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import {
@@ -11,8 +11,10 @@ import {
 } from '@/components/ui/select'
 import { NoticeBanner } from '@/components/NoticeBanner'
 import { ScheduleBoard } from '@/components/ScheduleBoard'
+import { useFavorites } from '@/lib/favorites'
 import { buildHash } from '@/lib/router'
 import { getClassGroup } from '@/lib/schedule'
+import { cn } from '@/lib/utils'
 
 interface ClassePageProps {
   code: string
@@ -22,6 +24,7 @@ interface ClassePageProps {
 export function ClassePage({ code, initialVariant }: ClassePageProps) {
   const group = getClassGroup(code)
   const [selectedName, setSelectedName] = useState<string>('')
+  const { isClassFavorite, toggleClassFavorite } = useFavorites()
 
   useEffect(() => {
     if (!group) return
@@ -51,6 +54,7 @@ export function ClassePage({ code, initialVariant }: ClassePageProps) {
 
   const activeVariant =
     group.variants.find((v) => v.fullName === selectedName) ?? group.variants[0]
+  const isFav = isClassFavorite(activeVariant.fullName)
 
   return (
     <div className="space-y-6">
@@ -63,7 +67,7 @@ export function ClassePage({ code, initialVariant }: ClassePageProps) {
         </Button>
       </div>
 
-      {/* Class Header + Optional Indirizzo Selector */}
+      {/* Class Header + Favorite + Optional Indirizzo Selector */}
       <section className="flex flex-col gap-5 border-b border-border pb-6 md:flex-row md:items-end md:justify-between">
         <div className="space-y-2">
           <div className="flex flex-wrap items-center gap-2">
@@ -77,26 +81,43 @@ export function ClassePage({ code, initialVariant }: ClassePageProps) {
           </h1>
         </div>
 
-        {group.variants.length > 1 && (
-          <div className="w-full space-y-1.5 md:w-72">
-            <label className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.12em] text-muted-foreground">
-              <Layers className="size-3.5 text-primary" />
-              Seleziona indirizzo ({group.variants.length})
-            </label>
-            <Select value={activeVariant.fullName} onValueChange={setSelectedName}>
-              <SelectTrigger>
-                <SelectValue placeholder="Seleziona indirizzo" />
-              </SelectTrigger>
-              <SelectContent>
-                {group.variants.map((v) => (
-                  <SelectItem key={v.fullName} value={v.fullName}>
-                    {v.fullName} — {v.indirizzoLabel}
-                  </SelectItem>
-                ))}
-              </SelectContent>
-            </Select>
-          </div>
-        )}
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
+          <Button
+            type="button"
+            variant={isFav ? 'default' : 'outline'}
+            size="sm"
+            onClick={() => toggleClassFavorite(activeVariant.fullName)}
+            aria-pressed={isFav}
+            className={cn(
+              'h-10 gap-2 self-start sm:self-auto',
+              isFav && 'bg-amber-500 text-amber-950 hover:bg-amber-500/90 dark:bg-amber-400 dark:text-amber-950'
+            )}
+          >
+            <Star className={cn('size-4', isFav && 'fill-current')} />
+            {isFav ? 'Nei preferiti' : 'Salva nei preferiti'}
+          </Button>
+
+          {group.variants.length > 1 && (
+            <div className="w-full space-y-1.5 sm:w-72">
+              <label className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.12em] text-muted-foreground">
+                <Layers className="size-3.5 text-primary" />
+                Seleziona indirizzo ({group.variants.length})
+              </label>
+              <Select value={activeVariant.fullName} onValueChange={setSelectedName}>
+                <SelectTrigger>
+                  <SelectValue placeholder="Seleziona indirizzo" />
+                </SelectTrigger>
+                <SelectContent>
+                  {group.variants.map((v) => (
+                    <SelectItem key={v.fullName} value={v.fullName}>
+                      {v.fullName} — {v.indirizzoLabel}
+                    </SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
+            </div>
+          )}
+        </div>
       </section>
 
       <NoticeBanner compact />

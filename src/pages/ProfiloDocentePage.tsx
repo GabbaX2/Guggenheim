@@ -1,10 +1,12 @@
-import { ArrowLeft } from 'lucide-react'
+import { ArrowLeft, Star } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { NoticeBanner } from '@/components/NoticeBanner'
 import { DocenteScheduleBoard } from '@/components/DocenteScheduleBoard'
+import { useFavorites } from '@/lib/favorites'
 import { buildHash } from '@/lib/router'
 import { getDocenteById } from '@/lib/schedule'
+import { cn } from '@/lib/utils'
 
 interface ProfiloDocentePageProps {
   id: string
@@ -12,6 +14,7 @@ interface ProfiloDocentePageProps {
 
 export function ProfiloDocentePage({ id }: ProfiloDocentePageProps) {
   const docente = getDocenteById(id)
+  const { isDocenteFavorite, toggleDocenteFavorite } = useFavorites()
 
   if (!docente) {
     return (
@@ -26,6 +29,8 @@ export function ProfiloDocentePage({ id }: ProfiloDocentePageProps) {
       </div>
     )
   }
+
+  const isFav = isDocenteFavorite(docente.id)
 
   return (
     <div className="space-y-6">
@@ -54,6 +59,21 @@ export function ProfiloDocentePage({ id }: ProfiloDocentePageProps) {
             {docente.name}
           </h1>
         </div>
+
+        <Button
+          type="button"
+          variant={isFav ? 'default' : 'outline'}
+          size="sm"
+          onClick={() => toggleDocenteFavorite(docente.id)}
+          aria-pressed={isFav}
+          className={cn(
+            'h-10 gap-2 self-start sm:self-auto',
+            isFav && 'bg-amber-500 text-amber-950 hover:bg-amber-500/90 dark:bg-amber-400 dark:text-amber-950'
+          )}
+        >
+          <Star className={cn('size-4', isFav && 'fill-current')} />
+          {isFav ? 'Nei preferiti' : 'Salva nei preferiti'}
+        </Button>
       </section>
 
       <NoticeBanner compact />

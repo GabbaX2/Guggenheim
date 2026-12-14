@@ -5,14 +5,24 @@ import {
   GraduationCap,
   MapPin,
   Search,
+  Star,
   Users,
 } from 'lucide-react'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { NoticeBanner } from '@/components/NoticeBanner'
+import { useFavorites } from '@/lib/favorites'
+import { getLessonLiveState, useLiveClock } from '@/lib/liveTime'
 import { buildHash } from '@/lib/router'
-import { PORTAL_STATS, SITES } from '@/lib/schedule'
+import {
+  CLASS_VARIANTS,
+  DOCENTI,
+  PORTAL_STATS,
+  SITES,
+  type ClassVariant,
+  type DocenteProfile,
+} from '@/lib/schedule'
 import { cn } from '@/lib/utils'
 
 interface HomePageProps {
@@ -20,6 +30,23 @@ interface HomePageProps {
 }
 
 export function HomePage({ onOpenSearch }: HomePageProps) {
+  const {
+    favoriteClasses,
+    favoriteDocenti,
+    hasFavorites,
+    toggleClassFavorite,
+    toggleDocenteFavorite,
+  } = useFavorites()
+  const clock = useLiveClock()
+
+  const savedClasses = favoriteClasses
+    .map((name) => CLASS_VARIANTS.find((v) => v.fullName === name))
+    .filter((v): v is ClassVariant => Boolean(v))
+
+  const savedDocenti = favoriteDocenti
+    .map((id) => DOCENTI.find((d) => d.id === id))
+    .filter((d): d is DocenteProfile => Boolean(d))
+
   return (
     <div className="space-y-12">
       {/* Editorial Hero */}
@@ -80,6 +107,186 @@ export function HomePage({ onOpenSearch }: HomePageProps) {
             </Button>
           </div>
         </div>
+      </section>
+
+      {/* Favorites Section */}
+      <section className="space-y-4">
+        <div className="flex items-end justify-between gap-4">
+          <div>
+            <p className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.14em] text-amber-600 dark:text-amber-400">
+              <Star className="size-3.5 fill-current" />
+              Preferiti
+            </p>
+            <h2 className="mt-1 font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+              Sempre a portata di mano
+            </h2>
+          </div>
+          {hasFavorites && (
+            <Badge variant="outline" className="text-xs text-muted-foreground">
+              {savedClasses.length + savedDocenti.length}{' '}
+              {savedClasses.length + savedDocenti.length === 1 ? 'salvato' : 'salvati'}
+            </Badge>
+          )}
+        </div>
+
+        {!hasFavorites ? (
+          <div className="flex flex-col items-start justify-between gap-4 rounded-2xl border border-dashed border-border bg-card/60 p-5 sm:flex-row sm:items-center">
+            <div className="flex items-start gap-3">
+              <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400">
+                <Star className="size-5" />
+              </span>
+              <div className="space-y-0.5">
+                <p className="text-sm font-semibold text-foreground">
+                  Salva la tua classe o il tuo profilo docente
+                </p>
+                <p className="text-xs text-muted-foreground">
+                  Tocca la stella ★ su qualsiasi classe o docente per ritrovarlo subito qui ad ogni accesso.
+                </p>
+              </div>
+            </div>
+            <Button variant="outline" size="sm" onClick={onOpenSearch} className="shrink-0">
+              <Search className="size-3.5" />
+              Cerca ora
+            </Button>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {savedClasses.map((variant) => {
+              const liveLesson = clock.todayDayName
+                ? (variant.schedule[clock.todayDayName] ?? []).find(
+                    (l) => getLessonLiveState(clock.todayDayName!, l.orario, clock).isLive
+                  )
+                : undefined
+
+              return (
+                <a
+                  key={variant.fullName}
+                  href={buildHash({
+                    page: 'classe',
+                    code: variant.code,
+                    variant: variant.fullName,
+                  })}
+                  className="group block rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  <Card className="h-full border-t-4 border-t-amber-500 transition-all duration-150 group-hover:-translate-y-0.5 group-hover:shadow-md">
+                    <CardHeader className="p-4 pb-2.5">
+                      <div className="flex items-center justify-between gap-2">
+                        <Badge variant="subtle" className="text-[10px] uppercase tracking-wider">
+                          <GraduationCap className="size-3" />
+                          Classe · {variant.site}
+                        </Badge>
+                        <div className="flex items-center gap-1">
+                          <button
+                            type="button"
+                            onClick={(e) => {
+                              e.preventDefault()
+                              e.stopPropagation()
+                              toggleClassFavorite(variant.fullName)
+                            }}
+                            aria-label={`Rimuovi ${variant.fullName} dai preferiti`}
+                            title="Rimuovi dai preferiti"
+                            className="rounded-md p-1 text-amber-500 transition-colors hover:bg-amber-500/10 cursor-pointer"
+                          >
+                            <Star className="size-3.5 fill-current" />
+                          </button>
+                          <ArrowUpRight className="size-3.5 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-primary" />
+                        </div>
+                      </div>
+                      <CardTitle className="mt-1.5 text-xl font-extrabold text-foreground">
+                        {variant.fullName}
+                      </CardTitle>
+                      <CardDescription className="truncate text-xs">
+                        {variant.indirizzoLabel}
+                      </CardDescription>
+                    </CardHeader>
+                    {liveLesson && (
+                      <CardContent className="px-4 pb-4 pt-0">
+                        <div className="inline-flex max-w-full items-center gap-1.5 rounded-lg bg-primary/10 px-2.5 py-1 text-[11px] font-semibold text-primary">
+                          <span className="relative flex size-1.5 shrink-0">
+                            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75" />
+                            <span className="relative inline-flex size-1.5 rounded-full bg-primary" />
+                          </span>
+                          <span className="truncate">
+                            In corso: {liveLesson.materia}
+                            {liveLesson.aula ? ` (${liveLesson.aula})` : ''}
+                          </span>
+                        </div>
+                      </CardContent>
+                    )}
+                  </Card>
+                </a>
+              )
+            })}
+
+            {savedDocenti.map((docente) => {
+              const liveEntry = clock.todayDayName
+                ? (docente.schedule[clock.todayDayName] ?? []).find(
+                    (e) => getLessonLiveState(clock.todayDayName!, e.orario, clock).isLive
+                  )
+                : undefined
+
+              return (
+                <a
+                  key={docente.id}
+                  href={buildHash({ page: 'profilo', id: docente.id })}
+                  className="group block rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  <Card className="h-full border-t-4 border-t-amber-500 transition-all duration-150 group-hover:-translate-y-0.5 group-hover:shadow-md">
+                    <CardHeader className="p-4 pb-2.5">
+                      <div className="flex items-center justify-between gap-2">
+                        <Badge variant="slate" className="text-[10px] uppercase tracking-wider">
+                          <Users className="size-3" />
+                          Docente
+                        </Badge>
+                        <div className="flex items-center gap-1">
+                          <button
+                            type="button"
+                            onClick={(e) => {
+                              e.preventDefault()
+                              e.stopPropagation()
+                              toggleDocenteFavorite(docente.id)
+                            }}
+                            aria-label={`Rimuovi ${docente.name} dai preferiti`}
+                            title="Rimuovi dai preferiti"
+                            className="rounded-md p-1 text-amber-500 transition-colors hover:bg-amber-500/10 cursor-pointer"
+                          >
+                            <Star className="size-3.5 fill-current" />
+                          </button>
+                          <ArrowUpRight className="size-3.5 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-primary" />
+                        </div>
+                      </div>
+                      <CardTitle className="mt-1.5 text-xl font-extrabold text-foreground">
+                        {docente.name}
+                      </CardTitle>
+                      <CardDescription className="truncate text-xs">
+                        {docente.subjects.length > 0
+                          ? docente.subjects.slice(0, 2).join(', ')
+                          : 'Disponibilità'}
+                        {docente.sites.length > 0 ? ` · ${docente.sites.join(', ')}` : ''}
+                      </CardDescription>
+                    </CardHeader>
+                    {liveEntry && (
+                      <CardContent className="px-4 pb-4 pt-0">
+                        <div className="inline-flex max-w-full items-center gap-1.5 rounded-lg bg-primary/10 px-2.5 py-1 text-[11px] font-semibold text-primary">
+                          <span className="relative flex size-1.5 shrink-0">
+                            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75" />
+                            <span className="relative inline-flex size-1.5 rounded-full bg-primary" />
+                          </span>
+                          <span className="truncate">
+                            In corso:{' '}
+                            {liveEntry.tipo === 'disponibilita'
+                              ? `Disponibilità (${liveEntry.sede ?? liveEntry.aula})`
+                              : `${liveEntry.classe ?? liveEntry.materia}${liveEntry.aula ? ` · ${liveEntry.aula}` : ''}`}
+                          </span>
+                        </div>
+                      </CardContent>
+                    )}
+                  </Card>
+                </a>
+              )
+            })}
+          </div>
+        )}
       </section>
 
       {/* Main Directory Grid: 3 Sedi + Docenti */}

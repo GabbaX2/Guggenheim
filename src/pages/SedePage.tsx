@@ -1,9 +1,10 @@
 import { useMemo, useState } from 'react'
-import { ArrowLeft, ArrowUpRight, MapPin } from 'lucide-react'
+import { ArrowLeft, ArrowUpRight, MapPin, Star } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs'
+import { useFavorites } from '@/lib/favorites'
 import { buildHash } from '@/lib/router'
 import { CLASS_GROUPS, SITES, getSiteByName, getWeeklyStats } from '@/lib/schedule'
 import { cn } from '@/lib/utils'
@@ -15,6 +16,7 @@ interface SedePageProps {
 export function SedePage({ siteName }: SedePageProps) {
   const site = getSiteByName(siteName)
   const [yearFilter, setYearFilter] = useState<string>('all')
+  const { isClassFavorite, toggleClassFavorite } = useFavorites()
 
   const siteGroups = useMemo(
     () => (site ? CLASS_GROUPS.filter((g) => g.site === site.name) : []),
@@ -115,6 +117,8 @@ export function SedePage({ siteName }: SedePageProps) {
           const primaryVariant = group.variants[0]
           const stats = getWeeklyStats(primaryVariant.schedule)
           const hasMultiple = group.variants.length > 1
+          const favVariant = group.variants.find((v) => isClassFavorite(v.fullName))
+          const isFav = Boolean(favVariant)
 
           return (
             <a
@@ -122,13 +126,42 @@ export function SedePage({ siteName }: SedePageProps) {
               href={buildHash({ page: 'classe', code: group.code })}
               className="group block rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
-              <Card className="h-full border-t-4 border-t-primary/80 transition-all duration-200 group-hover:-translate-y-1 group-hover:border-t-primary group-hover:shadow-md">
+              <Card
+                className={cn(
+                  'h-full border-t-4 transition-all duration-200 group-hover:-translate-y-1 group-hover:border-t-primary group-hover:shadow-md',
+                  isFav ? 'border-t-amber-500' : 'border-t-primary/80'
+                )}
+              >
                 <CardHeader className="pb-3">
                   <div className="flex items-center justify-between">
                     <span className="text-[11px] font-bold uppercase tracking-[0.14em] text-muted-foreground">
                       {group.year}° Anno · {group.site}
                     </span>
-                    <ArrowUpRight className="size-4 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-primary" />
+                    <div className="flex items-center gap-1">
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.preventDefault()
+                          e.stopPropagation()
+                          toggleClassFavorite(favVariant ? favVariant.fullName : primaryVariant.fullName)
+                        }}
+                        aria-label={
+                          isFav
+                            ? `Rimuovi ${favVariant?.fullName ?? group.code} dai preferiti`
+                            : `Aggiungi ${primaryVariant.fullName} ai preferiti`
+                        }
+                        title={isFav ? 'Rimuovi dai preferiti' : 'Aggiungi ai preferiti'}
+                        className={cn(
+                          'rounded-md p-1 transition-colors cursor-pointer',
+                          isFav
+                            ? 'text-amber-500 hover:bg-amber-500/10'
+                            : 'text-muted-foreground/60 hover:bg-muted hover:text-amber-500'
+                        )}
+                      >
+                        <Star className={cn('size-4', isFav && 'fill-current')} />
+                      </button>
+                      <ArrowUpRight className="size-4 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-primary" />
+                    </div>
                   </div>
                   <CardTitle className="mt-1 text-3xl font-extrabold text-foreground">
                     {group.code}

@@ -19,6 +19,7 @@ import {
   AccordionTrigger,
 } from '@/components/ui/accordion'
 import { buildHash } from '@/lib/router'
+import { getLessonLiveState, useLiveClock, type LiveClock } from '@/lib/liveTime'
 import {
   DAYS,
   DAY_SHORT,
@@ -41,13 +42,18 @@ interface DocenteScheduleBoardProps {
 
 function DocenteEntryCard({
   entry,
+  day,
+  clock,
   compact = false,
 }: {
   entry: DocenteEntry
+  day: DayName
+  clock: LiveClock
   compact?: boolean
 }) {
   const { start, end, minutes } = parseTimeRange(entry.orario)
   const isDisp = entry.tipo === 'disponibilita'
+  const live = getLessonLiveState(day, entry.orario, clock)
   const style = isDisp
     ? {
         stripe: 'bg-amber-500/80',
@@ -60,10 +66,12 @@ function DocenteEntryCard({
   return (
     <article
       className={cn(
-        'group relative flex items-stretch gap-3 rounded-xl border transition-all',
-        isDisp
-          ? 'border-dashed border-amber-500/45 bg-amber-50/40 dark:bg-amber-950/15'
-          : 'border-border/90 bg-card hover:border-primary/35 hover:shadow-sm',
+        'group relative flex items-stretch gap-3 overflow-hidden rounded-xl border transition-all',
+        live.isLive
+          ? 'border-primary bg-primary/[0.06] ring-1 ring-primary/25 shadow-sm dark:bg-primary/[0.12]'
+          : isDisp
+            ? 'border-dashed border-amber-500/45 bg-amber-50/40 dark:bg-amber-950/15'
+            : 'border-border/90 bg-card hover:border-primary/35 hover:shadow-sm',
         compact ? 'p-2.5' : 'p-4'
       )}
     >
@@ -73,14 +81,19 @@ function DocenteEntryCard({
           compact ? 'w-11 text-[11px]' : 'w-14 text-xs'
         )}
       >
-        <span className="font-bold text-foreground">{start}</span>
+        <span className={cn('font-bold', live.isLive ? 'text-primary' : 'text-foreground')}>
+          {start}
+        </span>
         <span className="text-muted-foreground">{end}</span>
       </div>
 
-      <div className={cn('w-1 shrink-0 rounded-full', style.stripe)} aria-hidden="true" />
+      <div
+        className={cn('w-1 shrink-0 rounded-full', live.isLive ? 'bg-primary' : style.stripe)}
+        aria-hidden="true"
+      />
 
       <div className="flex min-w-0 flex-1 flex-col justify-between gap-1.5">
-        <div className="flex items-start justify-between gap-2">
+        <div className="flex flex-wrap items-start justify-between gap-2">
           <h4
             className={cn(
               'font-display font-bold leading-snug text-foreground',
@@ -89,12 +102,24 @@ function DocenteEntryCard({
           >
             {isDisp ? `Disponibilità (${entry.sede ?? entry.aula})` : entry.materia}
           </h4>
-          {!compact && minutes > 0 && (
-            <span className="inline-flex shrink-0 items-center gap-1 rounded-md bg-muted px-2 py-0.5 text-[11px] font-medium text-muted-foreground">
-              <Clock className="size-3" />
-              {formatDuration(minutes)}
-            </span>
-          )}
+          <div className="flex shrink-0 items-center gap-1.5">
+            {live.isLive && (
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-primary px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-primary-foreground shadow-xs">
+                <span className="relative flex size-1.5">
+                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary-foreground opacity-75" />
+                  <span className="relative inline-flex size-1.5 rounded-full bg-primary-foreground" />
+                </span>
+                In corso
+                {!compact && live.remainingMinutes > 0 ? ` · -${live.remainingMinutes} min` : ''}
+              </span>
+            )}
+            {!compact && minutes > 0 && (
+              <span className="inline-flex shrink-0 items-center gap-1 rounded-md bg-muted px-2 py-0.5 text-[11px] font-medium text-muted-foreground">
+                <Clock className="size-3" />
+                {formatDuration(minutes)}
+              </span>
+            )}
+          </div>
         </div>
 
         <div className="flex flex-wrap items-center gap-1.5">
@@ -139,6 +164,18 @@ function DocenteEntryCard({
           )}
         </div>
       </div>
+
+      {live.isLive && (
+        <div
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-1 bg-primary/15"
+          aria-hidden="true"
+        >
+          <div
+            className="h-full bg-primary transition-all duration-500"
+            style={{ width: `${live.progress}%` }}
+          />
+        </div>
+      )}
     </article>
   )
 }
@@ -146,10 +183,12 @@ function DocenteEntryCard({
 function DocenteDayTimeline({
   day,
   entries,
+  clock,
   compact = false,
 }: {
   day: DayName
   entries: DocenteEntry[]
+  clock: LiveClock
   compact?: boolean
 }) {
   if (!entries.length) {
@@ -199,7 +238,7 @@ function DocenteDayTimeline({
               </div>
             )}
 
-            <DocenteEntryCard entry={entry} compact={compact} />
+            <DocenteEntryCard entry={entry} day={day} clock={clock} compact={compact} />
           </div>
         )
       })}
@@ -215,6 +254,7 @@ export function DocenteScheduleBoard({ docente }: DocenteScheduleBoardProps) {
     const firstActive = DAYS.findIndex((d) => (docente.schedule[d] ?? []).length > 0)
     return firstActive >= 0 ? firstActive : 0
   })
+  const clock = useLiveClock()
 
   const stats = useMemo(() => getDocenteWeeklyStats(docente.schedule), [docente.schedule])
   const currentDayName = DAYS[selectedDay]
@@ -322,6 +362,7 @@ export function DocenteScheduleBoard({ docente }: DocenteScheduleBoardProps) {
               >
                 {DAYS.map((day, idx) => {
                   const active = selectedDay === idx
+                  const isToday = clock.todayDayName === day
                   const count = docente.schedule[day]?.length ?? 0
                   const hasRientro =
                     day !== 'Venerdì' &&
@@ -334,15 +375,26 @@ export function DocenteScheduleBoard({ docente }: DocenteScheduleBoardProps) {
                       aria-selected={active}
                       onClick={() => setSelectedDay(idx)}
                       className={cn(
-                        'flex flex-col items-center justify-center rounded-xl border px-2 py-2.5 text-center transition-all cursor-pointer',
+                        'relative flex flex-col items-center justify-center rounded-xl border px-2 py-2.5 text-center transition-all cursor-pointer',
                         active
                           ? 'border-primary bg-primary text-primary-foreground shadow-sm'
-                          : 'border-border bg-card text-foreground hover:border-primary/40 hover:bg-accent/50'
+                          : isToday
+                            ? 'border-primary/50 bg-primary/[0.04] text-foreground hover:border-primary hover:bg-accent/50'
+                            : 'border-border bg-card text-foreground hover:border-primary/40 hover:bg-accent/50'
                       )}
                     >
-                      <span className="text-xs font-bold sm:text-sm">
+                      <span className="inline-flex items-center gap-1 text-xs font-bold sm:text-sm">
                         <span className="sm:hidden">{DAY_SHORT[day]}</span>
                         <span className="hidden sm:inline">{day}</span>
+                        {isToday && (
+                          <span
+                            className={cn(
+                              'size-1.5 rounded-full',
+                              active ? 'bg-primary-foreground' : 'bg-primary'
+                            )}
+                            title="Oggi"
+                          />
+                        )}
                       </span>
                       <span
                         className={cn(
@@ -358,9 +410,16 @@ export function DocenteScheduleBoard({ docente }: DocenteScheduleBoardProps) {
               </div>
 
               <div className="flex items-baseline justify-between pt-1">
-                <h3 className="font-display text-2xl font-extrabold text-foreground">
-                  {currentDayName}
-                </h3>
+                <div className="flex items-center gap-2">
+                  <h3 className="font-display text-2xl font-extrabold text-foreground">
+                    {currentDayName}
+                  </h3>
+                  {clock.todayDayName === currentDayName && (
+                    <Badge variant="subtle" className="text-[11px]">
+                      Oggi
+                    </Badge>
+                  )}
+                </div>
                 {currentEntries.length > 0 && (
                   <span className="font-mono text-xs font-semibold text-muted-foreground">
                     {parseTimeRange(currentEntries[0].orario).start} –{' '}
@@ -369,7 +428,7 @@ export function DocenteScheduleBoard({ docente }: DocenteScheduleBoardProps) {
                 )}
               </div>
 
-              <DocenteDayTimeline day={currentDayName} entries={currentEntries} />
+              <DocenteDayTimeline day={currentDayName} entries={currentEntries} clock={clock} />
             </div>
           )}
 
@@ -379,23 +438,36 @@ export function DocenteScheduleBoard({ docente }: DocenteScheduleBoardProps) {
               <div className="grid min-w-[980px] grid-cols-5 gap-3">
                 {DAYS.map((day) => {
                   const dayEntries = docente.schedule[day] ?? []
+                  const isToday = clock.todayDayName === day
                   const hasRientro =
                     day !== 'Venerdì' &&
                     dayEntries.some((e) => parseTimeRange(e.orario).start >= '13:45')
                   return (
                     <section
                       key={day}
-                      className="flex flex-col gap-2.5 rounded-xl border border-border/80 bg-background/70 p-3"
+                      className={cn(
+                        'flex flex-col gap-2.5 rounded-xl border p-3',
+                        isToday
+                          ? 'border-primary/45 bg-primary/[0.03]'
+                          : 'border-border/80 bg-background/70'
+                      )}
                     >
                       <div className="flex items-center justify-between border-b border-border/70 pb-2">
-                        <h3 className="font-display text-sm font-extrabold text-primary">{day}</h3>
+                        <div className="flex items-center gap-1.5">
+                          <h3 className="font-display text-sm font-extrabold text-primary">{day}</h3>
+                          {isToday && (
+                            <span className="rounded bg-primary/15 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider text-primary">
+                              Oggi
+                            </span>
+                          )}
+                        </div>
                         {hasRientro && (
                           <Badge variant="subtle" className="px-1.5 py-0 text-[10px]">
                             Rientro
                           </Badge>
                         )}
                       </div>
-                      <DocenteDayTimeline day={day} entries={dayEntries} compact />
+                      <DocenteDayTimeline day={day} entries={dayEntries} clock={clock} compact />
                     </section>
                   )
                 })}

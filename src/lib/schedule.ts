@@ -78,8 +78,8 @@ export const SITE_META: Record<SiteName, Omit<SiteMeta, 'classCodes'>> = {
   },
   Popolo: {
     name: 'Popolo',
-    subtitle: 'Succursale · San Marco',
-    address: 'Palazzo del Popolo, Venezia',
+    subtitle: 'Succursale · Mestre',
+    address: 'Corso del Popolo, Mestre (VE)',
     accent: 'slate',
   },
   Rielta: {

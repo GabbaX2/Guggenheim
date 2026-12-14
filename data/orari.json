@@ -283,12 +283,12 @@
     "1E": {
       "Lunedì": [
         {
-          "orario": "08:00-08:50",
+          "orario": "08:00-09:45",
           "materia": "Inglese",
           "aula": "P_B6"
         },
         {
-          "orario": "08:50-11:55",
+          "orario": "09:45-11:55",
           "materia": "Scienze Naturali",
           "aula": "P_B6"
         },
